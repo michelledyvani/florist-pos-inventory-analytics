@@ -1,0 +1,29 @@
+@import '@fontsource-variable/quicksand';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Quicksand Variable', ui-rounded, system-ui, sans-serif;
+  --color-blush-50: #fff5f9;
+  --color-blush-100: #fde7f0;
+  --color-blush-200: #f9c5d9;
+  --color-rose-brand: #d6336c;
+  --color-rose-deep: #9c1f4d;
+  --color-lilac-500: #7c5cd6;
+  --color-lilac-100: #ece6fb;
+  --color-plum: #4a2c3f;
+  --color-plum-soft: #8a6b7d;
+}
+
+html, body, #root { min-height: 100%; }
+body { background: linear-gradient(160deg, #fff5f9 0%, #fde7f0 60%, #f3ecfd 100%) fixed; color: var(--color-plum); }
+:focus-visible { outline: 3px solid #7c5cd6; outline-offset: 2px; }
+.card { min-width: 0; @apply rounded-3xl bg-white/90 shadow-[0_6px_24px_-12px_rgba(214,51,108,.35)] border border-pink-100; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed min-h-11; }
+.btn-primary { @apply bg-rose-brand text-white hover:bg-rose-deep shadow-md shadow-pink-200; }
+.btn-soft { @apply bg-pink-100 text-rose-deep hover:bg-pink-200; }
+.btn-ghost { @apply bg-white text-plum border border-pink-200 hover:bg-pink-50; }
+.btn-danger { @apply bg-white text-red-700 border border-red-200 hover:bg-red-50; }
+.input { @apply w-full rounded-2xl border border-pink-200 bg-white px-4 py-2.5 text-sm min-h-11 placeholder:text-plum-soft/70 focus:border-rose-brand; }
+.label { @apply mb-1 block text-xs font-bold text-plum-soft; }
+.th { @apply px-3 py-2 text-left text-xs font-bold uppercase tracking-wide text-plum-soft; }
+.td { @apply px-3 py-2.5 text-sm border-t border-pink-50; }

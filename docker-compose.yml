@@ -1,0 +1,30 @@
+# Jalankan seluruh sistem:  docker compose up --build
+# Pertama kali, isi database:  docker compose run --rm api sh -c "node scripts/migrate.js && node scripts/seed.js --reset"
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-rcms}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 5s, retries: 10 }
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-rcms}
+      JWT_SECRET: ${JWT_SECRET:-ganti-di-produksi-ganti-di-produksi}
+      CORS_ORIGIN: http://localhost:8080
+      ANALYTICS_DIR: /ds/outputs
+      DS_DIR: /ds/data/processed
+    volumes: ["./data-science/outputs:/ds/outputs:ro", "./data-science/data/processed:/ds/data/processed:ro"]
+    depends_on: { db: { condition: service_healthy } }
+  web:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [api]
+  dashboard:
+    build: ./data-science
+    ports: ["8501:8501"]
+volumes:
+  dbdata:

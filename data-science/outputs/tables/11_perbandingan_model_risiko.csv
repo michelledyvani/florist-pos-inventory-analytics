@@ -1,0 +1,7 @@
+model,fitur,ambang,precision,recall,F1,ROC_AUC,PR_AUC,F1_val
+Regresi Logistik,Fitur dasar (lag),0.35,0.264,0.679,0.38,0.725,0.335,0.4
+Random Forest,Fitur dasar (lag),0.12,0.218,0.679,0.33,0.655,0.217,0.313
+Gradient Boosting,Fitur dasar (lag),0.45,0.0,0.0,0.0,0.731,0.284,0.154
+Regresi Logistik,Fitur lengkap,0.58,0.409,0.964,0.574,0.896,0.486,0.545
+Random Forest,Fitur lengkap,0.23,0.4,1.0,0.571,0.938,0.732,0.551
+Gradient Boosting,Fitur lengkap,0.28,0.679,0.679,0.679,0.953,0.769,0.611

@@ -1,0 +1,1022 @@
+movement_id,date,sku,product,movement_type,quantity,stock_before,stock_after,unit,source,notes,reference_id,month,week_start,dow,is_weekend,abs_qty
+MOV-0001,2025-09-01,BHN-BOX,Kotak Hampers,Adjustment,-2,30,28,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0001,2025-09,2025-09-01,0,False,2
+MOV-0002,2025-09-03,BGS-BBR,Bunga Satuan,Stock In,10,159,169,tangkai,Pembelian,Pembelian bunga satuan,PO-0001,2025-09,2025-09-01,2,False,10
+MOV-0003,2025-09-04,BHN-KRT,Kertas Kado,Stock In,257,300,557,lembar,Pembelian,Pembelian bahan pendukung,PO-0002,2025-09,2025-09-01,3,False,257
+MOV-0004,2025-09-04,BHN-PTA,Pita Satin,Stock In,223,120,343,meter,Pembelian,Pembelian bahan pendukung,PO-0002,2025-09,2025-09-01,3,False,223
+MOV-0005,2025-09-05,BHN-ART,Bunga Artificial Mix,Stock Out,-3,10,7,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,3
+MOV-0006,2025-09-05,BHN-BNK,Boneka Wisuda,Stock Out,-7,30,23,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,7
+MOV-0007,2025-09-05,BHN-BOX,Kotak Hampers,Stock Out,-8,28,20,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,8
+MOV-0008,2025-09-05,BHN-CLP,Kertas Cellophane,Stock Out,-98,150,52,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,98
+MOV-0009,2025-09-05,BHN-FMF,Foam Floral,Stock Out,-11,40,29,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,11
+MOV-0010,2025-09-05,BHN-ISL,Isolasi Dobel,Stock Out,-2,12,10,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,2
+MOV-0011,2025-09-05,BHN-KRT,Kertas Kado,Stock Out,-71,557,486,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,71
+MOV-0012,2025-09-05,BHN-KTU,Kartu Ucapan,Stock Out,-18,100,82,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,18
+MOV-0013,2025-09-05,BHN-KWT,Kawat Bunga,Stock Out,-2,10,8,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,2
+MOV-0014,2025-09-05,BHN-LEM,Lem Tembak Refill,Stock Out,-2,12,10,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,2
+MOV-0015,2025-09-05,BHN-PTA,Pita Satin,Stock Out,-91,343,252,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,91
+MOV-0016,2025-09-05,BHN-SNK,Aneka Snack,Stock Out,-7,20,13,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W36,2025-09,2025-09-01,4,False,7
+MOV-0017,2025-09-06,BGS-MWR,Bunga Satuan,Stock Out,-2,240,238,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00015,2025-09,2025-09-01,5,True,2
+MOV-0018,2025-09-06,BHN-ISL,Isolasi Dobel,Adjustment,-2,10,8,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0002,2025-09,2025-09-01,5,True,2
+MOV-0019,2025-09-07,BGS-TLP,Bunga Satuan,Stock In,11,120,131,tangkai,Pembelian,Pembelian bunga satuan,PO-0003,2025-09,2025-09-01,6,True,11
+MOV-0020,2025-09-08,BGS-MWR,Bunga Satuan,Adjustment,-1,238,237,tangkai,Susut/Rusak,Bunga layu,ADJ-0003,2025-09,2025-09-08,0,False,1
+MOV-0021,2025-09-11,BGS-MWR,Bunga Satuan,Stock In,10,237,247,tangkai,Pembelian,Pembelian bunga satuan,PO-0004,2025-09,2025-09-08,3,False,10
+MOV-0022,2025-09-11,BHN-KWT,Kawat Bunga,Stock In,104,8,112,ikat,Pembelian,Pembelian bahan pendukung,PO-0005,2025-09,2025-09-08,3,False,104
+MOV-0023,2025-09-11,BHN-KRT,Kertas Kado,Adjustment,-1,486,485,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0004,2025-09,2025-09-08,3,False,1
+MOV-0024,2025-09-12,BHN-CLP,Kertas Cellophane,Stock In,214,52,266,lembar,Pembelian,Pembelian bahan pendukung,PO-0006,2025-09,2025-09-08,4,False,214
+MOV-0025,2025-09-12,BGS-LLY,Bunga Satuan,Stock Out,-7,150,143,tangkai,Penjualan,Penjualan Lily,SLS-00031,2025-09,2025-09-08,4,False,7
+MOV-0026,2025-09-12,BHN-ART,Bunga Artificial Mix,Stock Out,-4,7,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,4
+MOV-0027,2025-09-12,BHN-BNK,Boneka Wisuda,Stock Out,-13,23,10,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,13
+MOV-0028,2025-09-12,BHN-BOX,Kotak Hampers,Stock Out,-7,20,13,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,7
+MOV-0029,2025-09-12,BHN-CLP,Kertas Cellophane,Stock Out,-51,266,215,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,51
+MOV-0030,2025-09-12,BHN-FMF,Foam Floral,Stock Out,-9,29,20,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,9
+MOV-0031,2025-09-12,BHN-ISL,Isolasi Dobel,Stock Out,-2,8,6,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,2
+MOV-0032,2025-09-12,BHN-KRT,Kertas Kado,Stock Out,-163,485,322,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,163
+MOV-0033,2025-09-12,BHN-KTU,Kartu Ucapan,Stock Out,-22,82,60,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,22
+MOV-0034,2025-09-12,BHN-KWT,Kawat Bunga,Stock Out,-6,112,106,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,6
+MOV-0035,2025-09-12,BHN-LEM,Lem Tembak Refill,Stock Out,-2,10,8,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,2
+MOV-0036,2025-09-12,BHN-PTA,Pita Satin,Stock Out,-34,252,218,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,34
+MOV-0037,2025-09-12,BHN-SNK,Aneka Snack,Stock Out,-5,13,8,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W37,2025-09,2025-09-08,4,False,5
+MOV-0038,2025-09-13,BGS-LLY,Bunga Satuan,Stock Out,-3,143,140,tangkai,Penjualan,Penjualan Lily,SLS-00034,2025-09,2025-09-08,5,True,3
+MOV-0039,2025-09-13,BGS-LLY,Bunga Satuan,Stock Out,-2,140,138,tangkai,Penjualan,Penjualan Lily,SLS-00035,2025-09,2025-09-08,5,True,2
+MOV-0040,2025-09-13,BHN-KTU,Kartu Ucapan,Adjustment,-1,60,59,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0005,2025-09,2025-09-08,5,True,1
+MOV-0041,2025-09-15,BGS-TLP,Bunga Satuan,Stock In,11,131,142,tangkai,Pembelian,Pembelian bunga satuan,PO-0007,2025-09,2025-09-15,0,False,11
+MOV-0042,2025-09-16,BGS-MWR,Bunga Satuan,Stock Out,-2,247,245,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00041,2025-09,2025-09-15,1,False,2
+MOV-0043,2025-09-18,BHN-BNK,Boneka Wisuda,Stock In,101,10,111,pcs,Pembelian,Pembelian bahan pendukung,PO-0008,2025-09,2025-09-15,3,False,101
+MOV-0044,2025-09-18,BHN-KTU,Kartu Ucapan,Stock In,133,59,192,pcs,Pembelian,Pembelian bahan pendukung,PO-0008,2025-09,2025-09-15,3,False,133
+MOV-0045,2025-09-18,BHN-SNK,Aneka Snack,Stock In,134,8,142,pak,Pembelian,Pembelian bahan pendukung,PO-0008,2025-09,2025-09-15,3,False,134
+MOV-0046,2025-09-19,BGS-MWR,Bunga Satuan,Stock In,11,245,256,tangkai,Pembelian,Pembelian bunga satuan,PO-0009,2025-09,2025-09-15,4,False,11
+MOV-0047,2025-09-19,BHN-BNK,Boneka Wisuda,Stock Out,-7,111,104,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,7
+MOV-0048,2025-09-19,BHN-BOX,Kotak Hampers,Stock Out,-4,13,9,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,4
+MOV-0049,2025-09-19,BHN-CLP,Kertas Cellophane,Stock Out,-84,215,131,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,84
+MOV-0050,2025-09-19,BHN-ISL,Isolasi Dobel,Stock Out,-2,6,4,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,2
+MOV-0051,2025-09-19,BHN-KRT,Kertas Kado,Stock Out,-134,322,188,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,134
+MOV-0052,2025-09-19,BHN-KTU,Kartu Ucapan,Stock Out,-17,192,175,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,17
+MOV-0053,2025-09-19,BHN-KWT,Kawat Bunga,Stock Out,-3,106,103,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,3
+MOV-0054,2025-09-19,BHN-LEM,Lem Tembak Refill,Stock Out,-1,8,7,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,1
+MOV-0055,2025-09-19,BHN-PTA,Pita Satin,Stock Out,-55,218,163,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,55
+MOV-0056,2025-09-19,BHN-SNK,Aneka Snack,Stock Out,-5,142,137,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W38,2025-09,2025-09-15,4,False,5
+MOV-0057,2025-09-22,BHN-KWT,Kawat Bunga,Adjustment,-4,103,99,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0006,2025-09,2025-09-22,0,False,4
+MOV-0058,2025-09-25,BHN-ART,Bunga Artificial Mix,Stock In,104,3,107,ikat,Pembelian,Pembelian bahan pendukung,PO-0010,2025-09,2025-09-22,3,False,104
+MOV-0059,2025-09-25,BHN-BOX,Kotak Hampers,Stock In,87,9,96,box,Pembelian,Pembelian bahan pendukung,PO-0010,2025-09,2025-09-22,3,False,87
+MOV-0060,2025-09-25,BHN-FMF,Foam Floral,Stock In,201,20,221,pcs,Pembelian,Pembelian bahan pendukung,PO-0010,2025-09,2025-09-22,3,False,201
+MOV-0061,2025-09-25,BHN-ISL,Isolasi Dobel,Stock In,58,4,62,pcs,Pembelian,Pembelian bahan pendukung,PO-0010,2025-09,2025-09-22,3,False,58
+MOV-0062,2025-09-25,BHN-LEM,Lem Tembak Refill,Stock In,38,7,45,pak,Pembelian,Pembelian bahan pendukung,PO-0010,2025-09,2025-09-22,3,False,38
+MOV-0063,2025-09-25,BGS-LLY,Bunga Satuan,Stock Out,-2,138,136,tangkai,Penjualan,Penjualan Lily,SLS-00069,2025-09,2025-09-22,3,False,2
+MOV-0064,2025-09-25,BGS-MWR,Bunga Satuan,Stock Out,-4,256,252,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00070,2025-09,2025-09-22,3,False,4
+MOV-0065,2025-09-26,BHN-KRT,Kertas Kado,Stock In,277,188,465,lembar,Pembelian,Pembelian bahan pendukung,PO-0011,2025-09,2025-09-22,4,False,277
+MOV-0066,2025-09-26,BHN-PTA,Pita Satin,Stock In,223,163,386,meter,Pembelian,Pembelian bahan pendukung,PO-0011,2025-09,2025-09-22,4,False,223
+MOV-0067,2025-09-26,BHN-ART,Bunga Artificial Mix,Stock Out,-6,107,101,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,6
+MOV-0068,2025-09-26,BHN-BNK,Boneka Wisuda,Stock Out,-6,104,98,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,6
+MOV-0069,2025-09-26,BHN-BOX,Kotak Hampers,Stock Out,-6,96,90,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,6
+MOV-0070,2025-09-26,BHN-CLP,Kertas Cellophane,Stock Out,-38,131,93,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,38
+MOV-0071,2025-09-26,BHN-FMF,Foam Floral,Stock Out,-14,221,207,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,14
+MOV-0072,2025-09-26,BHN-ISL,Isolasi Dobel,Stock Out,-2,62,60,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,2
+MOV-0073,2025-09-26,BHN-KRT,Kertas Kado,Stock Out,-202,465,263,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,202
+MOV-0074,2025-09-26,BHN-KTU,Kartu Ucapan,Stock Out,-15,175,160,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,15
+MOV-0075,2025-09-26,BHN-KWT,Kawat Bunga,Stock Out,-4,99,95,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,4
+MOV-0076,2025-09-26,BHN-LEM,Lem Tembak Refill,Stock Out,-4,45,41,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,4
+MOV-0077,2025-09-26,BHN-PTA,Pita Satin,Stock Out,-93,386,293,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,93
+MOV-0078,2025-09-26,BHN-SNK,Aneka Snack,Stock Out,-4,137,133,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W39,2025-09,2025-09-22,4,False,4
+MOV-0079,2025-09-27,BGS-LLY,Bunga Satuan,Stock Out,-3,136,133,tangkai,Penjualan,Penjualan Lily,SLS-00077,2025-09,2025-09-22,5,True,3
+MOV-0080,2025-09-28,BGS-TLP,Bunga Satuan,Stock Out,-3,142,139,tangkai,Penjualan,Penjualan Tulip,SLS-00081,2025-09,2025-09-22,6,True,3
+MOV-0081,2025-09-29,BHN-CLP,Kertas Cellophane,Stock In,214,93,307,lembar,Pembelian,Pembelian bahan pendukung,PO-0012,2025-09,2025-09-29,0,False,214
+MOV-0082,2025-09-29,BGS-MWR,Bunga Satuan,Stock Out,-3,252,249,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00082,2025-09,2025-09-29,0,False,3
+MOV-0083,2025-09-29,BGS-TLP,Bunga Satuan,Adjustment,-2,139,137,tangkai,Susut/Rusak,Bunga layu,ADJ-0007,2025-09,2025-09-29,0,False,2
+MOV-0084,2025-10-02,BGS-MWR,Bunga Satuan,Stock Out,-3,249,246,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00090,2025-10,2025-09-29,3,False,3
+MOV-0085,2025-10-03,BGS-LLY,Bunga Satuan,Stock In,10,133,143,tangkai,Pembelian,Pembelian bunga satuan,PO-0013,2025-10,2025-09-29,4,False,10
+MOV-0086,2025-10-03,BHN-ART,Bunga Artificial Mix,Stock Out,-6,101,95,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,6
+MOV-0087,2025-10-03,BHN-BNK,Boneka Wisuda,Stock Out,-5,98,93,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,5
+MOV-0088,2025-10-03,BHN-BOX,Kotak Hampers,Stock Out,-9,90,81,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,9
+MOV-0089,2025-10-03,BHN-CLP,Kertas Cellophane,Stock Out,-39,307,268,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,39
+MOV-0090,2025-10-03,BHN-FMF,Foam Floral,Stock Out,-6,207,201,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,6
+MOV-0091,2025-10-03,BHN-ISL,Isolasi Dobel,Stock Out,-1,60,59,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,1
+MOV-0092,2025-10-03,BHN-KRT,Kertas Kado,Stock Out,-173,263,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,173
+MOV-0093,2025-10-03,BHN-KTU,Kartu Ucapan,Stock Out,-15,160,145,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,15
+MOV-0094,2025-10-03,BHN-KWT,Kawat Bunga,Stock Out,-4,95,91,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,4
+MOV-0095,2025-10-03,BHN-LEM,Lem Tembak Refill,Stock Out,-3,41,38,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,3
+MOV-0096,2025-10-03,BHN-PTA,Pita Satin,Stock Out,-87,293,206,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,87
+MOV-0097,2025-10-03,BHN-SNK,Aneka Snack,Stock Out,-4,133,129,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W40,2025-10,2025-09-29,4,False,4
+MOV-0098,2025-10-03,BHN-SNK,Aneka Snack,Adjustment,-1,129,128,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0008,2025-10,2025-09-29,4,False,1
+MOV-0099,2025-10-05,BGS-LLY,Bunga Satuan,Stock Out,-2,143,141,tangkai,Penjualan,Penjualan Lily,SLS-00099,2025-10,2025-09-29,6,True,2
+MOV-0100,2025-10-07,BGS-MWR,Bunga Satuan,Stock In,10,246,256,tangkai,Pembelian,Pembelian bunga satuan,PO-0014,2025-10,2025-10-06,1,False,10
+MOV-0101,2025-10-08,BHN-KRT,Kertas Kado,Stock In,238,90,328,lembar,Pembelian,Pembelian bahan pendukung,PO-0015,2025-10,2025-10-06,2,False,238
+MOV-0102,2025-10-08,BGS-TLP,Bunga Satuan,Stock Out,-3,137,134,tangkai,Penjualan,Penjualan Tulip,SLS-00109,2025-10,2025-10-06,2,False,3
+MOV-0103,2025-10-09,BGS-LLY,Bunga Satuan,Stock Out,-2,141,139,tangkai,Penjualan,Penjualan Lily,SLS-00111,2025-10,2025-10-06,3,False,2
+MOV-0104,2025-10-10,BHN-ART,Bunga Artificial Mix,Stock Out,-4,95,91,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,4
+MOV-0105,2025-10-10,BHN-BNK,Boneka Wisuda,Stock Out,-9,93,84,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,9
+MOV-0106,2025-10-10,BHN-BOX,Kotak Hampers,Stock Out,-5,81,76,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,5
+MOV-0107,2025-10-10,BHN-FMF,Foam Floral,Stock Out,-5,201,196,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,5
+MOV-0108,2025-10-10,BHN-ISL,Isolasi Dobel,Stock Out,-2,59,57,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,2
+MOV-0109,2025-10-10,BHN-KRT,Kertas Kado,Stock Out,-70,328,258,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,70
+MOV-0110,2025-10-10,BHN-KTU,Kartu Ucapan,Stock Out,-22,145,123,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,22
+MOV-0111,2025-10-10,BHN-KWT,Kawat Bunga,Stock Out,-3,91,88,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,3
+MOV-0112,2025-10-10,BHN-LEM,Lem Tembak Refill,Stock Out,-2,38,36,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,2
+MOV-0113,2025-10-10,BHN-PTA,Pita Satin,Stock Out,-85,206,121,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,85
+MOV-0114,2025-10-10,BHN-SNK,Aneka Snack,Stock Out,-7,128,121,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W41,2025-10,2025-10-06,4,False,7
+MOV-0115,2025-10-11,BGS-MWR,Bunga Satuan,Stock In,10,256,266,tangkai,Pembelian,Pembelian bunga satuan,PO-0016,2025-10,2025-10-06,5,True,10
+MOV-0116,2025-10-11,BHN-KWT,Kawat Bunga,Adjustment,-3,88,85,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0009,2025-10,2025-10-06,5,True,3
+MOV-0117,2025-10-12,BGS-MWR,Bunga Satuan,Adjustment,-2,266,264,tangkai,Susut/Rusak,Bunga layu,ADJ-0010,2025-10,2025-10-06,6,True,2
+MOV-0118,2025-10-12,BHN-LEM,Lem Tembak Refill,Adjustment,-1,36,35,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0011,2025-10,2025-10-06,6,True,1
+MOV-0119,2025-10-14,BHN-PTA,Pita Satin,Stock In,224,121,345,meter,Pembelian,Pembelian bahan pendukung,PO-0017,2025-10,2025-10-13,1,False,224
+MOV-0120,2025-10-15,BGS-MWR,Bunga Satuan,Stock In,11,264,275,tangkai,Pembelian,Pembelian bunga satuan,PO-0018,2025-10,2025-10-13,2,False,11
+MOV-0121,2025-10-16,BGS-MWR,Bunga Satuan,Stock Out,-3,275,272,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00132,2025-10,2025-10-13,3,False,3
+MOV-0122,2025-10-17,BHN-ART,Bunga Artificial Mix,Stock Out,-4,91,87,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,4
+MOV-0123,2025-10-17,BHN-BNK,Boneka Wisuda,Stock Out,-11,84,73,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,11
+MOV-0124,2025-10-17,BHN-CLP,Kertas Cellophane,Stock Out,-52,268,216,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,52
+MOV-0125,2025-10-17,BHN-FMF,Foam Floral,Stock Out,-13,196,183,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,13
+MOV-0126,2025-10-17,BHN-ISL,Isolasi Dobel,Stock Out,-3,57,54,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,3
+MOV-0127,2025-10-17,BHN-KRT,Kertas Kado,Stock Out,-125,258,133,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,125
+MOV-0128,2025-10-17,BHN-KTU,Kartu Ucapan,Stock Out,-39,123,84,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,39
+MOV-0129,2025-10-17,BHN-KWT,Kawat Bunga,Stock Out,-3,85,82,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,3
+MOV-0130,2025-10-17,BHN-LEM,Lem Tembak Refill,Stock Out,-2,35,33,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,2
+MOV-0131,2025-10-17,BHN-PTA,Pita Satin,Stock Out,-55,345,290,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,55
+MOV-0132,2025-10-17,BHN-SNK,Aneka Snack,Stock Out,-6,121,115,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W42,2025-10,2025-10-13,4,False,6
+MOV-0133,2025-10-18,BGS-BBR,Bunga Satuan,Adjustment,-1,169,168,tangkai,Susut/Rusak,Bunga layu,ADJ-0012,2025-10,2025-10-13,5,True,1
+MOV-0134,2025-10-19,BGS-LLY,Bunga Satuan,Adjustment,-2,139,137,tangkai,Susut/Rusak,Bunga layu,ADJ-0013,2025-10,2025-10-13,6,True,2
+MOV-0135,2025-10-20,BGS-BBR,Bunga Satuan,Adjustment,-1,168,167,tangkai,Susut/Rusak,Bunga layu,ADJ-0014,2025-10,2025-10-20,0,False,1
+MOV-0136,2025-10-21,BGS-MWR,Bunga Satuan,Stock Out,-3,272,269,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00146,2025-10,2025-10-20,1,False,3
+MOV-0137,2025-10-21,BHN-CLP,Kertas Cellophane,Adjustment,-1,216,215,lembar,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0015,2025-10,2025-10-20,1,False,1
+MOV-0138,2025-10-22,BHN-CLP,Kertas Cellophane,Stock In,213,215,428,lembar,Pembelian,Pembelian bahan pendukung,PO-0019,2025-10,2025-10-20,2,False,213
+MOV-0139,2025-10-22,BGS-LLY,Bunga Satuan,Stock Out,-3,137,134,tangkai,Penjualan,Penjualan Lily,SLS-00151,2025-10,2025-10-20,2,False,3
+MOV-0140,2025-10-22,BGS-MWR,Bunga Satuan,Stock Out,-7,269,262,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00150,2025-10,2025-10-20,2,False,7
+MOV-0141,2025-10-24,BHN-KRT,Kertas Kado,Stock In,257,133,390,lembar,Pembelian,Pembelian bahan pendukung,PO-0020,2025-10,2025-10-20,4,False,257
+MOV-0142,2025-10-24,BHN-PTA,Pita Satin,Stock In,223,290,513,meter,Pembelian,Pembelian bahan pendukung,PO-0020,2025-10,2025-10-20,4,False,223
+MOV-0143,2025-10-24,BHN-ART,Bunga Artificial Mix,Stock Out,-6,87,81,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,6
+MOV-0144,2025-10-24,BHN-BNK,Boneka Wisuda,Stock Out,-7,73,66,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,7
+MOV-0145,2025-10-24,BHN-BOX,Kotak Hampers,Stock Out,-5,76,71,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,5
+MOV-0146,2025-10-24,BHN-CLP,Kertas Cellophane,Stock Out,-38,428,390,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,38
+MOV-0147,2025-10-24,BHN-FMF,Foam Floral,Stock Out,-16,183,167,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,16
+MOV-0148,2025-10-24,BHN-ISL,Isolasi Dobel,Stock Out,-3,54,51,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,3
+MOV-0149,2025-10-24,BHN-KRT,Kertas Kado,Stock Out,-126,390,264,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,126
+MOV-0150,2025-10-24,BHN-KTU,Kartu Ucapan,Stock Out,-26,84,58,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,26
+MOV-0151,2025-10-24,BHN-KWT,Kawat Bunga,Stock Out,-2,82,80,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,2
+MOV-0152,2025-10-24,BHN-LEM,Lem Tembak Refill,Stock Out,-2,33,31,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,2
+MOV-0153,2025-10-24,BHN-PTA,Pita Satin,Stock Out,-63,513,450,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,63
+MOV-0154,2025-10-24,BHN-SNK,Aneka Snack,Stock Out,-5,115,110,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W43,2025-10,2025-10-20,4,False,5
+MOV-0155,2025-10-24,BGS-LLY,Bunga Satuan,Adjustment,-1,134,133,tangkai,Susut/Rusak,Bunga layu,ADJ-0016,2025-10,2025-10-20,4,False,1
+MOV-0156,2025-10-24,BGS-MWR,Bunga Satuan,Adjustment,-1,262,261,tangkai,Susut/Rusak,Bunga layu,ADJ-0017,2025-10,2025-10-20,4,False,1
+MOV-0157,2025-10-24,BHN-BNK,Boneka Wisuda,Adjustment,-2,66,64,pcs,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0018,2025-10,2025-10-20,4,False,2
+MOV-0158,2025-10-25,BHN-KTU,Kartu Ucapan,Adjustment,-1,58,57,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0019,2025-10,2025-10-20,5,True,1
+MOV-0159,2025-10-26,BGS-LLY,Bunga Satuan,Stock Out,-3,133,130,tangkai,Penjualan,Penjualan Lily,SLS-00163,2025-10,2025-10-20,6,True,3
+MOV-0160,2025-10-26,BGS-MWR,Bunga Satuan,Adjustment,-3,261,258,tangkai,Susut/Rusak,Bunga layu,ADJ-0020,2025-10,2025-10-20,6,True,3
+MOV-0161,2025-10-27,BHN-KWT,Kawat Bunga,Adjustment,-1,80,79,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0021,2025-10,2025-10-27,0,False,1
+MOV-0162,2025-10-28,BGS-LLY,Bunga Satuan,Adjustment,-1,130,129,tangkai,Susut/Rusak,Bunga layu,ADJ-0022,2025-10,2025-10-27,1,False,1
+MOV-0163,2025-10-29,BGS-BBR,Bunga Satuan,Adjustment,-2,167,165,tangkai,Susut/Rusak,Bunga layu,ADJ-0023,2025-10,2025-10-27,2,False,2
+MOV-0164,2025-10-30,BGS-BBR,Bunga Satuan,Adjustment,-3,165,162,tangkai,Susut/Rusak,Bunga layu,ADJ-0024,2025-10,2025-10-27,3,False,3
+MOV-0165,2025-10-30,BHN-KWT,Kawat Bunga,Adjustment,-1,79,78,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0025,2025-10,2025-10-27,3,False,1
+MOV-0166,2025-10-31,BHN-KRT,Kertas Kado,Stock In,258,264,522,lembar,Pembelian,Pembelian bahan pendukung,PO-0021,2025-10,2025-10-27,4,False,258
+MOV-0167,2025-10-31,BHN-KTU,Kartu Ucapan,Stock In,133,57,190,pcs,Pembelian,Pembelian bahan pendukung,PO-0021,2025-10,2025-10-27,4,False,133
+MOV-0168,2025-10-31,BHN-ART,Bunga Artificial Mix,Stock Out,-10,81,71,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,10
+MOV-0169,2025-10-31,BHN-BNK,Boneka Wisuda,Stock Out,-8,64,56,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,8
+MOV-0170,2025-10-31,BHN-BOX,Kotak Hampers,Stock Out,-4,71,67,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,4
+MOV-0171,2025-10-31,BHN-CLP,Kertas Cellophane,Stock Out,-53,390,337,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,53
+MOV-0172,2025-10-31,BHN-ISL,Isolasi Dobel,Stock Out,-3,51,48,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,3
+MOV-0173,2025-10-31,BHN-KRT,Kertas Kado,Stock Out,-129,522,393,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,129
+MOV-0174,2025-10-31,BHN-KTU,Kartu Ucapan,Stock Out,-34,190,156,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,34
+MOV-0175,2025-10-31,BHN-KWT,Kawat Bunga,Stock Out,-2,78,76,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,2
+MOV-0176,2025-10-31,BHN-LEM,Lem Tembak Refill,Stock Out,-2,31,29,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,2
+MOV-0177,2025-10-31,BHN-PTA,Pita Satin,Stock Out,-75,450,375,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W44,2025-10,2025-10-27,4,False,75
+MOV-0178,2025-11-01,BGS-MWR,Bunga Satuan,Adjustment,-2,258,256,tangkai,Susut/Rusak,Bunga layu,ADJ-0026,2025-11,2025-10-27,5,True,2
+MOV-0179,2025-11-02,BGS-BBR,Bunga Satuan,Stock Out,-4,162,158,tangkai,Penjualan,Penjualan Baby Breath,SLS-00184,2025-11,2025-10-27,6,True,4
+MOV-0180,2025-11-02,BGS-MWR,Bunga Satuan,Stock Out,-4,256,252,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00185,2025-11,2025-10-27,6,True,4
+MOV-0181,2025-11-02,BHN-KTU,Kartu Ucapan,Adjustment,-1,156,155,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0027,2025-11,2025-10-27,6,True,1
+MOV-0182,2025-11-03,BGS-TLP,Bunga Satuan,Stock In,11,134,145,tangkai,Pembelian,Pembelian bunga satuan,PO-0022,2025-11,2025-11-03,0,False,11
+MOV-0183,2025-11-03,BGS-BBR,Bunga Satuan,Stock Out,-1,158,157,tangkai,Penjualan,Penjualan Baby Breath,SLS-00189,2025-11,2025-11-03,0,False,1
+MOV-0184,2025-11-03,BGS-LLY,Bunga Satuan,Stock Out,-5,129,124,tangkai,Penjualan,Penjualan Lily,SLS-00190,2025-11,2025-11-03,0,False,5
+MOV-0185,2025-11-07,BGS-TLP,Bunga Satuan,Stock In,11,145,156,tangkai,Pembelian,Pembelian bunga satuan,PO-0023,2025-11,2025-11-03,4,False,11
+MOV-0186,2025-11-07,BHN-BNK,Boneka Wisuda,Stock Out,-10,56,46,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,10
+MOV-0187,2025-11-07,BHN-BOX,Kotak Hampers,Stock Out,-3,67,64,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,3
+MOV-0188,2025-11-07,BHN-CLP,Kertas Cellophane,Stock Out,-120,337,217,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,120
+MOV-0189,2025-11-07,BHN-FMF,Foam Floral,Stock Out,-18,167,149,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,18
+MOV-0190,2025-11-07,BHN-ISL,Isolasi Dobel,Stock Out,-2,48,46,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,2
+MOV-0191,2025-11-07,BHN-KRT,Kertas Kado,Stock Out,-128,393,265,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,128
+MOV-0192,2025-11-07,BHN-KTU,Kartu Ucapan,Stock Out,-26,155,129,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,26
+MOV-0193,2025-11-07,BHN-KWT,Kawat Bunga,Stock Out,-8,76,68,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,8
+MOV-0194,2025-11-07,BHN-LEM,Lem Tembak Refill,Stock Out,-2,29,27,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,2
+MOV-0195,2025-11-07,BHN-PTA,Pita Satin,Stock Out,-134,375,241,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,134
+MOV-0196,2025-11-07,BHN-SNK,Aneka Snack,Stock Out,-8,110,102,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W45,2025-11,2025-11-03,4,False,8
+MOV-0197,2025-11-07,BHN-CLP,Kertas Cellophane,Adjustment,-3,217,214,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0028,2025-11,2025-11-03,4,False,3
+MOV-0198,2025-11-08,BGS-LLY,Bunga Satuan,Stock Out,-3,124,121,tangkai,Penjualan,Penjualan Lily,SLS-00208,2025-11,2025-11-03,5,True,3
+MOV-0199,2025-11-10,BHN-CLP,Kertas Cellophane,Stock In,214,214,428,lembar,Pembelian,Pembelian bahan pendukung,PO-0024,2025-11,2025-11-10,0,False,214
+MOV-0200,2025-11-11,BGS-MWR,Bunga Satuan,Stock In,10,252,262,tangkai,Pembelian,Pembelian bunga satuan,PO-0025,2025-11,2025-11-10,1,False,10
+MOV-0201,2025-11-12,BGS-MWR,Bunga Satuan,Adjustment,-1,262,261,tangkai,Susut/Rusak,Bunga layu,ADJ-0029,2025-11,2025-11-10,2,False,1
+MOV-0202,2025-11-13,BGS-LLY,Bunga Satuan,Stock Out,-4,121,117,tangkai,Penjualan,Penjualan Lily,SLS-00225,2025-11,2025-11-10,3,False,4
+MOV-0203,2025-11-14,BHN-ART,Bunga Artificial Mix,Stock Out,-5,71,66,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,5
+MOV-0204,2025-11-14,BHN-BNK,Boneka Wisuda,Stock Out,-5,46,41,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,5
+MOV-0205,2025-11-14,BHN-BOX,Kotak Hampers,Stock Out,-5,64,59,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,5
+MOV-0206,2025-11-14,BHN-CLP,Kertas Cellophane,Stock Out,-129,428,299,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,129
+MOV-0207,2025-11-14,BHN-FMF,Foam Floral,Stock Out,-13,149,136,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,13
+MOV-0208,2025-11-14,BHN-ISL,Isolasi Dobel,Stock Out,-4,46,42,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,4
+MOV-0209,2025-11-14,BHN-KRT,Kertas Kado,Stock Out,-107,265,158,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,107
+MOV-0210,2025-11-14,BHN-KTU,Kartu Ucapan,Stock Out,-34,129,95,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,34
+MOV-0211,2025-11-14,BHN-KWT,Kawat Bunga,Stock Out,-6,68,62,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,6
+MOV-0212,2025-11-14,BHN-LEM,Lem Tembak Refill,Stock Out,-4,27,23,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,4
+MOV-0213,2025-11-14,BHN-PTA,Pita Satin,Stock Out,-156,241,85,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,156
+MOV-0214,2025-11-14,BHN-SNK,Aneka Snack,Stock Out,-11,102,91,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W46,2025-11,2025-11-10,4,False,11
+MOV-0215,2025-11-15,BGS-BBR,Bunga Satuan,Stock In,10,157,167,tangkai,Pembelian,Pembelian bunga satuan,PO-0026,2025-11,2025-11-10,5,True,10
+MOV-0216,2025-11-15,BGS-TLP,Bunga Satuan,Stock Out,-1,156,155,tangkai,Penjualan,Penjualan Tulip,SLS-00235,2025-11,2025-11-10,5,True,1
+MOV-0217,2025-11-16,BGS-BBR,Bunga Satuan,Stock Out,-3,167,164,tangkai,Penjualan,Penjualan Baby Breath,SLS-00240,2025-11,2025-11-10,6,True,3
+MOV-0218,2025-11-16,BGS-MWR,Bunga Satuan,Stock Out,-3,261,258,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00241,2025-11,2025-11-10,6,True,3
+MOV-0219,2025-11-16,BGS-TLP,Bunga Satuan,Adjustment,-2,155,153,tangkai,Susut/Rusak,Bunga layu,ADJ-0030,2025-11,2025-11-10,6,True,2
+MOV-0220,2025-11-16,BHN-BOX,Kotak Hampers,Adjustment,-6,59,53,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0031,2025-11,2025-11-10,6,True,6
+MOV-0221,2025-11-18,BHN-PTA,Pita Satin,Stock In,223,85,308,meter,Pembelian,Pembelian bahan pendukung,PO-0027,2025-11,2025-11-17,1,False,223
+MOV-0222,2025-11-19,BGS-MWR,Bunga Satuan,Stock In,10,258,268,tangkai,Pembelian,Pembelian bunga satuan,PO-0028,2025-11,2025-11-17,2,False,10
+MOV-0223,2025-11-19,BGS-BBR,Bunga Satuan,Adjustment,-2,164,162,tangkai,Susut/Rusak,Bunga layu,ADJ-0032,2025-11,2025-11-17,2,False,2
+MOV-0224,2025-11-19,BGS-MWR,Bunga Satuan,Adjustment,-6,268,262,tangkai,Susut/Rusak,Bunga layu,ADJ-0033,2025-11,2025-11-17,2,False,6
+MOV-0225,2025-11-19,BHN-ISL,Isolasi Dobel,Adjustment,-5,42,37,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0034,2025-11,2025-11-17,2,False,5
+MOV-0226,2025-11-19,BHN-KWT,Kawat Bunga,Adjustment,-4,62,58,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0035,2025-11,2025-11-17,2,False,4
+MOV-0227,2025-11-20,BHN-KRT,Kertas Kado,Stock In,346,158,504,lembar,Pembelian,Pembelian bahan pendukung,PO-0029,2025-11,2025-11-17,3,False,346
+MOV-0228,2025-11-21,BGS-LLY,Bunga Satuan,Stock Out,-3,117,114,tangkai,Penjualan,Penjualan Lily,SLS-00255,2025-11,2025-11-17,4,False,3
+MOV-0229,2025-11-21,BHN-ART,Bunga Artificial Mix,Stock Out,-3,66,63,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,3
+MOV-0230,2025-11-21,BHN-BNK,Boneka Wisuda,Stock Out,-16,41,25,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,16
+MOV-0231,2025-11-21,BHN-BOX,Kotak Hampers,Stock Out,-6,53,47,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,6
+MOV-0232,2025-11-21,BHN-CLP,Kertas Cellophane,Stock Out,-63,299,236,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,63
+MOV-0233,2025-11-21,BHN-FMF,Foam Floral,Stock Out,-14,136,122,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,14
+MOV-0234,2025-11-21,BHN-ISL,Isolasi Dobel,Stock Out,-5,37,32,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,5
+MOV-0235,2025-11-21,BHN-KRT,Kertas Kado,Stock Out,-107,504,397,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,107
+MOV-0236,2025-11-21,BHN-KTU,Kartu Ucapan,Stock Out,-22,95,73,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,22
+MOV-0237,2025-11-21,BHN-KWT,Kawat Bunga,Stock Out,-4,58,54,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,4
+MOV-0238,2025-11-21,BHN-LEM,Lem Tembak Refill,Stock Out,-2,23,21,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,2
+MOV-0239,2025-11-21,BHN-PTA,Pita Satin,Stock Out,-106,308,202,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,106
+MOV-0240,2025-11-21,BHN-SNK,Aneka Snack,Stock Out,-7,91,84,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W47,2025-11,2025-11-17,4,False,7
+MOV-0241,2025-11-21,BHN-PTA,Pita Satin,Adjustment,-2,202,200,meter,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0036,2025-11,2025-11-17,4,False,2
+MOV-0242,2025-11-23,BGS-BBR,Bunga Satuan,Stock In,10,162,172,tangkai,Pembelian,Pembelian bunga satuan,PO-0030,2025-11,2025-11-17,6,True,10
+MOV-0243,2025-11-24,BGS-MWR,Bunga Satuan,Stock Out,-1,262,261,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00269,2025-11,2025-11-24,0,False,1
+MOV-0244,2025-11-25,BHN-CLP,Kertas Cellophane,Stock In,214,236,450,lembar,Pembelian,Pembelian bahan pendukung,PO-0031,2025-11,2025-11-24,1,False,214
+MOV-0245,2025-11-26,BGS-BBR,Bunga Satuan,Adjustment,-1,172,171,tangkai,Susut/Rusak,Bunga layu,ADJ-0037,2025-11,2025-11-24,2,False,1
+MOV-0246,2025-11-27,BGS-MWR,Bunga Satuan,Stock In,11,261,272,tangkai,Pembelian,Pembelian bunga satuan,PO-0032,2025-11,2025-11-24,3,False,11
+MOV-0247,2025-11-27,BHN-BNK,Boneka Wisuda,Stock In,162,25,187,pcs,Pembelian,Pembelian bahan pendukung,PO-0033,2025-11,2025-11-24,3,False,162
+MOV-0248,2025-11-27,BGS-MWR,Bunga Satuan,Stock Out,-4,272,268,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00281,2025-11,2025-11-24,3,False,4
+MOV-0249,2025-11-28,BHN-ART,Bunga Artificial Mix,Stock Out,-8,63,55,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,8
+MOV-0250,2025-11-28,BHN-BNK,Boneka Wisuda,Stock Out,-13,187,174,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,13
+MOV-0251,2025-11-28,BHN-BOX,Kotak Hampers,Stock Out,-9,47,38,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,9
+MOV-0252,2025-11-28,BHN-CLP,Kertas Cellophane,Stock Out,-86,450,364,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,86
+MOV-0253,2025-11-28,BHN-FMF,Foam Floral,Stock Out,-11,122,111,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,11
+MOV-0254,2025-11-28,BHN-ISL,Isolasi Dobel,Stock Out,-2,32,30,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,2
+MOV-0255,2025-11-28,BHN-KRT,Kertas Kado,Stock Out,-146,397,251,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,146
+MOV-0256,2025-11-28,BHN-KTU,Kartu Ucapan,Stock Out,-19,73,54,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,19
+MOV-0257,2025-11-28,BHN-KWT,Kawat Bunga,Stock Out,-5,54,49,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,5
+MOV-0258,2025-11-28,BHN-LEM,Lem Tembak Refill,Stock Out,-4,21,17,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,4
+MOV-0259,2025-11-28,BHN-PTA,Pita Satin,Stock Out,-142,200,58,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,142
+MOV-0260,2025-11-28,BHN-SNK,Aneka Snack,Stock Out,-10,84,74,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W48,2025-11,2025-11-24,4,False,10
+MOV-0261,2025-11-29,BGS-MWR,Bunga Satuan,Stock Out,-4,268,264,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00289,2025-11,2025-11-24,5,True,4
+MOV-0262,2025-11-29,BHN-KRT,Kertas Kado,Adjustment,-1,251,250,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0038,2025-11,2025-11-24,5,True,1
+MOV-0263,2025-11-29,BHN-KWT,Kawat Bunga,Adjustment,-1,49,48,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0039,2025-11,2025-11-24,5,True,1
+MOV-0264,2025-11-30,BHN-KRT,Kertas Kado,Adjustment,-3,250,247,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0040,2025-11,2025-11-24,6,True,3
+MOV-0265,2025-12-02,BHN-KTU,Kartu Ucapan,Stock In,133,54,187,pcs,Pembelian,Pembelian bahan pendukung,PO-0034,2025-12,2025-12-01,1,False,133
+MOV-0266,2025-12-03,BGS-BBR,Bunga Satuan,Stock In,10,171,181,tangkai,Pembelian,Pembelian bunga satuan,PO-0035,2025-12,2025-12-01,2,False,10
+MOV-0267,2025-12-03,BHN-PTA,Pita Satin,Stock In,236,58,294,meter,Pembelian,Pembelian bahan pendukung,PO-0036,2025-12,2025-12-01,2,False,236
+MOV-0268,2025-12-03,BGS-LLY,Bunga Satuan,Stock Out,-4,114,110,tangkai,Penjualan,Penjualan Lily,SLS-00310,2025-12,2025-12-01,2,False,4
+MOV-0269,2025-12-03,BGS-TLP,Bunga Satuan,Stock Out,-2,153,151,tangkai,Penjualan,Penjualan Tulip,SLS-00311,2025-12,2025-12-01,2,False,2
+MOV-0270,2025-12-03,BGS-LLY,Bunga Satuan,Adjustment,-3,110,107,tangkai,Susut/Rusak,Bunga layu,ADJ-0041,2025-12,2025-12-01,2,False,3
+MOV-0271,2025-12-04,BGS-BBR,Bunga Satuan,Adjustment,-1,181,180,tangkai,Susut/Rusak,Bunga layu,ADJ-0042,2025-12,2025-12-01,3,False,1
+MOV-0272,2025-12-05,BHN-ART,Bunga Artificial Mix,Stock Out,-7,55,48,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,7
+MOV-0273,2025-12-05,BHN-BNK,Boneka Wisuda,Stock Out,-7,174,167,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,7
+MOV-0274,2025-12-05,BHN-BOX,Kotak Hampers,Stock Out,-11,38,27,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,11
+MOV-0275,2025-12-05,BHN-CLP,Kertas Cellophane,Stock Out,-169,364,195,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,169
+MOV-0276,2025-12-05,BHN-FMF,Foam Floral,Stock Out,-29,111,82,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,29
+MOV-0277,2025-12-05,BHN-ISL,Isolasi Dobel,Stock Out,-5,30,25,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,5
+MOV-0278,2025-12-05,BHN-KRT,Kertas Kado,Stock Out,-157,247,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,157
+MOV-0279,2025-12-05,BHN-KTU,Kartu Ucapan,Stock Out,-68,187,119,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,68
+MOV-0280,2025-12-05,BHN-KWT,Kawat Bunga,Stock Out,-7,48,41,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,7
+MOV-0281,2025-12-05,BHN-LEM,Lem Tembak Refill,Stock Out,-2,17,15,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,2
+MOV-0282,2025-12-05,BHN-PTA,Pita Satin,Stock Out,-90,294,204,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,90
+MOV-0283,2025-12-05,BHN-SNK,Aneka Snack,Stock Out,-11,74,63,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W49,2025-12,2025-12-01,4,False,11
+MOV-0284,2025-12-06,BHN-KRT,Kertas Kado,Stock In,169,90,259,lembar,Pembelian,Pembelian bahan pendukung,PO-0037,2025-12,2025-12-01,5,True,169
+MOV-0285,2025-12-07,BGS-MWR,Bunga Satuan,Stock In,10,264,274,tangkai,Pembelian,Pembelian bunga satuan,PO-0038,2025-12,2025-12-01,6,True,10
+MOV-0286,2025-12-08,BGS-BBR,Bunga Satuan,Stock Out,-4,180,176,tangkai,Penjualan,Penjualan Baby Breath,SLS-00331,2025-12,2025-12-08,0,False,4
+MOV-0287,2025-12-08,BGS-TLP,Bunga Satuan,Adjustment,-4,151,147,tangkai,Susut/Rusak,Bunga layu,ADJ-0043,2025-12,2025-12-08,0,False,4
+MOV-0288,2025-12-08,BHN-LEM,Lem Tembak Refill,Adjustment,-1,15,14,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0044,2025-12,2025-12-08,0,False,1
+MOV-0289,2025-12-09,BGS-BBR,Bunga Satuan,Stock Out,-3,176,173,tangkai,Penjualan,Penjualan Baby Breath,SLS-00337,2025-12,2025-12-08,1,False,3
+MOV-0290,2025-12-09,BGS-MWR,Bunga Satuan,Stock Out,-6,274,268,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00338,2025-12,2025-12-08,1,False,6
+MOV-0291,2025-12-09,BHN-BNK,Boneka Wisuda,Adjustment,-1,167,166,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0045,2025-12,2025-12-08,1,False,1
+MOV-0292,2025-12-10,BGS-MWR,Bunga Satuan,Stock Out,-2,268,266,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00344,2025-12,2025-12-08,2,False,2
+MOV-0293,2025-12-10,BGS-TLP,Bunga Satuan,Stock Out,-4,147,143,tangkai,Penjualan,Penjualan Tulip,SLS-00345,2025-12,2025-12-08,2,False,4
+MOV-0294,2025-12-11,BGS-TLP,Bunga Satuan,Stock In,11,143,154,tangkai,Pembelian,Pembelian bunga satuan,PO-0039,2025-12,2025-12-08,3,False,11
+MOV-0295,2025-12-12,BHN-CLP,Kertas Cellophane,Stock In,214,195,409,lembar,Pembelian,Pembelian bahan pendukung,PO-0040,2025-12,2025-12-08,4,False,214
+MOV-0296,2025-12-12,BHN-ART,Bunga Artificial Mix,Stock Out,-7,48,41,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,7
+MOV-0297,2025-12-12,BHN-BNK,Boneka Wisuda,Stock Out,-16,166,150,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,16
+MOV-0298,2025-12-12,BHN-BOX,Kotak Hampers,Stock Out,-7,27,20,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,7
+MOV-0299,2025-12-12,BHN-CLP,Kertas Cellophane,Stock Out,-81,409,328,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,81
+MOV-0300,2025-12-12,BHN-FMF,Foam Floral,Stock Out,-14,82,68,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,14
+MOV-0301,2025-12-12,BHN-ISL,Isolasi Dobel,Stock Out,-6,25,19,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,6
+MOV-0302,2025-12-12,BHN-KRT,Kertas Kado,Stock Out,-162,259,97,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,162
+MOV-0303,2025-12-12,BHN-KWT,Kawat Bunga,Stock Out,-7,41,34,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,7
+MOV-0304,2025-12-12,BHN-LEM,Lem Tembak Refill,Stock Out,-3,14,11,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,3
+MOV-0305,2025-12-12,BHN-PTA,Pita Satin,Stock Out,-53,204,151,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,53
+MOV-0306,2025-12-12,BHN-SNK,Aneka Snack,Stock Out,-11,63,52,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W50,2025-12,2025-12-08,4,False,11
+MOV-0307,2025-12-12,BGS-BBR,Bunga Satuan,Adjustment,-5,173,168,tangkai,Susut/Rusak,Bunga layu,ADJ-0046,2025-12,2025-12-08,4,False,5
+MOV-0308,2025-12-13,BGS-BBR,Bunga Satuan,Stock Out,-4,168,164,tangkai,Penjualan,Penjualan Baby Breath,SLS-00359,2025-12,2025-12-08,5,True,4
+MOV-0309,2025-12-13,BGS-MWR,Bunga Satuan,Stock Out,-2,266,264,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00358,2025-12,2025-12-08,5,True,2
+MOV-0310,2025-12-13,BHN-ISL,Isolasi Dobel,Adjustment,-1,19,18,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0047,2025-12,2025-12-08,5,True,1
+MOV-0311,2025-12-14,BHN-BOX,Kotak Hampers,Adjustment,-1,20,19,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0048,2025-12,2025-12-08,6,True,1
+MOV-0312,2025-12-14,BHN-CLP,Kertas Cellophane,Adjustment,-2,328,326,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0049,2025-12,2025-12-08,6,True,2
+MOV-0313,2025-12-15,BGS-MWR,Bunga Satuan,Stock In,10,264,274,tangkai,Pembelian,Pembelian bunga satuan,PO-0041,2025-12,2025-12-15,0,False,10
+MOV-0314,2025-12-15,BGS-LLY,Bunga Satuan,Adjustment,-1,107,106,tangkai,Susut/Rusak,Bunga layu,ADJ-0050,2025-12,2025-12-15,0,False,1
+MOV-0315,2025-12-16,BGS-MWR,Bunga Satuan,Adjustment,-3,274,271,tangkai,Susut/Rusak,Bunga layu,ADJ-0051,2025-12,2025-12-15,1,False,3
+MOV-0316,2025-12-16,BGS-MWR,Bunga Satuan,Adjustment,-1,271,270,tangkai,Susut/Rusak,Bunga layu,ADJ-0052,2025-12,2025-12-15,1,False,1
+MOV-0317,2025-12-16,BHN-KRT,Kertas Kado,Adjustment,-2,97,95,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0053,2025-12,2025-12-15,1,False,2
+MOV-0318,2025-12-17,BGS-BBR,Bunga Satuan,Adjustment,-1,164,163,tangkai,Susut/Rusak,Bunga layu,ADJ-0054,2025-12,2025-12-15,2,False,1
+MOV-0319,2025-12-17,BHN-BNK,Boneka Wisuda,Adjustment,-1,150,149,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0055,2025-12,2025-12-15,2,False,1
+MOV-0320,2025-12-18,BHN-KRT,Kertas Kado,Stock In,435,95,530,lembar,Pembelian,Pembelian bahan pendukung,PO-0042,2025-12,2025-12-15,3,False,435
+MOV-0321,2025-12-18,BGS-LLY,Bunga Satuan,Stock Out,-1,106,105,tangkai,Penjualan,Penjualan Lily,SLS-00381,2025-12,2025-12-15,3,False,1
+MOV-0322,2025-12-18,BGS-BBR,Bunga Satuan,Adjustment,-6,163,157,tangkai,Susut/Rusak,Bunga layu,ADJ-0056,2025-12,2025-12-15,3,False,6
+MOV-0323,2025-12-19,BGS-MWR,Bunga Satuan,Stock In,11,270,281,tangkai,Pembelian,Pembelian bunga satuan,PO-0043,2025-12,2025-12-15,4,False,11
+MOV-0324,2025-12-19,BHN-ART,Bunga Artificial Mix,Stock Out,-5,41,36,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,5
+MOV-0325,2025-12-19,BHN-BNK,Boneka Wisuda,Stock Out,-8,149,141,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,8
+MOV-0326,2025-12-19,BHN-BOX,Kotak Hampers,Stock Out,-9,19,10,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,9
+MOV-0327,2025-12-19,BHN-FMF,Foam Floral,Stock Out,-17,68,51,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,17
+MOV-0328,2025-12-19,BHN-ISL,Isolasi Dobel,Stock Out,-3,18,15,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,3
+MOV-0329,2025-12-19,BHN-KRT,Kertas Kado,Stock Out,-281,530,249,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,281
+MOV-0330,2025-12-19,BHN-KTU,Kartu Ucapan,Stock Out,-31,119,88,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,31
+MOV-0331,2025-12-19,BHN-KWT,Kawat Bunga,Stock Out,-1,34,33,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,1
+MOV-0332,2025-12-19,BHN-PTA,Pita Satin,Stock Out,-115,151,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,115
+MOV-0333,2025-12-19,BHN-SNK,Aneka Snack,Stock Out,-13,52,39,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W51,2025-12,2025-12-15,4,False,13
+MOV-0334,2025-12-20,BHN-BOX,Kotak Hampers,Stock In,153,10,163,box,Pembelian,Pembelian bahan pendukung,PO-0044,2025-12,2025-12-15,5,True,153
+MOV-0335,2025-12-20,BGS-MWR,Bunga Satuan,Stock Out,-3,281,278,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00389,2025-12,2025-12-15,5,True,3
+MOV-0336,2025-12-23,BGS-LLY,Bunga Satuan,Stock In,11,105,116,tangkai,Pembelian,Pembelian bunga satuan,PO-0045,2025-12,2025-12-22,1,False,11
+MOV-0337,2025-12-24,BHN-ISL,Isolasi Dobel,Adjustment,-4,15,11,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0057,2025-12,2025-12-22,2,False,4
+MOV-0338,2025-12-25,BHN-KTU,Kartu Ucapan,Adjustment,-1,88,87,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0058,2025-12,2025-12-22,3,False,1
+MOV-0339,2025-12-26,BHN-PTA,Pita Satin,Stock In,317,36,353,meter,Pembelian,Pembelian bahan pendukung,PO-0046,2025-12,2025-12-22,4,False,317
+MOV-0340,2025-12-26,BHN-ART,Bunga Artificial Mix,Stock Out,-10,36,26,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,10
+MOV-0341,2025-12-26,BHN-BNK,Boneka Wisuda,Stock Out,-13,141,128,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,13
+MOV-0342,2025-12-26,BHN-BOX,Kotak Hampers,Stock Out,-6,163,157,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,6
+MOV-0343,2025-12-26,BHN-CLP,Kertas Cellophane,Stock Out,-88,326,238,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,88
+MOV-0344,2025-12-26,BHN-FMF,Foam Floral,Stock Out,-23,51,28,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,23
+MOV-0345,2025-12-26,BHN-ISL,Isolasi Dobel,Stock Out,-2,11,9,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,2
+MOV-0346,2025-12-26,BHN-KRT,Kertas Kado,Stock Out,-159,249,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,159
+MOV-0347,2025-12-26,BHN-KTU,Kartu Ucapan,Stock Out,-34,87,53,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,34
+MOV-0348,2025-12-26,BHN-KWT,Kawat Bunga,Stock Out,-4,33,29,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,4
+MOV-0349,2025-12-26,BHN-LEM,Lem Tembak Refill,Stock Out,-2,11,9,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,2
+MOV-0350,2025-12-26,BHN-SNK,Aneka Snack,Stock Out,-13,39,26,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2025-W52,2025-12,2025-12-22,4,False,13
+MOV-0351,2025-12-26,BHN-KWT,Kawat Bunga,Adjustment,-2,29,27,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0059,2025-12,2025-12-22,4,False,2
+MOV-0352,2025-12-27,BGS-LLY,Bunga Satuan,Stock In,10,116,126,tangkai,Pembelian,Pembelian bunga satuan,PO-0047,2025-12,2025-12-22,5,True,10
+MOV-0353,2025-12-29,BHN-KTU,Kartu Ucapan,Stock In,133,53,186,pcs,Pembelian,Pembelian bahan pendukung,PO-0048,2025-12,2025-12-29,0,False,133
+MOV-0354,2025-12-30,BHN-KRT,Kertas Kado,Stock In,436,90,526,lembar,Pembelian,Pembelian bahan pendukung,PO-0049,2025-12,2025-12-29,1,False,436
+MOV-0355,2025-12-31,BGS-BBR,Bunga Satuan,Stock In,10,157,167,tangkai,Pembelian,Pembelian bunga satuan,PO-0050,2025-12,2025-12-29,2,False,10
+MOV-0356,2025-12-31,BGS-LLY,Bunga Satuan,Stock Out,-2,126,124,tangkai,Penjualan,Penjualan Lily,SLS-00429,2025-12,2025-12-29,2,False,2
+MOV-0357,2025-12-31,BGS-MWR,Bunga Satuan,Stock Out,-5,278,273,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00430,2025-12,2025-12-29,2,False,5
+MOV-0358,2025-12-31,BHN-FMF,Foam Floral,Adjustment,-2,28,26,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0060,2025-12,2025-12-29,2,False,2
+MOV-0359,2026-01-01,BGS-MWR,Bunga Satuan,Adjustment,-2,273,271,tangkai,Susut/Rusak,Bunga layu,ADJ-0061,2026-01,2025-12-29,3,False,2
+MOV-0360,2026-01-02,BHN-ART,Bunga Artificial Mix,Stock Out,-8,26,18,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,8
+MOV-0361,2026-01-02,BHN-BNK,Boneka Wisuda,Stock Out,-12,128,116,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,12
+MOV-0362,2026-01-02,BHN-BOX,Kotak Hampers,Stock Out,-15,157,142,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,15
+MOV-0363,2026-01-02,BHN-CLP,Kertas Cellophane,Stock Out,-95,238,143,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,95
+MOV-0364,2026-01-02,BHN-FMF,Foam Floral,Stock Out,-14,26,12,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,14
+MOV-0365,2026-01-02,BHN-ISL,Isolasi Dobel,Stock Out,-2,9,7,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,2
+MOV-0366,2026-01-02,BHN-KRT,Kertas Kado,Stock Out,-191,526,335,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,191
+MOV-0367,2026-01-02,BHN-KTU,Kartu Ucapan,Stock Out,-45,186,141,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,45
+MOV-0368,2026-01-02,BHN-KWT,Kawat Bunga,Stock Out,-4,27,23,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,4
+MOV-0369,2026-01-02,BHN-LEM,Lem Tembak Refill,Stock Out,-3,9,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,3
+MOV-0370,2026-01-02,BHN-PTA,Pita Satin,Stock Out,-225,353,128,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,225
+MOV-0371,2026-01-02,BHN-SNK,Aneka Snack,Stock Out,-10,26,16,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W01,2026-01,2025-12-29,4,False,10
+MOV-0372,2026-01-03,BGS-MWR,Bunga Satuan,Stock In,10,271,281,tangkai,Pembelian,Pembelian bunga satuan,PO-0051,2026-01,2025-12-29,5,True,10
+MOV-0373,2026-01-04,BGS-TLP,Bunga Satuan,Stock In,11,154,165,tangkai,Pembelian,Pembelian bunga satuan,PO-0052,2026-01,2025-12-29,6,True,11
+MOV-0374,2026-01-05,BGS-MWR,Bunga Satuan,Stock Out,-4,281,277,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00443,2026-01,2026-01-05,0,False,4
+MOV-0375,2026-01-07,BGS-LLY,Bunga Satuan,Stock In,11,124,135,tangkai,Pembelian,Pembelian bunga satuan,PO-0053,2026-01,2026-01-05,2,False,11
+MOV-0376,2026-01-07,BGS-BBR,Bunga Satuan,Stock Out,-3,167,164,tangkai,Penjualan,Penjualan Baby Breath,SLS-00449,2026-01,2026-01-05,2,False,3
+MOV-0377,2026-01-07,BGS-LLY,Bunga Satuan,Stock Out,-2,135,133,tangkai,Penjualan,Penjualan Lily,SLS-00450,2026-01,2026-01-05,2,False,2
+MOV-0378,2026-01-08,BHN-FMF,Foam Floral,Stock In,217,12,229,pcs,Pembelian,Pembelian bahan pendukung,PO-0054,2026-01,2026-01-05,3,False,217
+MOV-0379,2026-01-09,BHN-ART,Bunga Artificial Mix,Stock Out,-4,18,14,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,4
+MOV-0380,2026-01-09,BHN-BNK,Boneka Wisuda,Stock Out,-8,116,108,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,8
+MOV-0381,2026-01-09,BHN-BOX,Kotak Hampers,Stock Out,-4,142,138,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,4
+MOV-0382,2026-01-09,BHN-CLP,Kertas Cellophane,Stock Out,-84,143,59,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,84
+MOV-0383,2026-01-09,BHN-FMF,Foam Floral,Stock Out,-7,229,222,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,7
+MOV-0384,2026-01-09,BHN-ISL,Isolasi Dobel,Stock Out,-3,7,4,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,3
+MOV-0385,2026-01-09,BHN-KRT,Kertas Kado,Stock Out,-91,335,244,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,91
+MOV-0386,2026-01-09,BHN-KWT,Kawat Bunga,Stock Out,-3,23,20,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,3
+MOV-0387,2026-01-09,BHN-LEM,Lem Tembak Refill,Stock Out,-2,6,4,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,2
+MOV-0388,2026-01-09,BHN-PTA,Pita Satin,Stock Out,-92,128,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,92
+MOV-0389,2026-01-09,BHN-SNK,Aneka Snack,Stock Out,-10,16,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W02,2026-01,2026-01-05,4,False,10
+MOV-0390,2026-01-10,BHN-CLP,Kertas Cellophane,Stock In,214,59,273,lembar,Pembelian,Pembelian bahan pendukung,PO-0055,2026-01,2026-01-05,5,True,214
+MOV-0391,2026-01-11,BGS-MWR,Bunga Satuan,Stock In,10,277,287,tangkai,Pembelian,Pembelian bunga satuan,PO-0056,2026-01,2026-01-05,6,True,10
+MOV-0392,2026-01-12,BHN-PTA,Pita Satin,Stock In,134,36,170,meter,Pembelian,Pembelian bahan pendukung,PO-0057,2026-01,2026-01-12,0,False,134
+MOV-0393,2026-01-12,BGS-MWR,Bunga Satuan,Stock Out,-5,287,282,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00465,2026-01,2026-01-12,0,False,5
+MOV-0394,2026-01-14,BHN-LEM,Lem Tembak Refill,Stock In,58,4,62,pak,Pembelian,Pembelian bahan pendukung,PO-0058,2026-01,2026-01-12,2,False,58
+MOV-0395,2026-01-14,BHN-KRT,Kertas Kado,Adjustment,-4,244,240,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0062,2026-01,2026-01-12,2,False,4
+MOV-0396,2026-01-15,BGS-LLY,Bunga Satuan,Stock In,10,133,143,tangkai,Pembelian,Pembelian bunga satuan,PO-0059,2026-01,2026-01-12,3,False,10
+MOV-0397,2026-01-15,BHN-ISL,Isolasi Dobel,Stock In,49,4,53,pcs,Pembelian,Pembelian bahan pendukung,PO-0060,2026-01,2026-01-12,3,False,49
+MOV-0398,2026-01-16,BHN-ART,Bunga Artificial Mix,Stock Out,-3,14,11,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,3
+MOV-0399,2026-01-16,BHN-BNK,Boneka Wisuda,Stock Out,-6,108,102,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,6
+MOV-0400,2026-01-16,BHN-BOX,Kotak Hampers,Stock Out,-5,138,133,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,5
+MOV-0401,2026-01-16,BHN-CLP,Kertas Cellophane,Stock Out,-59,273,214,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,59
+MOV-0402,2026-01-16,BHN-FMF,Foam Floral,Stock Out,-13,222,209,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,13
+MOV-0403,2026-01-16,BHN-ISL,Isolasi Dobel,Stock Out,-1,53,52,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,1
+MOV-0404,2026-01-16,BHN-KRT,Kertas Kado,Stock Out,-150,240,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,150
+MOV-0405,2026-01-16,BHN-KTU,Kartu Ucapan,Stock Out,-19,141,122,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,19
+MOV-0406,2026-01-16,BHN-KWT,Kawat Bunga,Stock Out,-5,20,15,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,5
+MOV-0407,2026-01-16,BHN-LEM,Lem Tembak Refill,Stock Out,-2,62,60,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,2
+MOV-0408,2026-01-16,BHN-PTA,Pita Satin,Stock Out,-70,170,100,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W03,2026-01,2026-01-12,4,False,70
+MOV-0409,2026-01-19,BGS-MWR,Bunga Satuan,Stock In,11,282,293,tangkai,Pembelian,Pembelian bunga satuan,PO-0061,2026-01,2026-01-19,0,False,11
+MOV-0410,2026-01-19,BGS-MWR,Bunga Satuan,Stock Out,-3,293,290,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00477,2026-01,2026-01-19,0,False,3
+MOV-0411,2026-01-19,BGS-TLP,Bunga Satuan,Stock Out,-2,165,163,tangkai,Penjualan,Penjualan Tulip,SLS-00476,2026-01,2026-01-19,0,False,2
+MOV-0412,2026-01-20,BHN-KRT,Kertas Kado,Stock In,258,90,348,lembar,Pembelian,Pembelian bahan pendukung,PO-0062,2026-01,2026-01-19,1,False,258
+MOV-0413,2026-01-20,BHN-SNK,Aneka Snack,Stock In,114,6,120,pak,Pembelian,Pembelian bahan pendukung,PO-0062,2026-01,2026-01-19,1,False,114
+MOV-0414,2026-01-20,BGS-LLY,Bunga Satuan,Stock Out,-4,143,139,tangkai,Penjualan,Penjualan Lily,SLS-00480,2026-01,2026-01-19,1,False,4
+MOV-0415,2026-01-21,BHN-ISL,Isolasi Dobel,Adjustment,-4,52,48,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0063,2026-01,2026-01-19,2,False,4
+MOV-0416,2026-01-22,BHN-CLP,Kertas Cellophane,Stock In,213,214,427,lembar,Pembelian,Pembelian bahan pendukung,PO-0063,2026-01,2026-01-19,3,False,213
+MOV-0417,2026-01-22,BGS-LLY,Bunga Satuan,Stock Out,-2,139,137,tangkai,Penjualan,Penjualan Lily,SLS-00485,2026-01,2026-01-19,3,False,2
+MOV-0418,2026-01-23,BGS-TLP,Bunga Satuan,Stock In,11,163,174,tangkai,Pembelian,Pembelian bunga satuan,PO-0064,2026-01,2026-01-19,4,False,11
+MOV-0419,2026-01-23,BHN-ART,Bunga Artificial Mix,Stock Out,-5,11,6,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,5
+MOV-0420,2026-01-23,BHN-BNK,Boneka Wisuda,Stock Out,-4,102,98,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,4
+MOV-0421,2026-01-23,BHN-BOX,Kotak Hampers,Stock Out,-3,133,130,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,3
+MOV-0422,2026-01-23,BHN-CLP,Kertas Cellophane,Stock Out,-79,427,348,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,79
+MOV-0423,2026-01-23,BHN-FMF,Foam Floral,Stock Out,-17,209,192,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,17
+MOV-0424,2026-01-23,BHN-ISL,Isolasi Dobel,Stock Out,-2,48,46,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,2
+MOV-0425,2026-01-23,BHN-KRT,Kertas Kado,Stock Out,-173,348,175,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,173
+MOV-0426,2026-01-23,BHN-KTU,Kartu Ucapan,Stock Out,-13,122,109,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,13
+MOV-0427,2026-01-23,BHN-KWT,Kawat Bunga,Stock Out,-2,15,13,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,2
+MOV-0428,2026-01-23,BHN-LEM,Lem Tembak Refill,Stock Out,-1,60,59,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,1
+MOV-0429,2026-01-23,BHN-PTA,Pita Satin,Stock Out,-64,100,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,64
+MOV-0430,2026-01-23,BHN-SNK,Aneka Snack,Stock Out,-7,120,113,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W04,2026-01,2026-01-19,4,False,7
+MOV-0431,2026-01-25,BGS-BBR,Bunga Satuan,Stock Out,-3,164,161,tangkai,Penjualan,Penjualan Baby Breath,SLS-00498,2026-01,2026-01-19,6,True,3
+MOV-0432,2026-01-25,BGS-MWR,Bunga Satuan,Stock Out,-3,290,287,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00497,2026-01,2026-01-19,6,True,3
+MOV-0433,2026-01-29,BGS-BBR,Bunga Satuan,Adjustment,-1,161,160,tangkai,Susut/Rusak,Bunga layu,ADJ-0064,2026-01,2026-01-26,3,False,1
+MOV-0434,2026-01-30,BHN-PTA,Pita Satin,Stock In,271,36,307,meter,Pembelian,Pembelian bahan pendukung,PO-0065,2026-01,2026-01-26,4,False,271
+MOV-0435,2026-01-30,BHN-ART,Bunga Artificial Mix,Stock Out,-3,6,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,3
+MOV-0436,2026-01-30,BHN-BNK,Boneka Wisuda,Stock Out,-10,98,88,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,10
+MOV-0437,2026-01-30,BHN-BOX,Kotak Hampers,Stock Out,-5,130,125,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,5
+MOV-0438,2026-01-30,BHN-CLP,Kertas Cellophane,Stock Out,-51,348,297,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,51
+MOV-0439,2026-01-30,BHN-FMF,Foam Floral,Stock Out,-18,192,174,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,18
+MOV-0440,2026-01-30,BHN-ISL,Isolasi Dobel,Stock Out,-3,46,43,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,3
+MOV-0441,2026-01-30,BHN-KRT,Kertas Kado,Stock Out,-85,175,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,85
+MOV-0442,2026-01-30,BHN-KTU,Kartu Ucapan,Stock Out,-22,109,87,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,22
+MOV-0443,2026-01-30,BHN-KWT,Kawat Bunga,Stock Out,-3,13,10,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,3
+MOV-0444,2026-01-30,BHN-LEM,Lem Tembak Refill,Stock Out,-1,59,58,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,1
+MOV-0445,2026-01-30,BHN-PTA,Pita Satin,Stock Out,-47,307,260,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,47
+MOV-0446,2026-01-30,BHN-SNK,Aneka Snack,Stock Out,-4,113,109,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W05,2026-01,2026-01-26,4,False,4
+MOV-0447,2026-01-30,BHN-KWT,Kawat Bunga,Adjustment,-2,10,8,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0065,2026-01,2026-01-26,4,False,2
+MOV-0448,2026-02-01,BHN-KRT,Kertas Kado,Stock In,179,90,269,lembar,Pembelian,Pembelian bahan pendukung,PO-0066,2026-02,2026-01-26,6,True,179
+MOV-0449,2026-02-02,BHN-KTU,Kartu Ucapan,Stock In,133,87,220,pcs,Pembelian,Pembelian bahan pendukung,PO-0067,2026-02,2026-02-02,0,False,133
+MOV-0450,2026-02-02,BGS-MWR,Bunga Satuan,Stock Out,-2,287,285,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00534,2026-02,2026-02-02,0,False,2
+MOV-0451,2026-02-03,BGS-MWR,Bunga Satuan,Stock In,10,285,295,tangkai,Pembelian,Pembelian bunga satuan,PO-0068,2026-02,2026-02-02,1,False,10
+MOV-0452,2026-02-05,BHN-ART,Bunga Artificial Mix,Stock In,67,3,70,ikat,Pembelian,Pembelian bahan pendukung,PO-0069,2026-02,2026-02-02,3,False,67
+MOV-0453,2026-02-05,BGS-TLP,Bunga Satuan,Stock Out,-3,174,171,tangkai,Penjualan,Penjualan Tulip,SLS-00549,2026-02,2026-02-02,3,False,3
+MOV-0454,2026-02-06,BGS-BBR,Bunga Satuan,Stock Out,-4,160,156,tangkai,Penjualan,Penjualan Baby Breath,SLS-00553,2026-02,2026-02-02,4,False,4
+MOV-0455,2026-02-06,BHN-BNK,Boneka Wisuda,Stock Out,-18,88,70,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,18
+MOV-0456,2026-02-06,BHN-BOX,Kotak Hampers,Stock Out,-12,125,113,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,12
+MOV-0457,2026-02-06,BHN-CLP,Kertas Cellophane,Stock Out,-124,297,173,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,124
+MOV-0458,2026-02-06,BHN-FMF,Foam Floral,Stock Out,-7,174,167,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,7
+MOV-0459,2026-02-06,BHN-ISL,Isolasi Dobel,Stock Out,-6,43,37,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,6
+MOV-0460,2026-02-06,BHN-KRT,Kertas Kado,Stock Out,-179,269,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,179
+MOV-0461,2026-02-06,BHN-KTU,Kartu Ucapan,Stock Out,-23,220,197,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,23
+MOV-0462,2026-02-06,BHN-KWT,Kawat Bunga,Stock Out,-5,8,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,5
+MOV-0463,2026-02-06,BHN-LEM,Lem Tembak Refill,Stock Out,-4,58,54,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,4
+MOV-0464,2026-02-06,BHN-PTA,Pita Satin,Stock Out,-224,260,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,224
+MOV-0465,2026-02-06,BHN-SNK,Aneka Snack,Stock Out,-8,109,101,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W06,2026-02,2026-02-02,4,False,8
+MOV-0466,2026-02-07,BGS-LLY,Bunga Satuan,Stock In,11,137,148,tangkai,Pembelian,Pembelian bunga satuan,PO-0070,2026-02,2026-02-02,5,True,11
+MOV-0467,2026-02-07,BHN-FMF,Foam Floral,Adjustment,-1,167,166,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0066,2026-02,2026-02-02,5,True,1
+MOV-0468,2026-02-08,BGS-BBR,Bunga Satuan,Stock Out,-3,156,153,tangkai,Penjualan,Penjualan Baby Breath,SLS-00562,2026-02,2026-02-02,6,True,3
+MOV-0469,2026-02-08,BGS-MWR,Bunga Satuan,Stock Out,-4,295,291,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00563,2026-02,2026-02-02,6,True,4
+MOV-0470,2026-02-09,BGS-MWR,Bunga Satuan,Stock Out,-2,291,289,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00566,2026-02,2026-02-09,0,False,2
+MOV-0471,2026-02-10,BHN-CLP,Kertas Cellophane,Stock In,258,173,431,lembar,Pembelian,Pembelian bahan pendukung,PO-0071,2026-02,2026-02-09,1,False,258
+MOV-0472,2026-02-11,BGS-MWR,Bunga Satuan,Stock In,10,289,299,tangkai,Pembelian,Pembelian bunga satuan,PO-0072,2026-02,2026-02-09,2,False,10
+MOV-0473,2026-02-12,BHN-KWT,Kawat Bunga,Stock In,54,3,57,ikat,Pembelian,Pembelian bahan pendukung,PO-0073,2026-02,2026-02-09,3,False,54
+MOV-0474,2026-02-12,BGS-LLY,Bunga Satuan,Stock Out,-4,148,144,tangkai,Penjualan,Penjualan Lily,SLS-00583,2026-02,2026-02-09,3,False,4
+MOV-0475,2026-02-12,BGS-MWR,Bunga Satuan,Stock Out,-3,299,296,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00582,2026-02,2026-02-09,3,False,3
+MOV-0476,2026-02-13,BHN-KRT,Kertas Kado,Stock In,408,90,498,lembar,Pembelian,Pembelian bahan pendukung,PO-0074,2026-02,2026-02-09,4,False,408
+MOV-0477,2026-02-13,BHN-PTA,Pita Satin,Stock In,238,36,274,meter,Pembelian,Pembelian bahan pendukung,PO-0075,2026-02,2026-02-09,4,False,238
+MOV-0478,2026-02-13,BGS-BBR,Bunga Satuan,Stock Out,-2,153,151,tangkai,Penjualan,Penjualan Baby Breath,SLS-00586,2026-02,2026-02-09,4,False,2
+MOV-0479,2026-02-13,BHN-ART,Bunga Artificial Mix,Stock Out,-4,70,66,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,4
+MOV-0480,2026-02-13,BHN-BNK,Boneka Wisuda,Stock Out,-10,70,60,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,10
+MOV-0481,2026-02-13,BHN-BOX,Kotak Hampers,Stock Out,-13,113,100,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,13
+MOV-0482,2026-02-13,BHN-CLP,Kertas Cellophane,Stock Out,-133,431,298,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,133
+MOV-0483,2026-02-13,BHN-FMF,Foam Floral,Stock Out,-15,166,151,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,15
+MOV-0484,2026-02-13,BHN-KRT,Kertas Kado,Stock Out,-94,498,404,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,94
+MOV-0485,2026-02-13,BHN-KTU,Kartu Ucapan,Stock Out,-50,197,147,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,50
+MOV-0486,2026-02-13,BHN-KWT,Kawat Bunga,Stock Out,-2,57,55,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,2
+MOV-0487,2026-02-13,BHN-LEM,Lem Tembak Refill,Stock Out,-7,54,47,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,7
+MOV-0488,2026-02-13,BHN-PTA,Pita Satin,Stock Out,-136,274,138,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,136
+MOV-0489,2026-02-13,BHN-SNK,Aneka Snack,Stock Out,-11,101,90,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W07,2026-02,2026-02-09,4,False,11
+MOV-0490,2026-02-14,BGS-LLY,Bunga Satuan,Stock Out,-2,144,142,tangkai,Penjualan,Penjualan Lily,SLS-00594,2026-02,2026-02-09,5,True,2
+MOV-0491,2026-02-15,BGS-LLY,Bunga Satuan,Stock In,10,142,152,tangkai,Pembelian,Pembelian bunga satuan,PO-0076,2026-02,2026-02-09,6,True,10
+MOV-0492,2026-02-15,BGS-LLY,Bunga Satuan,Stock Out,-3,152,149,tangkai,Penjualan,Penjualan Lily,SLS-00607,2026-02,2026-02-09,6,True,3
+MOV-0493,2026-02-17,BGS-TLP,Bunga Satuan,Adjustment,-1,171,170,tangkai,Susut/Rusak,Bunga layu,ADJ-0067,2026-02,2026-02-16,1,False,1
+MOV-0494,2026-02-19,BGS-LLY,Bunga Satuan,Stock In,11,149,160,tangkai,Pembelian,Pembelian bunga satuan,PO-0077,2026-02,2026-02-16,3,False,11
+MOV-0495,2026-02-20,BHN-ART,Bunga Artificial Mix,Stock Out,-8,66,58,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,8
+MOV-0496,2026-02-20,BHN-BNK,Boneka Wisuda,Stock Out,-11,60,49,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,11
+MOV-0497,2026-02-20,BHN-BOX,Kotak Hampers,Stock Out,-14,100,86,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,14
+MOV-0498,2026-02-20,BHN-CLP,Kertas Cellophane,Stock Out,-64,298,234,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,64
+MOV-0499,2026-02-20,BHN-FMF,Foam Floral,Stock Out,-7,151,144,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,7
+MOV-0500,2026-02-20,BHN-ISL,Isolasi Dobel,Stock Out,-3,37,34,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,3
+MOV-0501,2026-02-20,BHN-KRT,Kertas Kado,Stock Out,-175,404,229,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,175
+MOV-0502,2026-02-20,BHN-KTU,Kartu Ucapan,Stock Out,-25,147,122,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,25
+MOV-0503,2026-02-20,BHN-KWT,Kawat Bunga,Stock Out,-3,55,52,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,3
+MOV-0504,2026-02-20,BHN-LEM,Lem Tembak Refill,Stock Out,-2,47,45,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,2
+MOV-0505,2026-02-20,BHN-PTA,Pita Satin,Stock Out,-102,138,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,102
+MOV-0506,2026-02-20,BHN-SNK,Aneka Snack,Stock Out,-7,90,83,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W08,2026-02,2026-02-16,4,False,7
+MOV-0507,2026-02-22,BGS-BBR,Bunga Satuan,Stock Out,-6,151,145,tangkai,Penjualan,Penjualan Baby Breath,SLS-00636,2026-02,2026-02-16,6,True,6
+MOV-0508,2026-02-22,BGS-TLP,Bunga Satuan,Adjustment,-1,170,169,tangkai,Susut/Rusak,Bunga layu,ADJ-0068,2026-02,2026-02-16,6,True,1
+MOV-0509,2026-02-25,BHN-PTA,Pita Satin,Stock In,492,36,528,meter,Pembelian,Pembelian bahan pendukung,PO-0078,2026-02,2026-02-23,2,False,492
+MOV-0510,2026-02-26,BGS-MWR,Bunga Satuan,Stock Out,-5,296,291,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00659,2026-02,2026-02-23,3,False,5
+MOV-0511,2026-02-27,BGS-TLP,Bunga Satuan,Stock Out,-2,169,167,tangkai,Penjualan,Penjualan Tulip,SLS-00664,2026-02,2026-02-23,4,False,2
+MOV-0512,2026-02-27,BHN-ART,Bunga Artificial Mix,Stock Out,-4,58,54,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,4
+MOV-0513,2026-02-27,BHN-BNK,Boneka Wisuda,Stock Out,-13,49,36,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,13
+MOV-0514,2026-02-27,BHN-BOX,Kotak Hampers,Stock Out,-6,86,80,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,6
+MOV-0515,2026-02-27,BHN-CLP,Kertas Cellophane,Stock Out,-78,234,156,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,78
+MOV-0516,2026-02-27,BHN-FMF,Foam Floral,Stock Out,-13,144,131,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,13
+MOV-0517,2026-02-27,BHN-ISL,Isolasi Dobel,Stock Out,-2,34,32,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,2
+MOV-0518,2026-02-27,BHN-KRT,Kertas Kado,Stock Out,-139,229,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,139
+MOV-0519,2026-02-27,BHN-KTU,Kartu Ucapan,Stock Out,-34,122,88,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,34
+MOV-0520,2026-02-27,BHN-KWT,Kawat Bunga,Stock Out,-4,52,48,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,4
+MOV-0521,2026-02-27,BHN-LEM,Lem Tembak Refill,Stock Out,-4,45,41,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,4
+MOV-0522,2026-02-27,BHN-PTA,Pita Satin,Stock Out,-121,528,407,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,121
+MOV-0523,2026-02-27,BHN-SNK,Aneka Snack,Stock Out,-14,83,69,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W09,2026-02,2026-02-23,4,False,14
+MOV-0524,2026-03-01,BGS-BBR,Bunga Satuan,Stock Out,-3,145,142,tangkai,Penjualan,Penjualan Baby Breath,SLS-00678,2026-03,2026-02-23,6,True,3
+MOV-0525,2026-03-01,BGS-MWR,Bunga Satuan,Stock Out,-3,291,288,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00679,2026-03,2026-02-23,6,True,3
+MOV-0526,2026-03-01,BHN-BNK,Boneka Wisuda,Adjustment,-1,36,35,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0069,2026-03,2026-02-23,6,True,1
+MOV-0527,2026-03-02,BHN-KRT,Kertas Kado,Stock In,499,90,589,lembar,Pembelian,Pembelian bahan pendukung,PO-0079,2026-03,2026-03-02,0,False,499
+MOV-0528,2026-03-03,BGS-MWR,Bunga Satuan,Stock In,11,288,299,tangkai,Pembelian,Pembelian bunga satuan,PO-0080,2026-03,2026-03-02,1,False,11
+MOV-0529,2026-03-03,BGS-MWR,Bunga Satuan,Stock Out,-5,299,294,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00693,2026-03,2026-03-02,1,False,5
+MOV-0530,2026-03-05,BGS-MWR,Bunga Satuan,Stock Out,-3,294,291,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00700,2026-03,2026-03-02,3,False,3
+MOV-0531,2026-03-05,BGS-TLP,Bunga Satuan,Adjustment,-3,167,164,tangkai,Susut/Rusak,Bunga layu,ADJ-0070,2026-03,2026-03-02,3,False,3
+MOV-0532,2026-03-06,BHN-ART,Bunga Artificial Mix,Stock Out,-7,54,47,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,7
+MOV-0533,2026-03-06,BHN-BNK,Boneka Wisuda,Stock Out,-13,35,22,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,13
+MOV-0534,2026-03-06,BHN-BOX,Kotak Hampers,Stock Out,-11,80,69,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,11
+MOV-0535,2026-03-06,BHN-CLP,Kertas Cellophane,Stock Out,-108,156,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,108
+MOV-0536,2026-03-06,BHN-FMF,Foam Floral,Stock Out,-20,131,111,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,20
+MOV-0537,2026-03-06,BHN-ISL,Isolasi Dobel,Stock Out,-4,32,28,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,4
+MOV-0538,2026-03-06,BHN-KRT,Kertas Kado,Stock Out,-138,589,451,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,138
+MOV-0539,2026-03-06,BHN-LEM,Lem Tembak Refill,Stock Out,-3,41,38,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,3
+MOV-0540,2026-03-06,BHN-SNK,Aneka Snack,Stock Out,-15,69,54,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W10,2026-03,2026-03-02,4,False,15
+MOV-0541,2026-03-07,BGS-MWR,Bunga Satuan,Stock In,10,291,301,tangkai,Pembelian,Pembelian bunga satuan,PO-0081,2026-03,2026-03-02,5,True,10
+MOV-0542,2026-03-07,BHN-CLP,Kertas Cellophane,Stock In,374,48,422,lembar,Pembelian,Pembelian bahan pendukung,PO-0082,2026-03,2026-03-02,5,True,374
+MOV-0543,2026-03-08,BGS-LLY,Bunga Satuan,Stock Out,-5,160,155,tangkai,Penjualan,Penjualan Lily,SLS-00727,2026-03,2026-03-02,6,True,5
+MOV-0544,2026-03-08,BGS-LLY,Bunga Satuan,Stock Out,-1,155,154,tangkai,Penjualan,Penjualan Lily,SLS-00728,2026-03,2026-03-02,6,True,1
+MOV-0545,2026-03-10,BGS-MWR,Bunga Satuan,Stock Out,-4,301,297,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00744,2026-03,2026-03-09,1,False,4
+MOV-0546,2026-03-10,BHN-PTA,Pita Satin,Adjustment,-3,407,404,meter,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0071,2026-03,2026-03-09,1,False,3
+MOV-0547,2026-03-11,BGS-BBR,Bunga Satuan,Stock In,10,142,152,tangkai,Pembelian,Pembelian bunga satuan,PO-0083,2026-03,2026-03-09,2,False,10
+MOV-0548,2026-03-12,BHN-KTU,Kartu Ucapan,Stock In,193,88,281,pcs,Pembelian,Pembelian bahan pendukung,PO-0084,2026-03,2026-03-09,3,False,193
+MOV-0549,2026-03-12,BGS-LLY,Bunga Satuan,Stock Out,-3,154,151,tangkai,Penjualan,Penjualan Lily,SLS-00754,2026-03,2026-03-09,3,False,3
+MOV-0550,2026-03-13,BGS-MWR,Bunga Satuan,Stock Out,-4,297,293,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00760,2026-03,2026-03-09,4,False,4
+MOV-0551,2026-03-13,BHN-ART,Bunga Artificial Mix,Stock Out,-9,47,38,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,9
+MOV-0552,2026-03-13,BHN-BNK,Boneka Wisuda,Stock Out,-13,22,9,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,13
+MOV-0553,2026-03-13,BHN-BOX,Kotak Hampers,Stock Out,-13,69,56,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,13
+MOV-0554,2026-03-13,BHN-CLP,Kertas Cellophane,Stock Out,-271,422,151,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,271
+MOV-0555,2026-03-13,BHN-FMF,Foam Floral,Stock Out,-18,111,93,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,18
+MOV-0556,2026-03-13,BHN-ISL,Isolasi Dobel,Stock Out,-4,28,24,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,4
+MOV-0557,2026-03-13,BHN-KRT,Kertas Kado,Stock Out,-205,451,246,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,205
+MOV-0558,2026-03-13,BHN-KTU,Kartu Ucapan,Stock Out,-83,281,198,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,83
+MOV-0559,2026-03-13,BHN-KWT,Kawat Bunga,Stock Out,-2,48,46,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,2
+MOV-0560,2026-03-13,BHN-LEM,Lem Tembak Refill,Stock Out,-4,38,34,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,4
+MOV-0561,2026-03-13,BHN-PTA,Pita Satin,Stock Out,-231,404,173,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W11,2026-03,2026-03-09,4,False,231
+MOV-0562,2026-03-13,BHN-KWT,Kawat Bunga,Adjustment,-9,46,37,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0072,2026-03,2026-03-09,4,False,9
+MOV-0563,2026-03-14,BGS-BBR,Bunga Satuan,Adjustment,-2,152,150,tangkai,Susut/Rusak,Bunga layu,ADJ-0073,2026-03,2026-03-09,5,True,2
+MOV-0564,2026-03-15,BGS-BBR,Bunga Satuan,Stock In,11,150,161,tangkai,Pembelian,Pembelian bunga satuan,PO-0085,2026-03,2026-03-09,6,True,11
+MOV-0565,2026-03-15,BHN-PTA,Pita Satin,Stock In,505,173,678,meter,Pembelian,Pembelian bahan pendukung,PO-0086,2026-03,2026-03-09,6,True,505
+MOV-0566,2026-03-15,BGS-MWR,Bunga Satuan,Stock Out,-2,293,291,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00774,2026-03,2026-03-09,6,True,2
+MOV-0567,2026-03-15,BGS-TLP,Bunga Satuan,Stock Out,-1,164,163,tangkai,Penjualan,Penjualan Tulip,SLS-00773,2026-03,2026-03-09,6,True,1
+MOV-0568,2026-03-15,BGS-MWR,Bunga Satuan,Adjustment,-3,291,288,tangkai,Susut/Rusak,Bunga layu,ADJ-0074,2026-03,2026-03-09,6,True,3
+MOV-0569,2026-03-16,BGS-TLP,Bunga Satuan,Stock Out,-1,163,162,tangkai,Penjualan,Penjualan Tulip,SLS-00780,2026-03,2026-03-16,0,False,1
+MOV-0570,2026-03-17,BHN-BNK,Boneka Wisuda,Stock In,122,9,131,pcs,Pembelian,Pembelian bahan pendukung,PO-0087,2026-03,2026-03-16,1,False,122
+MOV-0571,2026-03-17,BGS-TLP,Bunga Satuan,Adjustment,-1,162,161,tangkai,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0075,2026-03,2026-03-16,1,False,1
+MOV-0572,2026-03-19,BGS-LLY,Bunga Satuan,Stock In,10,151,161,tangkai,Pembelian,Pembelian bunga satuan,PO-0088,2026-03,2026-03-16,3,False,10
+MOV-0573,2026-03-20,BHN-ART,Bunga Artificial Mix,Stock Out,-10,38,28,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,10
+MOV-0574,2026-03-20,BHN-BNK,Boneka Wisuda,Stock Out,-9,131,122,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,9
+MOV-0575,2026-03-20,BHN-BOX,Kotak Hampers,Stock Out,-8,56,48,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,8
+MOV-0576,2026-03-20,BHN-CLP,Kertas Cellophane,Stock Out,-103,151,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,103
+MOV-0577,2026-03-20,BHN-ISL,Isolasi Dobel,Stock Out,-4,24,20,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,4
+MOV-0578,2026-03-20,BHN-KRT,Kertas Kado,Stock Out,-156,246,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,156
+MOV-0579,2026-03-20,BHN-KTU,Kartu Ucapan,Stock Out,-86,198,112,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,86
+MOV-0580,2026-03-20,BHN-KWT,Kawat Bunga,Stock Out,-4,37,33,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,4
+MOV-0581,2026-03-20,BHN-LEM,Lem Tembak Refill,Stock Out,-3,34,31,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,3
+MOV-0582,2026-03-20,BHN-PTA,Pita Satin,Stock Out,-197,678,481,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,197
+MOV-0583,2026-03-20,BHN-SNK,Aneka Snack,Stock Out,-5,54,49,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W12,2026-03,2026-03-16,4,False,5
+MOV-0584,2026-03-20,BGS-BBR,Bunga Satuan,Adjustment,-1,161,160,tangkai,Susut/Rusak,Bunga layu,ADJ-0076,2026-03,2026-03-16,4,False,1
+MOV-0585,2026-03-21,BHN-KWT,Kawat Bunga,Adjustment,-3,33,30,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0077,2026-03,2026-03-16,5,True,3
+MOV-0586,2026-03-22,BHN-KRT,Kertas Kado,Stock In,5,90,95,lembar,Pembelian,Pembelian bahan pendukung,PO-0089,2026-03,2026-03-16,6,True,5
+MOV-0587,2026-03-22,BGS-MWR,Bunga Satuan,Stock Out,-3,288,285,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00802,2026-03,2026-03-16,6,True,3
+MOV-0588,2026-03-23,BGS-MWR,Bunga Satuan,Stock In,10,285,295,tangkai,Pembelian,Pembelian bunga satuan,PO-0090,2026-03,2026-03-23,0,False,10
+MOV-0589,2026-03-24,BGS-TLP,Bunga Satuan,Stock Out,-2,161,159,tangkai,Penjualan,Penjualan Tulip,SLS-00815,2026-03,2026-03-23,1,False,2
+MOV-0590,2026-03-24,BGS-TLP,Bunga Satuan,Stock Out,-3,159,156,tangkai,Penjualan,Penjualan Tulip,SLS-00816,2026-03,2026-03-23,1,False,3
+MOV-0591,2026-03-26,BHN-CLP,Kertas Cellophane,Stock In,354,48,402,lembar,Pembelian,Pembelian bahan pendukung,PO-0091,2026-03,2026-03-23,3,False,354
+MOV-0592,2026-03-26,BGS-TLP,Bunga Satuan,Adjustment,-3,156,153,tangkai,Susut/Rusak,Bunga layu,ADJ-0078,2026-03,2026-03-23,3,False,3
+MOV-0593,2026-03-26,BHN-KTU,Kartu Ucapan,Adjustment,-1,112,111,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0079,2026-03,2026-03-23,3,False,1
+MOV-0594,2026-03-27,BGS-LLY,Bunga Satuan,Stock Out,-6,161,155,tangkai,Penjualan,Penjualan Lily,SLS-00828,2026-03,2026-03-23,4,False,6
+MOV-0595,2026-03-27,BHN-ART,Bunga Artificial Mix,Stock Out,-8,28,20,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,8
+MOV-0596,2026-03-27,BHN-BNK,Boneka Wisuda,Stock Out,-22,122,100,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,22
+MOV-0597,2026-03-27,BHN-BOX,Kotak Hampers,Stock Out,-8,48,40,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,8
+MOV-0598,2026-03-27,BHN-CLP,Kertas Cellophane,Stock Out,-154,402,248,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,154
+MOV-0599,2026-03-27,BHN-FMF,Foam Floral,Stock Out,-14,93,79,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,14
+MOV-0600,2026-03-27,BHN-ISL,Isolasi Dobel,Stock Out,-2,20,18,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,2
+MOV-0601,2026-03-27,BHN-KWT,Kawat Bunga,Stock Out,-4,30,26,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,4
+MOV-0602,2026-03-27,BHN-LEM,Lem Tembak Refill,Stock Out,-5,31,26,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,5
+MOV-0603,2026-03-27,BHN-PTA,Pita Satin,Stock Out,-95,481,386,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,95
+MOV-0604,2026-03-27,BHN-SNK,Aneka Snack,Stock Out,-16,49,33,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W13,2026-03,2026-03-23,4,False,16
+MOV-0605,2026-03-28,BGS-LLY,Bunga Satuan,Stock Out,-3,155,152,tangkai,Penjualan,Penjualan Lily,SLS-00834,2026-03,2026-03-23,5,True,3
+MOV-0606,2026-03-30,BHN-KRT,Kertas Kado,Stock In,245,95,340,lembar,Pembelian,Pembelian bahan pendukung,PO-0092,2026-03,2026-03-30,0,False,245
+MOV-0607,2026-03-31,BGS-BBR,Bunga Satuan,Adjustment,-3,160,157,tangkai,Susut/Rusak,Bunga layu,ADJ-0080,2026-03,2026-03-30,1,False,3
+MOV-0608,2026-03-31,BHN-BNK,Boneka Wisuda,Adjustment,-3,100,97,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0081,2026-03,2026-03-30,1,False,3
+MOV-0609,2026-04-03,BGS-LLY,Bunga Satuan,Stock In,10,152,162,tangkai,Pembelian,Pembelian bunga satuan,PO-0093,2026-04,2026-03-30,4,False,10
+MOV-0610,2026-04-03,BHN-BNK,Boneka Wisuda,Stock Out,-12,97,85,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,12
+MOV-0611,2026-04-03,BHN-BOX,Kotak Hampers,Stock Out,-9,40,31,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,9
+MOV-0612,2026-04-03,BHN-CLP,Kertas Cellophane,Stock Out,-95,248,153,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,95
+MOV-0613,2026-04-03,BHN-FMF,Foam Floral,Stock Out,-16,79,63,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,16
+MOV-0614,2026-04-03,BHN-ISL,Isolasi Dobel,Stock Out,-7,18,11,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,7
+MOV-0615,2026-04-03,BHN-KRT,Kertas Kado,Stock Out,-143,340,197,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,143
+MOV-0616,2026-04-03,BHN-KTU,Kartu Ucapan,Stock Out,-26,111,85,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,26
+MOV-0617,2026-04-03,BHN-KWT,Kawat Bunga,Stock Out,-4,26,22,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,4
+MOV-0618,2026-04-03,BHN-LEM,Lem Tembak Refill,Stock Out,-3,26,23,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,3
+MOV-0619,2026-04-03,BHN-PTA,Pita Satin,Stock Out,-350,386,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,350
+MOV-0620,2026-04-03,BHN-SNK,Aneka Snack,Stock Out,-12,33,21,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W14,2026-04,2026-03-30,4,False,12
+MOV-0621,2026-04-03,BHN-FMF,Foam Floral,Adjustment,-2,63,61,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0082,2026-04,2026-03-30,4,False,2
+MOV-0622,2026-04-04,BHN-PTA,Pita Satin,Stock In,151,36,187,meter,Pembelian,Pembelian bahan pendukung,PO-0094,2026-04,2026-03-30,5,True,151
+MOV-0623,2026-04-04,BGS-TLP,Bunga Satuan,Adjustment,-2,153,151,tangkai,Susut/Rusak,Bunga layu,ADJ-0083,2026-04,2026-03-30,5,True,2
+MOV-0624,2026-04-05,BHN-KRT,Kertas Kado,Adjustment,2,197,199,lembar,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0084,2026-04,2026-03-30,6,True,2
+MOV-0625,2026-04-06,BHN-KTU,Kartu Ucapan,Adjustment,1,85,86,pcs,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0085,2026-04,2026-04-06,0,False,1
+MOV-0626,2026-04-07,BGS-BBR,Bunga Satuan,Stock In,10,157,167,tangkai,Pembelian,Pembelian bunga satuan,PO-0095,2026-04,2026-04-06,1,False,10
+MOV-0627,2026-04-08,BHN-LEM,Lem Tembak Refill,Adjustment,-1,23,22,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0086,2026-04,2026-04-06,2,False,1
+MOV-0628,2026-04-09,BGS-LLY,Bunga Satuan,Stock Out,-1,162,161,tangkai,Penjualan,Penjualan Lily,SLS-00871,2026-04,2026-04-06,3,False,1
+MOV-0629,2026-04-10,BHN-ART,Bunga Artificial Mix,Stock Out,-5,20,15,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,5
+MOV-0630,2026-04-10,BHN-BNK,Boneka Wisuda,Stock Out,-12,85,73,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,12
+MOV-0631,2026-04-10,BHN-BOX,Kotak Hampers,Stock Out,-5,31,26,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,5
+MOV-0632,2026-04-10,BHN-CLP,Kertas Cellophane,Stock Out,-105,153,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,105
+MOV-0633,2026-04-10,BHN-FMF,Foam Floral,Stock Out,-11,61,50,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,11
+MOV-0634,2026-04-10,BHN-ISL,Isolasi Dobel,Stock Out,-3,11,8,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,3
+MOV-0635,2026-04-10,BHN-KRT,Kertas Kado,Stock Out,-109,199,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,109
+MOV-0636,2026-04-10,BHN-KTU,Kartu Ucapan,Stock Out,-19,86,67,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,19
+MOV-0637,2026-04-10,BHN-KWT,Kawat Bunga,Stock Out,-2,22,20,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,2
+MOV-0638,2026-04-10,BHN-LEM,Lem Tembak Refill,Stock Out,-2,22,20,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,2
+MOV-0639,2026-04-10,BHN-PTA,Pita Satin,Stock Out,-98,187,89,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W15,2026-04,2026-04-06,4,False,98
+MOV-0640,2026-04-10,BHN-KWT,Kawat Bunga,Adjustment,-1,20,19,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0087,2026-04,2026-04-06,4,False,1
+MOV-0641,2026-04-11,BGS-LLY,Bunga Satuan,Stock In,11,161,172,tangkai,Pembelian,Pembelian bunga satuan,PO-0096,2026-04,2026-04-06,5,True,11
+MOV-0642,2026-04-11,BHN-CLP,Kertas Cellophane,Stock In,323,48,371,lembar,Pembelian,Pembelian bahan pendukung,PO-0097,2026-04,2026-04-06,5,True,323
+MOV-0643,2026-04-12,BGS-BBR,Bunga Satuan,Stock Out,-1,167,166,tangkai,Penjualan,Penjualan Baby Breath,SLS-00881,2026-04,2026-04-06,6,True,1
+MOV-0644,2026-04-13,BGS-BBR,Bunga Satuan,Stock Out,-4,166,162,tangkai,Penjualan,Penjualan Baby Breath,SLS-00884,2026-04,2026-04-13,0,False,4
+MOV-0645,2026-04-13,BGS-LLY,Bunga Satuan,Stock Out,-3,172,169,tangkai,Penjualan,Penjualan Lily,SLS-00885,2026-04,2026-04-13,0,False,3
+MOV-0646,2026-04-13,BGS-MWR,Bunga Satuan,Adjustment,-2,295,293,tangkai,Susut/Rusak,Bunga layu,ADJ-0088,2026-04,2026-04-13,0,False,2
+MOV-0647,2026-04-15,BGS-LLY,Bunga Satuan,Stock In,10,169,179,tangkai,Pembelian,Pembelian bunga satuan,PO-0098,2026-04,2026-04-13,2,False,10
+MOV-0648,2026-04-15,BGS-LLY,Bunga Satuan,Stock Out,-4,179,175,tangkai,Penjualan,Penjualan Lily,SLS-00890,2026-04,2026-04-13,2,False,4
+MOV-0649,2026-04-16,BHN-KRT,Kertas Kado,Stock In,376,90,466,lembar,Pembelian,Pembelian bahan pendukung,PO-0099,2026-04,2026-04-13,3,False,376
+MOV-0650,2026-04-16,BHN-BOX,Kotak Hampers,Adjustment,-3,26,23,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0089,2026-04,2026-04-13,3,False,3
+MOV-0651,2026-04-17,BHN-ART,Bunga Artificial Mix,Stock Out,-4,15,11,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,4
+MOV-0652,2026-04-17,BHN-BNK,Boneka Wisuda,Stock Out,-8,73,65,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,8
+MOV-0653,2026-04-17,BHN-BOX,Kotak Hampers,Stock Out,-4,23,19,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,4
+MOV-0654,2026-04-17,BHN-CLP,Kertas Cellophane,Stock Out,-84,371,287,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,84
+MOV-0655,2026-04-17,BHN-FMF,Foam Floral,Stock Out,-11,50,39,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,11
+MOV-0656,2026-04-17,BHN-ISL,Isolasi Dobel,Stock Out,-1,8,7,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,1
+MOV-0657,2026-04-17,BHN-KRT,Kertas Kado,Stock Out,-103,466,363,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,103
+MOV-0658,2026-04-17,BHN-KTU,Kartu Ucapan,Stock Out,-37,67,30,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,37
+MOV-0659,2026-04-17,BHN-KWT,Kawat Bunga,Stock Out,-4,19,15,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,4
+MOV-0660,2026-04-17,BHN-LEM,Lem Tembak Refill,Stock Out,-3,20,17,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,3
+MOV-0661,2026-04-17,BHN-PTA,Pita Satin,Stock Out,-53,89,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,53
+MOV-0662,2026-04-17,BHN-SNK,Aneka Snack,Stock Out,-5,21,16,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W16,2026-04,2026-04-13,4,False,5
+MOV-0663,2026-04-18,BGS-MWR,Bunga Satuan,Stock Out,-3,293,290,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00899,2026-04,2026-04-13,5,True,3
+MOV-0664,2026-04-19,BGS-BBR,Bunga Satuan,Stock In,10,162,172,tangkai,Pembelian,Pembelian bunga satuan,PO-0100,2026-04,2026-04-13,6,True,10
+MOV-0665,2026-04-20,BHN-PTA,Pita Satin,Stock In,195,36,231,meter,Pembelian,Pembelian bahan pendukung,PO-0101,2026-04,2026-04-20,0,False,195
+MOV-0666,2026-04-21,BGS-MWR,Bunga Satuan,Stock Out,-5,290,285,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00914,2026-04,2026-04-20,1,False,5
+MOV-0667,2026-04-22,BGS-LLY,Bunga Satuan,Stock Out,-6,175,169,tangkai,Penjualan,Penjualan Lily,SLS-00917,2026-04,2026-04-20,2,False,6
+MOV-0668,2026-04-23,BGS-MWR,Bunga Satuan,Stock In,11,285,296,tangkai,Pembelian,Pembelian bunga satuan,PO-0102,2026-04,2026-04-20,3,False,11
+MOV-0669,2026-04-23,BHN-KTU,Kartu Ucapan,Stock In,148,30,178,pcs,Pembelian,Pembelian bahan pendukung,PO-0103,2026-04,2026-04-20,3,False,148
+MOV-0670,2026-04-23,BHN-SNK,Aneka Snack,Adjustment,-2,16,14,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0090,2026-04,2026-04-20,3,False,2
+MOV-0671,2026-04-24,BGS-BBR,Bunga Satuan,Stock Out,-5,172,167,tangkai,Penjualan,Penjualan Baby Breath,SLS-00922,2026-04,2026-04-20,4,False,5
+MOV-0672,2026-04-24,BHN-ART,Bunga Artificial Mix,Stock Out,-4,11,7,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,4
+MOV-0673,2026-04-24,BHN-BNK,Boneka Wisuda,Stock Out,-22,65,43,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,22
+MOV-0674,2026-04-24,BHN-BOX,Kotak Hampers,Stock Out,-10,19,9,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,10
+MOV-0675,2026-04-24,BHN-CLP,Kertas Cellophane,Stock Out,-70,287,217,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,70
+MOV-0676,2026-04-24,BHN-ISL,Isolasi Dobel,Stock Out,-3,7,4,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,3
+MOV-0677,2026-04-24,BHN-KRT,Kertas Kado,Stock Out,-159,363,204,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,159
+MOV-0678,2026-04-24,BHN-KTU,Kartu Ucapan,Stock Out,-17,178,161,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,17
+MOV-0679,2026-04-24,BHN-KWT,Kawat Bunga,Stock Out,-2,15,13,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,2
+MOV-0680,2026-04-24,BHN-LEM,Lem Tembak Refill,Stock Out,-3,17,14,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,3
+MOV-0681,2026-04-24,BHN-PTA,Pita Satin,Stock Out,-61,231,170,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,61
+MOV-0682,2026-04-24,BHN-SNK,Aneka Snack,Stock Out,-8,14,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W17,2026-04,2026-04-20,4,False,8
+MOV-0683,2026-04-25,BGS-MWR,Bunga Satuan,Stock Out,-4,296,292,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00926,2026-04,2026-04-20,5,True,4
+MOV-0684,2026-04-27,BGS-LLY,Bunga Satuan,Stock In,11,169,180,tangkai,Pembelian,Pembelian bunga satuan,PO-0104,2026-04,2026-04-27,0,False,11
+MOV-0685,2026-04-27,BGS-MWR,Bunga Satuan,Stock Out,-3,292,289,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00935,2026-04,2026-04-27,0,False,3
+MOV-0686,2026-04-27,BGS-BBR,Bunga Satuan,Adjustment,-9,167,158,tangkai,Susut/Rusak,Bunga layu,ADJ-0091,2026-04,2026-04-27,0,False,9
+MOV-0687,2026-04-28,BHN-BOX,Kotak Hampers,Stock In,25,9,34,box,Pembelian,Pembelian bahan pendukung,PO-0105,2026-04,2026-04-27,1,False,25
+MOV-0688,2026-04-28,BHN-SNK,Aneka Snack,Stock In,46,6,52,pak,Pembelian,Pembelian bahan pendukung,PO-0106,2026-04,2026-04-27,1,False,46
+MOV-0689,2026-04-30,BGS-TLP,Bunga Satuan,Stock Out,-2,151,149,tangkai,Penjualan,Penjualan Tulip,SLS-00940,2026-04,2026-04-27,3,False,2
+MOV-0690,2026-05-01,BHN-ISL,Isolasi Dobel,Stock In,20,4,24,pcs,Pembelian,Pembelian bahan pendukung,PO-0107,2026-05,2026-04-27,4,False,20
+MOV-0691,2026-05-01,BHN-ART,Bunga Artificial Mix,Stock Out,-4,7,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,4
+MOV-0692,2026-05-01,BHN-BNK,Boneka Wisuda,Stock Out,-24,43,19,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,24
+MOV-0693,2026-05-01,BHN-BOX,Kotak Hampers,Stock Out,-3,34,31,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,3
+MOV-0694,2026-05-01,BHN-CLP,Kertas Cellophane,Stock Out,-169,217,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,169
+MOV-0695,2026-05-01,BHN-FMF,Foam Floral,Stock Out,-18,39,21,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,18
+MOV-0696,2026-05-01,BHN-ISL,Isolasi Dobel,Stock Out,-2,24,22,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,2
+MOV-0697,2026-05-01,BHN-KRT,Kertas Kado,Stock Out,-114,204,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,114
+MOV-0698,2026-05-01,BHN-KTU,Kartu Ucapan,Stock Out,-37,161,124,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,37
+MOV-0699,2026-05-01,BHN-KWT,Kawat Bunga,Stock Out,-5,13,8,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,5
+MOV-0700,2026-05-01,BHN-LEM,Lem Tembak Refill,Stock Out,-2,14,12,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,2
+MOV-0701,2026-05-01,BHN-PTA,Pita Satin,Stock Out,-76,170,94,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,76
+MOV-0702,2026-05-01,BHN-SNK,Aneka Snack,Stock Out,-7,52,45,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W18,2026-05,2026-04-27,4,False,7
+MOV-0703,2026-05-02,BHN-CLP,Kertas Cellophane,Stock In,185,48,233,lembar,Pembelian,Pembelian bahan pendukung,PO-0108,2026-05,2026-04-27,5,True,185
+MOV-0704,2026-05-02,BGS-MWR,Bunga Satuan,Stock Out,-5,289,284,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00951,2026-05,2026-04-27,5,True,5
+MOV-0705,2026-05-03,BGS-MWR,Bunga Satuan,Stock In,10,284,294,tangkai,Pembelian,Pembelian bunga satuan,PO-0109,2026-05,2026-04-27,6,True,10
+MOV-0706,2026-05-03,BGS-TLP,Bunga Satuan,Stock Out,-2,149,147,tangkai,Penjualan,Penjualan Tulip,SLS-00957,2026-05,2026-04-27,6,True,2
+MOV-0707,2026-05-03,BGS-MWR,Bunga Satuan,Adjustment,-2,294,292,tangkai,Susut/Rusak,Bunga layu,ADJ-0092,2026-05,2026-04-27,6,True,2
+MOV-0708,2026-05-04,BHN-KRT,Kertas Kado,Stock In,91,90,181,lembar,Pembelian,Pembelian bahan pendukung,PO-0110,2026-05,2026-05-04,0,False,91
+MOV-0709,2026-05-04,BHN-PTA,Pita Satin,Adjustment,-1,94,93,meter,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0093,2026-05,2026-05-04,0,False,1
+MOV-0710,2026-05-05,BGS-MWR,Bunga Satuan,Adjustment,-3,292,289,tangkai,Susut/Rusak,Bunga layu,ADJ-0094,2026-05,2026-05-04,1,False,3
+MOV-0711,2026-05-06,BGS-TLP,Bunga Satuan,Stock Out,-2,147,145,tangkai,Penjualan,Penjualan Tulip,SLS-00962,2026-05,2026-05-04,2,False,2
+MOV-0712,2026-05-06,BGS-MWR,Bunga Satuan,Adjustment,-2,289,287,tangkai,Susut/Rusak,Bunga layu,ADJ-0095,2026-05,2026-05-04,2,False,2
+MOV-0713,2026-05-06,BGS-MWR,Bunga Satuan,Adjustment,-1,287,286,tangkai,Susut/Rusak,Bunga layu,ADJ-0096,2026-05,2026-05-04,2,False,1
+MOV-0714,2026-05-07,BGS-BBR,Bunga Satuan,Stock In,10,158,168,tangkai,Pembelian,Pembelian bunga satuan,PO-0111,2026-05,2026-05-04,3,False,10
+MOV-0715,2026-05-08,BHN-BNK,Boneka Wisuda,Stock Out,-5,19,14,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,5
+MOV-0716,2026-05-08,BHN-BOX,Kotak Hampers,Stock Out,-6,31,25,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,6
+MOV-0717,2026-05-08,BHN-CLP,Kertas Cellophane,Stock Out,-67,233,166,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,67
+MOV-0718,2026-05-08,BHN-FMF,Foam Floral,Stock Out,-9,21,12,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,9
+MOV-0719,2026-05-08,BHN-ISL,Isolasi Dobel,Stock Out,-3,22,19,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,3
+MOV-0720,2026-05-08,BHN-KRT,Kertas Kado,Stock Out,-91,181,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,91
+MOV-0721,2026-05-08,BHN-KWT,Kawat Bunga,Stock Out,-1,8,7,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,1
+MOV-0722,2026-05-08,BHN-LEM,Lem Tembak Refill,Stock Out,-6,12,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,6
+MOV-0723,2026-05-08,BHN-PTA,Pita Satin,Stock Out,-57,93,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,57
+MOV-0724,2026-05-08,BHN-SNK,Aneka Snack,Stock Out,-10,45,35,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W19,2026-05,2026-05-04,4,False,10
+MOV-0725,2026-05-09,BHN-KRT,Kertas Kado,Stock In,211,90,301,lembar,Pembelian,Pembelian bahan pendukung,PO-0112,2026-05,2026-05-04,5,True,211
+MOV-0726,2026-05-09,BGS-BBR,Bunga Satuan,Stock Out,-1,168,167,tangkai,Penjualan,Penjualan Baby Breath,SLS-00973,2026-05,2026-05-04,5,True,1
+MOV-0727,2026-05-09,BGS-MWR,Bunga Satuan,Stock Out,-2,286,284,tangkai,Penjualan,Penjualan Mawar Merah,SLS-00972,2026-05,2026-05-04,5,True,2
+MOV-0728,2026-05-09,BGS-TLP,Bunga Satuan,Adjustment,-1,145,144,tangkai,Susut/Rusak,Bunga layu,ADJ-0097,2026-05,2026-05-04,5,True,1
+MOV-0729,2026-05-11,BGS-TLP,Bunga Satuan,Stock In,11,144,155,tangkai,Pembelian,Pembelian bunga satuan,PO-0113,2026-05,2026-05-11,0,False,11
+MOV-0730,2026-05-11,BHN-FMF,Foam Floral,Stock In,93,12,105,pcs,Pembelian,Pembelian bahan pendukung,PO-0114,2026-05,2026-05-11,0,False,93
+MOV-0731,2026-05-11,BGS-TLP,Bunga Satuan,Adjustment,-5,155,150,tangkai,Susut/Rusak,Bunga layu,ADJ-0098,2026-05,2026-05-11,0,False,5
+MOV-0732,2026-05-13,BHN-FMF,Foam Floral,Adjustment,-1,105,104,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0099,2026-05,2026-05-11,2,False,1
+MOV-0733,2026-05-15,BGS-BBR,Bunga Satuan,Stock In,10,167,177,tangkai,Pembelian,Pembelian bunga satuan,PO-0115,2026-05,2026-05-11,4,False,10
+MOV-0734,2026-05-15,BHN-ART,Bunga Artificial Mix,Stock In,49,3,52,ikat,Pembelian,Pembelian bahan pendukung,PO-0116,2026-05,2026-05-11,4,False,49
+MOV-0735,2026-05-15,BHN-PTA,Pita Satin,Stock In,122,36,158,meter,Pembelian,Pembelian bahan pendukung,PO-0117,2026-05,2026-05-11,4,False,122
+MOV-0736,2026-05-15,BHN-ART,Bunga Artificial Mix,Stock Out,-8,52,44,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,8
+MOV-0737,2026-05-15,BHN-BNK,Boneka Wisuda,Stock Out,-5,14,9,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,5
+MOV-0738,2026-05-15,BHN-BOX,Kotak Hampers,Stock Out,-3,25,22,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,3
+MOV-0739,2026-05-15,BHN-CLP,Kertas Cellophane,Stock Out,-118,166,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,118
+MOV-0740,2026-05-15,BHN-ISL,Isolasi Dobel,Stock Out,-2,19,17,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,2
+MOV-0741,2026-05-15,BHN-KRT,Kertas Kado,Stock Out,-124,301,177,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,124
+MOV-0742,2026-05-15,BHN-KTU,Kartu Ucapan,Stock Out,-26,124,98,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,26
+MOV-0743,2026-05-15,BHN-KWT,Kawat Bunga,Stock Out,-4,7,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,4
+MOV-0744,2026-05-15,BHN-LEM,Lem Tembak Refill,Stock Out,-2,6,4,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,2
+MOV-0745,2026-05-15,BHN-SNK,Aneka Snack,Stock Out,-8,35,27,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W20,2026-05,2026-05-11,4,False,8
+MOV-0746,2026-05-16,BHN-LEM,Lem Tembak Refill,Stock In,25,4,29,pak,Pembelian,Pembelian bahan pendukung,PO-0118,2026-05,2026-05-11,5,True,25
+MOV-0747,2026-05-17,BHN-KWT,Kawat Bunga,Stock In,33,3,36,ikat,Pembelian,Pembelian bahan pendukung,PO-0119,2026-05,2026-05-11,6,True,33
+MOV-0748,2026-05-17,BGS-LLY,Bunga Satuan,Stock Out,-4,180,176,tangkai,Penjualan,Penjualan Lily,SLS-00999,2026-05,2026-05-11,6,True,4
+MOV-0749,2026-05-17,BGS-TLP,Bunga Satuan,Adjustment,-3,150,147,tangkai,Susut/Rusak,Bunga layu,ADJ-0100,2026-05,2026-05-11,6,True,3
+MOV-0750,2026-05-18,BHN-BNK,Boneka Wisuda,Stock In,76,9,85,pcs,Pembelian,Pembelian bahan pendukung,PO-0120,2026-05,2026-05-18,0,False,76
+MOV-0751,2026-05-19,BGS-LLY,Bunga Satuan,Stock Out,-4,176,172,tangkai,Penjualan,Penjualan Lily,SLS-01002,2026-05,2026-05-18,1,False,4
+MOV-0752,2026-05-22,BHN-CLP,Kertas Cellophane,Stock In,130,48,178,lembar,Pembelian,Pembelian bahan pendukung,PO-0121,2026-05,2026-05-18,4,False,130
+MOV-0753,2026-05-22,BHN-ART,Bunga Artificial Mix,Stock Out,-6,44,38,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,6
+MOV-0754,2026-05-22,BHN-BNK,Boneka Wisuda,Stock Out,-5,85,80,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,5
+MOV-0755,2026-05-22,BHN-BOX,Kotak Hampers,Stock Out,-4,22,18,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,4
+MOV-0756,2026-05-22,BHN-CLP,Kertas Cellophane,Stock Out,-50,178,128,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,50
+MOV-0757,2026-05-22,BHN-FMF,Foam Floral,Stock Out,-11,104,93,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,11
+MOV-0758,2026-05-22,BHN-KRT,Kertas Kado,Stock Out,-87,177,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,87
+MOV-0759,2026-05-22,BHN-KTU,Kartu Ucapan,Stock Out,-34,98,64,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,34
+MOV-0760,2026-05-22,BHN-KWT,Kawat Bunga,Stock Out,-3,36,33,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,3
+MOV-0761,2026-05-22,BHN-LEM,Lem Tembak Refill,Stock Out,-4,29,25,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,4
+MOV-0762,2026-05-22,BHN-PTA,Pita Satin,Stock Out,-122,158,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,122
+MOV-0763,2026-05-22,BHN-SNK,Aneka Snack,Stock Out,-4,27,23,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W21,2026-05,2026-05-18,4,False,4
+MOV-0764,2026-05-24,BGS-LLY,Bunga Satuan,Stock Out,-4,172,168,tangkai,Penjualan,Penjualan Lily,SLS-01020,2026-05,2026-05-18,6,True,4
+MOV-0765,2026-05-26,BGS-LLY,Bunga Satuan,Adjustment,1,168,169,tangkai,Stok Opname,Penyesuaian hasil hitung fisik,ADJ-0101,2026-05,2026-05-25,1,False,1
+MOV-0766,2026-05-27,BHN-PTA,Pita Satin,Stock In,198,36,234,meter,Pembelian,Pembelian bahan pendukung,PO-0122,2026-05,2026-05-25,2,False,198
+MOV-0767,2026-05-28,BHN-KRT,Kertas Kado,Stock In,267,90,357,lembar,Pembelian,Pembelian bahan pendukung,PO-0123,2026-05,2026-05-25,3,False,267
+MOV-0768,2026-05-28,BGS-TLP,Bunga Satuan,Stock Out,-3,147,144,tangkai,Penjualan,Penjualan Tulip,SLS-01028,2026-05,2026-05-25,3,False,3
+MOV-0769,2026-05-29,BHN-ART,Bunga Artificial Mix,Stock Out,-4,38,34,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,4
+MOV-0770,2026-05-29,BHN-BNK,Boneka Wisuda,Stock Out,-7,80,73,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,7
+MOV-0771,2026-05-29,BHN-CLP,Kertas Cellophane,Stock Out,-80,128,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,80
+MOV-0772,2026-05-29,BHN-FMF,Foam Floral,Stock Out,-12,93,81,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,12
+MOV-0773,2026-05-29,BHN-ISL,Isolasi Dobel,Stock Out,-2,17,15,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,2
+MOV-0774,2026-05-29,BHN-KRT,Kertas Kado,Stock Out,-138,357,219,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,138
+MOV-0775,2026-05-29,BHN-KTU,Kartu Ucapan,Stock Out,-21,64,43,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,21
+MOV-0776,2026-05-29,BHN-KWT,Kawat Bunga,Stock Out,-2,33,31,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,2
+MOV-0777,2026-05-29,BHN-LEM,Lem Tembak Refill,Stock Out,-2,25,23,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,2
+MOV-0778,2026-05-29,BHN-PTA,Pita Satin,Stock Out,-88,234,146,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,88
+MOV-0779,2026-05-29,BHN-SNK,Aneka Snack,Stock Out,-4,23,19,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W22,2026-05,2026-05-25,4,False,4
+MOV-0780,2026-05-31,BGS-TLP,Bunga Satuan,Stock Out,-5,144,139,tangkai,Penjualan,Penjualan Tulip,SLS-01040,2026-05,2026-05-25,6,True,5
+MOV-0781,2026-06-01,BHN-CLP,Kertas Cellophane,Stock In,135,48,183,lembar,Pembelian,Pembelian bahan pendukung,PO-0124,2026-06,2026-06-01,0,False,135
+MOV-0782,2026-06-01,BHN-ISL,Isolasi Dobel,Adjustment,-2,15,13,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0102,2026-06,2026-06-01,0,False,2
+MOV-0783,2026-06-03,BGS-BBR,Bunga Satuan,Stock In,10,177,187,tangkai,Pembelian,Pembelian bunga satuan,PO-0125,2026-06,2026-06-01,2,False,10
+MOV-0784,2026-06-03,BHN-FMF,Foam Floral,Adjustment,-1,81,80,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0103,2026-06,2026-06-01,2,False,1
+MOV-0785,2026-06-05,BGS-MWR,Bunga Satuan,Stock Out,-4,284,280,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01050,2026-06,2026-06-01,4,False,4
+MOV-0786,2026-06-05,BHN-ART,Bunga Artificial Mix,Stock Out,-2,34,32,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,2
+MOV-0787,2026-06-05,BHN-BNK,Boneka Wisuda,Stock Out,-5,73,68,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,5
+MOV-0788,2026-06-05,BHN-BOX,Kotak Hampers,Stock Out,-4,18,14,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,4
+MOV-0789,2026-06-05,BHN-CLP,Kertas Cellophane,Stock Out,-39,183,144,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,39
+MOV-0790,2026-06-05,BHN-FMF,Foam Floral,Stock Out,-10,80,70,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,10
+MOV-0791,2026-06-05,BHN-ISL,Isolasi Dobel,Stock Out,-2,13,11,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,2
+MOV-0792,2026-06-05,BHN-KRT,Kertas Kado,Stock Out,-49,219,170,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,49
+MOV-0793,2026-06-05,BHN-KTU,Kartu Ucapan,Stock Out,-10,43,33,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,10
+MOV-0794,2026-06-05,BHN-KWT,Kawat Bunga,Stock Out,-3,31,28,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,3
+MOV-0795,2026-06-05,BHN-LEM,Lem Tembak Refill,Stock Out,-3,23,20,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,3
+MOV-0796,2026-06-05,BHN-PTA,Pita Satin,Stock Out,-110,146,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,110
+MOV-0797,2026-06-05,BHN-SNK,Aneka Snack,Stock Out,-1,19,18,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W23,2026-06,2026-06-01,4,False,1
+MOV-0798,2026-06-05,BHN-KTU,Kartu Ucapan,Adjustment,-3,33,30,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0104,2026-06,2026-06-01,4,False,3
+MOV-0799,2026-06-06,BGS-LLY,Bunga Satuan,Stock Out,-4,169,165,tangkai,Penjualan,Penjualan Lily,SLS-01053,2026-06,2026-06-01,5,True,4
+MOV-0800,2026-06-08,BGS-MWR,Bunga Satuan,Stock In,10,280,290,tangkai,Pembelian,Pembelian bunga satuan,PO-0126,2026-06,2026-06-08,0,False,10
+MOV-0801,2026-06-08,BHN-KTU,Kartu Ucapan,Stock In,99,30,129,pcs,Pembelian,Pembelian bahan pendukung,PO-0127,2026-06,2026-06-08,0,False,99
+MOV-0802,2026-06-08,BHN-PTA,Pita Satin,Stock In,186,36,222,meter,Pembelian,Pembelian bahan pendukung,PO-0128,2026-06,2026-06-08,0,False,186
+MOV-0803,2026-06-09,BGS-BBR,Bunga Satuan,Stock Out,-1,187,186,tangkai,Penjualan,Penjualan Baby Breath,SLS-01061,2026-06,2026-06-08,1,False,1
+MOV-0804,2026-06-09,BGS-LLY,Bunga Satuan,Stock Out,-4,165,161,tangkai,Penjualan,Penjualan Lily,SLS-01060,2026-06,2026-06-08,1,False,4
+MOV-0805,2026-06-09,BHN-BOX,Kotak Hampers,Adjustment,-2,14,12,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0105,2026-06,2026-06-08,1,False,2
+MOV-0806,2026-06-10,BGS-LLY,Bunga Satuan,Stock Out,-3,161,158,tangkai,Penjualan,Penjualan Lily,SLS-01065,2026-06,2026-06-08,2,False,3
+MOV-0807,2026-06-11,BGS-LLY,Bunga Satuan,Stock In,10,158,168,tangkai,Pembelian,Pembelian bunga satuan,PO-0129,2026-06,2026-06-08,3,False,10
+MOV-0808,2026-06-12,BHN-ART,Bunga Artificial Mix,Stock Out,-4,32,28,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,4
+MOV-0809,2026-06-12,BHN-BOX,Kotak Hampers,Stock Out,-3,12,9,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,3
+MOV-0810,2026-06-12,BHN-FMF,Foam Floral,Stock Out,-7,70,63,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,7
+MOV-0811,2026-06-12,BHN-ISL,Isolasi Dobel,Stock Out,-2,11,9,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,2
+MOV-0812,2026-06-12,BHN-KRT,Kertas Kado,Stock Out,-80,170,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,80
+MOV-0813,2026-06-12,BHN-KWT,Kawat Bunga,Stock Out,-2,28,26,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,2
+MOV-0814,2026-06-12,BHN-LEM,Lem Tembak Refill,Stock Out,-2,20,18,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,2
+MOV-0815,2026-06-12,BHN-PTA,Pita Satin,Stock Out,-52,222,170,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,52
+MOV-0816,2026-06-12,BHN-SNK,Aneka Snack,Stock Out,-3,18,15,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W24,2026-06,2026-06-08,4,False,3
+MOV-0817,2026-06-12,BGS-LLY,Bunga Satuan,Adjustment,-2,168,166,tangkai,Susut/Rusak,Bunga layu,ADJ-0106,2026-06,2026-06-08,4,False,2
+MOV-0818,2026-06-14,BGS-LLY,Bunga Satuan,Adjustment,-2,166,164,tangkai,Susut/Rusak,Bunga layu,ADJ-0107,2026-06,2026-06-08,6,True,2
+MOV-0819,2026-06-16,BHN-KRT,Kertas Kado,Stock In,148,90,238,lembar,Pembelian,Pembelian bahan pendukung,PO-0130,2026-06,2026-06-15,1,False,148
+MOV-0820,2026-06-18,BGS-LLY,Bunga Satuan,Adjustment,-3,164,161,tangkai,Susut/Rusak,Bunga layu,ADJ-0108,2026-06,2026-06-15,3,False,3
+MOV-0821,2026-06-19,BHN-BOX,Kotak Hampers,Stock In,83,9,92,box,Pembelian,Pembelian bahan pendukung,PO-0131,2026-06,2026-06-15,4,False,83
+MOV-0822,2026-06-19,BHN-ART,Bunga Artificial Mix,Stock Out,-6,28,22,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,6
+MOV-0823,2026-06-19,BHN-BNK,Boneka Wisuda,Stock Out,-6,68,62,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,6
+MOV-0824,2026-06-19,BHN-BOX,Kotak Hampers,Stock Out,-4,92,88,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,4
+MOV-0825,2026-06-19,BHN-CLP,Kertas Cellophane,Stock Out,-50,144,94,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,50
+MOV-0826,2026-06-19,BHN-FMF,Foam Floral,Stock Out,-14,63,49,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,14
+MOV-0827,2026-06-19,BHN-ISL,Isolasi Dobel,Stock Out,-1,9,8,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,1
+MOV-0828,2026-06-19,BHN-KRT,Kertas Kado,Stock Out,-72,238,166,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,72
+MOV-0829,2026-06-19,BHN-KTU,Kartu Ucapan,Stock Out,-24,129,105,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,24
+MOV-0830,2026-06-19,BHN-KWT,Kawat Bunga,Stock Out,-3,26,23,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,3
+MOV-0831,2026-06-19,BHN-LEM,Lem Tembak Refill,Stock Out,-2,18,16,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,2
+MOV-0832,2026-06-19,BHN-PTA,Pita Satin,Stock Out,-133,170,37,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W25,2026-06,2026-06-15,4,False,133
+MOV-0833,2026-06-19,BHN-ART,Bunga Artificial Mix,Adjustment,-1,22,21,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0109,2026-06,2026-06-15,4,False,1
+MOV-0834,2026-06-19,BHN-SNK,Aneka Snack,Adjustment,-3,15,12,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0110,2026-06,2026-06-15,4,False,3
+MOV-0835,2026-06-19,BHN-SNK,Aneka Snack,Adjustment,-1,12,11,pak,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0111,2026-06,2026-06-15,4,False,1
+MOV-0836,2026-06-20,BHN-KRT,Kertas Kado,Adjustment,-1,166,165,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0112,2026-06,2026-06-15,5,True,1
+MOV-0837,2026-06-22,BHN-PTA,Pita Satin,Adjustment,-1,37,36,meter,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0113,2026-06,2026-06-22,0,False,1
+MOV-0838,2026-06-25,BGS-MWR,Bunga Satuan,Stock Out,-5,290,285,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01115,2026-06,2026-06-22,3,False,5
+MOV-0839,2026-06-26,BGS-BBR,Bunga Satuan,Stock Out,-3,186,183,tangkai,Penjualan,Penjualan Baby Breath,SLS-01117,2026-06,2026-06-22,4,False,3
+MOV-0840,2026-06-26,BHN-ART,Bunga Artificial Mix,Stock Out,-3,21,18,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,3
+MOV-0841,2026-06-26,BHN-BNK,Boneka Wisuda,Stock Out,-10,62,52,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,10
+MOV-0842,2026-06-26,BHN-BOX,Kotak Hampers,Stock Out,-4,88,84,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,4
+MOV-0843,2026-06-26,BHN-CLP,Kertas Cellophane,Stock Out,-46,94,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,46
+MOV-0844,2026-06-26,BHN-FMF,Foam Floral,Stock Out,-7,49,42,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,7
+MOV-0845,2026-06-26,BHN-ISL,Isolasi Dobel,Stock Out,-2,8,6,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,2
+MOV-0846,2026-06-26,BHN-KRT,Kertas Kado,Stock Out,-75,165,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,75
+MOV-0847,2026-06-26,BHN-KTU,Kartu Ucapan,Stock Out,-17,105,88,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,17
+MOV-0848,2026-06-26,BHN-KWT,Kawat Bunga,Stock Out,-4,23,19,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,4
+MOV-0849,2026-06-26,BHN-LEM,Lem Tembak Refill,Stock Out,-3,16,13,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,3
+MOV-0850,2026-06-26,BHN-SNK,Aneka Snack,Stock Out,-5,11,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W26,2026-06,2026-06-22,4,False,5
+MOV-0851,2026-06-28,BHN-CLP,Kertas Cellophane,Stock In,108,48,156,lembar,Pembelian,Pembelian bahan pendukung,PO-0132,2026-06,2026-06-22,6,True,108
+MOV-0852,2026-06-28,BGS-LLY,Bunga Satuan,Stock Out,-3,161,158,tangkai,Penjualan,Penjualan Lily,SLS-01126,2026-06,2026-06-22,6,True,3
+MOV-0853,2026-06-29,BGS-BBR,Bunga Satuan,Adjustment,-2,183,181,tangkai,Susut/Rusak,Bunga layu,ADJ-0114,2026-06,2026-06-29,0,False,2
+MOV-0854,2026-06-30,BHN-PTA,Pita Satin,Stock In,88,36,124,meter,Pembelian,Pembelian bahan pendukung,PO-0133,2026-06,2026-06-29,1,False,88
+MOV-0855,2026-06-30,BHN-SNK,Aneka Snack,Stock In,56,6,62,pak,Pembelian,Pembelian bahan pendukung,PO-0134,2026-06,2026-06-29,1,False,56
+MOV-0856,2026-06-30,BGS-TLP,Bunga Satuan,Stock Out,-1,139,138,tangkai,Penjualan,Penjualan Tulip,SLS-01134,2026-06,2026-06-29,1,False,1
+MOV-0857,2026-06-30,BGS-BBR,Bunga Satuan,Adjustment,-1,181,180,tangkai,Susut/Rusak,Bunga layu,ADJ-0115,2026-06,2026-06-29,1,False,1
+MOV-0858,2026-07-01,BHN-KRT,Kertas Kado,Stock In,85,90,175,lembar,Pembelian,Pembelian bahan pendukung,PO-0135,2026-07,2026-06-29,2,False,85
+MOV-0859,2026-07-03,BGS-LLY,Bunga Satuan,Stock In,11,158,169,tangkai,Pembelian,Pembelian bunga satuan,PO-0136,2026-07,2026-06-29,4,False,11
+MOV-0860,2026-07-03,BGS-LLY,Bunga Satuan,Stock Out,-4,169,165,tangkai,Penjualan,Penjualan Lily,SLS-01141,2026-07,2026-06-29,4,False,4
+MOV-0861,2026-07-03,BHN-ART,Bunga Artificial Mix,Stock Out,-3,18,15,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,3
+MOV-0862,2026-07-03,BHN-BNK,Boneka Wisuda,Stock Out,-7,52,45,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,7
+MOV-0863,2026-07-03,BHN-BOX,Kotak Hampers,Stock Out,-7,84,77,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,7
+MOV-0864,2026-07-03,BHN-CLP,Kertas Cellophane,Stock Out,-60,156,96,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,60
+MOV-0865,2026-07-03,BHN-FMF,Foam Floral,Stock Out,-11,42,31,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,11
+MOV-0866,2026-07-03,BHN-ISL,Isolasi Dobel,Stock Out,-2,6,4,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,2
+MOV-0867,2026-07-03,BHN-KRT,Kertas Kado,Stock Out,-85,175,90,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,85
+MOV-0868,2026-07-03,BHN-KTU,Kartu Ucapan,Stock Out,-33,88,55,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,33
+MOV-0869,2026-07-03,BHN-KWT,Kawat Bunga,Stock Out,-2,19,17,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,2
+MOV-0870,2026-07-03,BHN-LEM,Lem Tembak Refill,Stock Out,-2,13,11,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,2
+MOV-0871,2026-07-03,BHN-PTA,Pita Satin,Stock Out,-37,124,87,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,37
+MOV-0872,2026-07-03,BHN-SNK,Aneka Snack,Stock Out,-5,62,57,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W27,2026-07,2026-06-29,4,False,5
+MOV-0873,2026-07-03,BHN-KTU,Kartu Ucapan,Adjustment,-4,55,51,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0116,2026-07,2026-06-29,4,False,4
+MOV-0874,2026-07-04,BGS-LLY,Bunga Satuan,Stock Out,-3,165,162,tangkai,Penjualan,Penjualan Lily,SLS-01146,2026-07,2026-06-29,5,True,3
+MOV-0875,2026-07-04,BGS-MWR,Bunga Satuan,Stock Out,-4,285,281,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01145,2026-07,2026-06-29,5,True,4
+MOV-0876,2026-07-05,BHN-ART,Bunga Artificial Mix,Adjustment,-1,15,14,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0117,2026-07,2026-06-29,6,True,1
+MOV-0877,2026-07-06,BHN-ISL,Isolasi Dobel,Stock In,22,4,26,pcs,Pembelian,Pembelian bahan pendukung,PO-0137,2026-07,2026-07-06,0,False,22
+MOV-0878,2026-07-07,BGS-MWR,Bunga Satuan,Stock In,11,281,292,tangkai,Pembelian,Pembelian bunga satuan,PO-0138,2026-07,2026-07-06,1,False,11
+MOV-0879,2026-07-07,BHN-KRT,Kertas Kado,Stock In,217,90,307,lembar,Pembelian,Pembelian bahan pendukung,PO-0139,2026-07,2026-07-06,1,False,217
+MOV-0880,2026-07-07,BHN-BNK,Boneka Wisuda,Adjustment,-1,45,44,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0118,2026-07,2026-07-06,1,False,1
+MOV-0881,2026-07-07,BHN-KWT,Kawat Bunga,Adjustment,-9,17,8,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0119,2026-07,2026-07-06,1,False,9
+MOV-0882,2026-07-10,BHN-ART,Bunga Artificial Mix,Stock Out,-3,14,11,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,3
+MOV-0883,2026-07-10,BHN-BNK,Boneka Wisuda,Stock Out,-8,44,36,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,8
+MOV-0884,2026-07-10,BHN-BOX,Kotak Hampers,Stock Out,-9,77,68,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,9
+MOV-0885,2026-07-10,BHN-CLP,Kertas Cellophane,Stock Out,-47,96,49,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,47
+MOV-0886,2026-07-10,BHN-FMF,Foam Floral,Stock Out,-5,31,26,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,5
+MOV-0887,2026-07-10,BHN-ISL,Isolasi Dobel,Stock Out,-3,26,23,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,3
+MOV-0888,2026-07-10,BHN-KRT,Kertas Kado,Stock Out,-123,307,184,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,123
+MOV-0889,2026-07-10,BHN-KTU,Kartu Ucapan,Stock Out,-21,51,30,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,21
+MOV-0890,2026-07-10,BHN-KWT,Kawat Bunga,Stock Out,-2,8,6,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,2
+MOV-0891,2026-07-10,BHN-LEM,Lem Tembak Refill,Stock Out,-1,11,10,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,1
+MOV-0892,2026-07-10,BHN-PTA,Pita Satin,Stock Out,-51,87,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,51
+MOV-0893,2026-07-10,BHN-SNK,Aneka Snack,Stock Out,-8,57,49,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W28,2026-07,2026-07-06,4,False,8
+MOV-0894,2026-07-11,BGS-LLY,Bunga Satuan,Stock In,10,162,172,tangkai,Pembelian,Pembelian bunga satuan,PO-0140,2026-07,2026-07-06,5,True,10
+MOV-0895,2026-07-13,BGS-BBR,Bunga Satuan,Adjustment,-2,180,178,tangkai,Susut/Rusak,Bunga layu,ADJ-0120,2026-07,2026-07-13,0,False,2
+MOV-0896,2026-07-15,BGS-LLY,Bunga Satuan,Stock In,11,172,183,tangkai,Pembelian,Pembelian bunga satuan,PO-0141,2026-07,2026-07-13,2,False,11
+MOV-0897,2026-07-15,BHN-CLP,Kertas Cellophane,Adjustment,-1,49,48,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0121,2026-07,2026-07-13,2,False,1
+MOV-0898,2026-07-16,BHN-KTU,Kartu Ucapan,Stock In,92,30,122,pcs,Pembelian,Pembelian bahan pendukung,PO-0142,2026-07,2026-07-13,3,False,92
+MOV-0899,2026-07-17,BHN-PTA,Pita Satin,Stock In,91,36,127,meter,Pembelian,Pembelian bahan pendukung,PO-0143,2026-07,2026-07-13,4,False,91
+MOV-0900,2026-07-17,BHN-ART,Bunga Artificial Mix,Stock Out,-5,11,6,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,5
+MOV-0901,2026-07-17,BHN-BNK,Boneka Wisuda,Stock Out,-7,36,29,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,7
+MOV-0902,2026-07-17,BHN-BOX,Kotak Hampers,Stock Out,-6,68,62,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,6
+MOV-0903,2026-07-17,BHN-FMF,Foam Floral,Stock Out,-6,26,20,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,6
+MOV-0904,2026-07-17,BHN-ISL,Isolasi Dobel,Stock Out,-2,23,21,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,2
+MOV-0905,2026-07-17,BHN-KRT,Kertas Kado,Stock Out,-75,184,109,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,75
+MOV-0906,2026-07-17,BHN-KTU,Kartu Ucapan,Stock Out,-35,122,87,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,35
+MOV-0907,2026-07-17,BHN-KWT,Kawat Bunga,Stock Out,-3,6,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,3
+MOV-0908,2026-07-17,BHN-LEM,Lem Tembak Refill,Stock Out,-4,10,6,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,4
+MOV-0909,2026-07-17,BHN-PTA,Pita Satin,Stock Out,-47,127,80,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,47
+MOV-0910,2026-07-17,BHN-SNK,Aneka Snack,Stock Out,-7,49,42,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W29,2026-07,2026-07-13,4,False,7
+MOV-0911,2026-07-17,BGS-TLP,Bunga Satuan,Adjustment,-4,138,134,tangkai,Susut/Rusak,Bunga layu,ADJ-0122,2026-07,2026-07-13,4,False,4
+MOV-0912,2026-07-18,BHN-CLP,Kertas Cellophane,Stock In,67,48,115,lembar,Pembelian,Pembelian bahan pendukung,PO-0144,2026-07,2026-07-13,5,True,67
+MOV-0913,2026-07-18,BGS-MWR,Bunga Satuan,Stock Out,-6,292,286,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01185,2026-07,2026-07-13,5,True,6
+MOV-0914,2026-07-19,BGS-MWR,Bunga Satuan,Stock In,10,286,296,tangkai,Pembelian,Pembelian bunga satuan,PO-0145,2026-07,2026-07-13,6,True,10
+MOV-0915,2026-07-21,BHN-KRT,Kertas Kado,Stock In,257,109,366,lembar,Pembelian,Pembelian bahan pendukung,PO-0146,2026-07,2026-07-20,1,False,257
+MOV-0916,2026-07-21,BHN-KTU,Kartu Ucapan,Adjustment,-2,87,85,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0123,2026-07,2026-07-20,1,False,2
+MOV-0917,2026-07-23,BHN-KWT,Kawat Bunga,Stock In,19,3,22,ikat,Pembelian,Pembelian bahan pendukung,PO-0147,2026-07,2026-07-20,3,False,19
+MOV-0918,2026-07-24,BGS-MWR,Bunga Satuan,Stock Out,-3,296,293,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01201,2026-07,2026-07-20,4,False,3
+MOV-0919,2026-07-24,BHN-ART,Bunga Artificial Mix,Stock Out,-2,6,4,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,2
+MOV-0920,2026-07-24,BHN-BNK,Boneka Wisuda,Stock Out,-6,29,23,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,6
+MOV-0921,2026-07-24,BHN-BOX,Kotak Hampers,Stock Out,-8,62,54,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,8
+MOV-0922,2026-07-24,BHN-CLP,Kertas Cellophane,Stock Out,-67,115,48,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,67
+MOV-0923,2026-07-24,BHN-FMF,Foam Floral,Stock Out,-8,20,12,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,8
+MOV-0924,2026-07-24,BHN-ISL,Isolasi Dobel,Stock Out,-2,21,19,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,2
+MOV-0925,2026-07-24,BHN-KTU,Kartu Ucapan,Stock Out,-23,85,62,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,23
+MOV-0926,2026-07-24,BHN-LEM,Lem Tembak Refill,Stock Out,-2,6,4,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,2
+MOV-0927,2026-07-24,BHN-PTA,Pita Satin,Stock Out,-44,80,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,44
+MOV-0928,2026-07-24,BHN-SNK,Aneka Snack,Stock Out,-3,42,39,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W30,2026-07,2026-07-20,4,False,3
+MOV-0929,2026-07-25,BHN-LEM,Lem Tembak Refill,Stock In,15,4,19,pak,Pembelian,Pembelian bahan pendukung,PO-0148,2026-07,2026-07-20,5,True,15
+MOV-0930,2026-07-25,BHN-KTU,Kartu Ucapan,Adjustment,-1,62,61,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0124,2026-07,2026-07-20,5,True,1
+MOV-0931,2026-07-26,BGS-LLY,Bunga Satuan,Stock Out,-2,183,181,tangkai,Penjualan,Penjualan Lily,SLS-01213,2026-07,2026-07-20,6,True,2
+MOV-0932,2026-07-28,BHN-BNK,Boneka Wisuda,Adjustment,-2,23,21,pcs,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0125,2026-07,2026-07-27,1,False,2
+MOV-0933,2026-07-29,BGS-MWR,Bunga Satuan,Stock Out,-3,293,290,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01224,2026-07,2026-07-27,2,False,3
+MOV-0934,2026-07-30,BHN-CLP,Kertas Cellophane,Stock In,204,48,252,lembar,Pembelian,Pembelian bahan pendukung,PO-0149,2026-07,2026-07-27,3,False,204
+MOV-0935,2026-07-30,BGS-LLY,Bunga Satuan,Stock Out,-1,181,180,tangkai,Penjualan,Penjualan Lily,SLS-01228,2026-07,2026-07-27,3,False,1
+MOV-0936,2026-07-30,BGS-MWR,Bunga Satuan,Stock Out,-2,290,288,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01227,2026-07,2026-07-27,3,False,2
+MOV-0937,2026-07-31,BHN-BNK,Boneka Wisuda,Stock Out,-12,21,9,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,12
+MOV-0938,2026-07-31,BHN-BOX,Kotak Hampers,Stock Out,-7,54,47,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,7
+MOV-0939,2026-07-31,BHN-CLP,Kertas Cellophane,Stock Out,-44,252,208,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,44
+MOV-0940,2026-07-31,BHN-ISL,Isolasi Dobel,Stock Out,-1,19,18,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,1
+MOV-0941,2026-07-31,BHN-KRT,Kertas Kado,Stock Out,-127,366,239,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,127
+MOV-0942,2026-07-31,BHN-KTU,Kartu Ucapan,Stock Out,-15,61,46,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,15
+MOV-0943,2026-07-31,BHN-KWT,Kawat Bunga,Stock Out,-3,22,19,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,3
+MOV-0944,2026-07-31,BHN-LEM,Lem Tembak Refill,Stock Out,-3,19,16,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,3
+MOV-0945,2026-07-31,BHN-SNK,Aneka Snack,Stock Out,-7,39,32,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W31,2026-07,2026-07-27,4,False,7
+MOV-0946,2026-08-01,BGS-LLY,Bunga Satuan,Adjustment,-1,180,179,tangkai,Susut/Rusak,Bunga layu,ADJ-0126,2026-08,2026-07-27,5,True,1
+MOV-0947,2026-08-03,BGS-TLP,Bunga Satuan,Stock In,11,134,145,tangkai,Pembelian,Pembelian bunga satuan,PO-0150,2026-08,2026-08-03,0,False,11
+MOV-0948,2026-08-04,BHN-BNK,Boneka Wisuda,Stock In,45,9,54,pcs,Pembelian,Pembelian bahan pendukung,PO-0151,2026-08,2026-08-03,1,False,45
+MOV-0949,2026-08-06,BGS-MWR,Bunga Satuan,Stock Out,-5,288,283,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01247,2026-08,2026-08-03,3,False,5
+MOV-0950,2026-08-06,BGS-MWR,Bunga Satuan,Adjustment,-1,283,282,tangkai,Susut/Rusak,Bunga layu,ADJ-0127,2026-08,2026-08-03,3,False,1
+MOV-0951,2026-08-07,BGS-BBR,Bunga Satuan,Stock In,10,178,188,tangkai,Pembelian,Pembelian bunga satuan,PO-0152,2026-08,2026-08-03,4,False,10
+MOV-0952,2026-08-07,BHN-FMF,Foam Floral,Stock In,63,12,75,pcs,Pembelian,Pembelian bahan pendukung,PO-0153,2026-08,2026-08-03,4,False,63
+MOV-0953,2026-08-07,BHN-PTA,Pita Satin,Stock In,129,36,165,meter,Pembelian,Pembelian bahan pendukung,PO-0154,2026-08,2026-08-03,4,False,129
+MOV-0954,2026-08-07,BGS-LLY,Bunga Satuan,Stock Out,-4,179,175,tangkai,Penjualan,Penjualan Lily,SLS-01250,2026-08,2026-08-03,4,False,4
+MOV-0955,2026-08-07,BHN-ART,Bunga Artificial Mix,Stock Out,-1,4,3,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,1
+MOV-0956,2026-08-07,BHN-BNK,Boneka Wisuda,Stock Out,-5,54,49,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,5
+MOV-0957,2026-08-07,BHN-BOX,Kotak Hampers,Stock Out,-2,47,45,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,2
+MOV-0958,2026-08-07,BHN-CLP,Kertas Cellophane,Stock Out,-66,208,142,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,66
+MOV-0959,2026-08-07,BHN-FMF,Foam Floral,Stock Out,-9,75,66,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,9
+MOV-0960,2026-08-07,BHN-ISL,Isolasi Dobel,Stock Out,-2,18,16,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,2
+MOV-0961,2026-08-07,BHN-KRT,Kertas Kado,Stock Out,-74,239,165,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,74
+MOV-0962,2026-08-07,BHN-KTU,Kartu Ucapan,Stock Out,-15,46,31,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,15
+MOV-0963,2026-08-07,BHN-KWT,Kawat Bunga,Stock Out,-2,19,17,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,2
+MOV-0964,2026-08-07,BHN-LEM,Lem Tembak Refill,Stock Out,-1,16,15,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,1
+MOV-0965,2026-08-07,BHN-PTA,Pita Satin,Stock Out,-66,165,99,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,66
+MOV-0966,2026-08-07,BHN-SNK,Aneka Snack,Stock Out,-2,32,30,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W32,2026-08,2026-08-03,4,False,2
+MOV-0967,2026-08-10,BHN-ART,Bunga Artificial Mix,Stock In,20,3,23,ikat,Pembelian,Pembelian bahan pendukung,PO-0155,2026-08,2026-08-10,0,False,20
+MOV-0968,2026-08-11,BGS-LLY,Bunga Satuan,Stock In,10,175,185,tangkai,Pembelian,Pembelian bunga satuan,PO-0156,2026-08,2026-08-10,1,False,10
+MOV-0969,2026-08-11,BGS-LLY,Bunga Satuan,Stock Out,-3,185,182,tangkai,Penjualan,Penjualan Lily,SLS-01259,2026-08,2026-08-10,1,False,3
+MOV-0970,2026-08-11,BGS-LLY,Bunga Satuan,Stock Out,-2,182,180,tangkai,Penjualan,Penjualan Lily,SLS-01260,2026-08,2026-08-10,1,False,2
+MOV-0971,2026-08-12,BHN-KTU,Kartu Ucapan,Stock In,133,31,164,pcs,Pembelian,Pembelian bahan pendukung,PO-0157,2026-08,2026-08-10,2,False,133
+MOV-0972,2026-08-12,BGS-BBR,Bunga Satuan,Adjustment,-3,188,185,tangkai,Susut/Rusak,Bunga layu,ADJ-0128,2026-08,2026-08-10,2,False,3
+MOV-0973,2026-08-12,BGS-TLP,Bunga Satuan,Adjustment,-1,145,144,tangkai,Susut/Rusak,Bunga layu,ADJ-0129,2026-08,2026-08-10,2,False,1
+MOV-0974,2026-08-13,BHN-KRT,Kertas Kado,Stock In,258,165,423,lembar,Pembelian,Pembelian bahan pendukung,PO-0158,2026-08,2026-08-10,3,False,258
+MOV-0975,2026-08-14,BHN-ART,Bunga Artificial Mix,Stock Out,-4,23,19,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,4
+MOV-0976,2026-08-14,BHN-BNK,Boneka Wisuda,Stock Out,-9,49,40,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,9
+MOV-0977,2026-08-14,BHN-BOX,Kotak Hampers,Stock Out,-4,45,41,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,4
+MOV-0978,2026-08-14,BHN-CLP,Kertas Cellophane,Stock Out,-56,142,86,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,56
+MOV-0979,2026-08-14,BHN-FMF,Foam Floral,Stock Out,-4,66,62,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,4
+MOV-0980,2026-08-14,BHN-ISL,Isolasi Dobel,Stock Out,-1,16,15,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,1
+MOV-0981,2026-08-14,BHN-KRT,Kertas Kado,Stock Out,-121,423,302,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,121
+MOV-0982,2026-08-14,BHN-KTU,Kartu Ucapan,Stock Out,-14,164,150,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,14
+MOV-0983,2026-08-14,BHN-KWT,Kawat Bunga,Stock Out,-3,17,14,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,3
+MOV-0984,2026-08-14,BHN-LEM,Lem Tembak Refill,Stock Out,-2,15,13,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,2
+MOV-0985,2026-08-14,BHN-PTA,Pita Satin,Stock Out,-63,99,36,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,63
+MOV-0986,2026-08-14,BHN-SNK,Aneka Snack,Stock Out,-4,30,26,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W33,2026-08,2026-08-10,4,False,4
+MOV-0987,2026-08-14,BHN-KRT,Kertas Kado,Adjustment,-5,302,297,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0130,2026-08,2026-08-10,4,False,5
+MOV-0988,2026-08-16,BHN-ART,Bunga Artificial Mix,Adjustment,-3,19,16,ikat,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0131,2026-08,2026-08-10,6,True,3
+MOV-0989,2026-08-18,BHN-PTA,Pita Satin,Stock In,219,36,255,meter,Pembelian,Pembelian bahan pendukung,PO-0159,2026-08,2026-08-17,1,False,219
+MOV-0990,2026-08-19,BGS-LLY,Bunga Satuan,Stock Out,-3,180,177,tangkai,Penjualan,Penjualan Lily,SLS-01274,2026-08,2026-08-17,2,False,3
+MOV-0991,2026-08-21,BHN-CLP,Kertas Cellophane,Stock In,214,86,300,lembar,Pembelian,Pembelian bahan pendukung,PO-0160,2026-08,2026-08-17,4,False,214
+MOV-0992,2026-08-21,BHN-ART,Bunga Artificial Mix,Stock Out,-3,16,13,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,3
+MOV-0993,2026-08-21,BHN-BNK,Boneka Wisuda,Stock Out,-3,40,37,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,3
+MOV-0994,2026-08-21,BHN-BOX,Kotak Hampers,Stock Out,-4,41,37,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,4
+MOV-0995,2026-08-21,BHN-CLP,Kertas Cellophane,Stock Out,-77,300,223,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,77
+MOV-0996,2026-08-21,BHN-FMF,Foam Floral,Stock Out,-8,62,54,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,8
+MOV-0997,2026-08-21,BHN-ISL,Isolasi Dobel,Stock Out,-3,15,12,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,3
+MOV-0998,2026-08-21,BHN-KRT,Kertas Kado,Stock Out,-92,297,205,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,92
+MOV-0999,2026-08-21,BHN-KTU,Kartu Ucapan,Stock Out,-14,150,136,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,14
+MOV-1000,2026-08-21,BHN-KWT,Kawat Bunga,Stock Out,-2,14,12,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,2
+MOV-1001,2026-08-21,BHN-LEM,Lem Tembak Refill,Stock Out,-1,13,12,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,1
+MOV-1002,2026-08-21,BHN-PTA,Pita Satin,Stock Out,-38,255,217,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,38
+MOV-1003,2026-08-21,BHN-SNK,Aneka Snack,Stock Out,-3,26,23,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W34,2026-08,2026-08-17,4,False,3
+MOV-1004,2026-08-21,BHN-BOX,Kotak Hampers,Adjustment,-1,37,36,box,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0132,2026-08,2026-08-17,4,False,1
+MOV-1005,2026-08-22,BHN-KRT,Kertas Kado,Stock In,257,205,462,lembar,Pembelian,Pembelian bahan pendukung,PO-0161,2026-08,2026-08-17,5,True,257
+MOV-1006,2026-08-23,BGS-LLY,Bunga Satuan,Stock Out,-3,177,174,tangkai,Penjualan,Penjualan Lily,SLS-01282,2026-08,2026-08-17,6,True,3
+MOV-1007,2026-08-26,BGS-TLP,Bunga Satuan,Adjustment,-5,144,139,tangkai,Susut/Rusak,Bunga layu,ADJ-0133,2026-08,2026-08-24,2,False,5
+MOV-1008,2026-08-28,BHN-ART,Bunga Artificial Mix,Stock Out,-3,13,10,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,3
+MOV-1009,2026-08-28,BHN-BNK,Boneka Wisuda,Stock Out,-4,37,33,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,4
+MOV-1010,2026-08-28,BHN-BOX,Kotak Hampers,Stock Out,-3,36,33,box,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,3
+MOV-1011,2026-08-28,BHN-CLP,Kertas Cellophane,Stock Out,-50,223,173,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,50
+MOV-1012,2026-08-28,BHN-FMF,Foam Floral,Stock Out,-10,54,44,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,10
+MOV-1013,2026-08-28,BHN-ISL,Isolasi Dobel,Stock Out,-1,12,11,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,1
+MOV-1014,2026-08-28,BHN-KRT,Kertas Kado,Stock Out,-73,462,389,lembar,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,73
+MOV-1015,2026-08-28,BHN-KTU,Kartu Ucapan,Stock Out,-22,136,114,pcs,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,22
+MOV-1016,2026-08-28,BHN-KWT,Kawat Bunga,Stock Out,-3,12,9,ikat,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,3
+MOV-1017,2026-08-28,BHN-LEM,Lem Tembak Refill,Stock Out,-1,12,11,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,1
+MOV-1018,2026-08-28,BHN-PTA,Pita Satin,Stock Out,-79,217,138,meter,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,79
+MOV-1019,2026-08-28,BHN-SNK,Aneka Snack,Stock Out,-2,23,21,pak,Pemakaian Produksi,Pemakaian bahan produksi mingguan,USE-2026-W35,2026-08,2026-08-24,4,False,2
+MOV-1020,2026-08-29,BGS-MWR,Bunga Satuan,Stock Out,-2,282,280,tangkai,Penjualan,Penjualan Mawar Merah,SLS-01293,2026-08,2026-08-24,5,True,2
+MOV-1021,2026-08-30,BHN-KRT,Kertas Kado,Adjustment,-1,389,388,lembar,Susut/Rusak,Bahan rusak/terpakai sisa,ADJ-0134,2026-08,2026-08-24,6,True,1

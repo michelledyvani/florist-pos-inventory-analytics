@@ -1,0 +1,59 @@
+dataset,kolom,tipe,unik,kosong,kosong_persen
+Product_Master,product_id,str,61,0,0.0
+Product_Master,product,str,25,0,0.0
+Product_Master,variant,str,52,0,0.0
+Product_Master,sku,str,61,0,0.0
+Product_Master,group,str,6,0,0.0
+Product_Master,sales qty,int64,35,0,0.0
+Product_Master,track inventory,str,2,0,0.0
+Product_Master,buy price,int64,54,0,0.0
+Product_Master,subtotal buy price,int64,50,0,0.0
+Product_Master,sell price online,int64,43,0,0.0
+Product_Master,subtotal sell price online,int64,49,0,0.0
+Product_Master,sell price pos,int64,45,0,0.0
+Product_Master,subtotal sell price pos,int64,49,0,0.0
+Product_Master,unit,str,8,0,0.0
+Product_Master,opening_stock,int64,12,0,0.0
+Product_Master,current_stock,int64,15,0,0.0
+Product_Master,minimum_stock,int64,12,0,0.0
+Product_Master,product_status,str,1,0,0.0
+Sales_Transaction,transaction_id,str,1303,0,0.0
+Sales_Transaction,date,datetime64[us],351,0,0.0
+Sales_Transaction,product,str,13,0,0.0
+Sales_Transaction,variant,str,40,0,0.0
+Sales_Transaction,sku,str,49,0,0.0
+Sales_Transaction,group,str,5,0,0.0
+Sales_Transaction,sales qty,int64,7,0,0.0
+Sales_Transaction,track inventory,str,2,0,0.0
+Sales_Transaction,buy price,int64,89,0,0.0
+Sales_Transaction,subtotal buy price,int64,136,0,0.0
+Sales_Transaction,sell price online,int64,87,0,0.0
+Sales_Transaction,subtotal sell price online,int64,128,0,0.0
+Sales_Transaction,sell price pos,int64,89,0,0.0
+Sales_Transaction,subtotal sell price pos,int64,116,0,0.0
+Sales_Transaction,sales_channel,str,2,0,0.0
+Sales_Transaction,unit_price_applied,int64,512,0,0.0
+Sales_Transaction,discount,int64,70,0,0.0
+Sales_Transaction,promotion_flag,int64,2,0,0.0
+Sales_Transaction,transaction_status,str,3,0,0.0
+Inventory_Movement,movement_id,str,1021,0,0.0
+Inventory_Movement,date,datetime64[us],277,0,0.0
+Inventory_Movement,sku,str,16,0,0.0
+Inventory_Movement,product,str,13,0,0.0
+Inventory_Movement,movement_type,str,3,0,0.0
+Inventory_Movement,quantity,int64,208,0,0.0
+Inventory_Movement,stock_before,int64,321,0,0.0
+Inventory_Movement,stock_after,int64,322,0,0.0
+Inventory_Movement,unit,str,7,0,0.0
+Inventory_Movement,source,str,5,0,0.0
+Inventory_Movement,notes,str,10,0,0.0
+Inventory_Movement,reference_id,str,480,0,0.0
+Financial_Transaction,transaction_id,str,1997,0,0.0
+Financial_Transaction,date,datetime64[us],351,0,0.0
+Financial_Transaction,transaction_type,str,3,0,0.0
+Financial_Transaction,category,str,20,0,0.0
+Financial_Transaction,amount,int64,817,0,0.0
+Financial_Transaction,description,str,361,0,0.0
+Financial_Transaction,payment_method,str,4,0,0.0
+Financial_Transaction,reference_id,str,1426,92,4.61
+Financial_Transaction,cash_balance,int64,1979,0,0.0

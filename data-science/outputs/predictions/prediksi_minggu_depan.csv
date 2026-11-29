@@ -1,0 +1,17 @@
+sku,unit,stok_terakhir,stok_minimum,prediksi_kebutuhan,probabilitas_risiko,risiko_menipis,saran_beli
+BHN-CLP,lembar,173,80,77.1,0.021,False,0
+BHN-KWT,ikat,9,5,2.0,0.016,False,0
+BHN-KRT,lembar,388,150,129.8,0.015,False,0
+BHN-ISL,pcs,11,6,1.9,0.012,False,0
+BHN-SNK,pak,21,10,2.6,0.012,False,0
+BHN-ART,ikat,10,5,2.6,0.012,False,0
+BHN-LEM,pak,11,6,1.6,0.012,False,0
+BHN-BOX,box,33,15,3.5,0.009,False,0
+BHN-PTA,meter,138,60,60.0,0.008,False,0
+BHN-BNK,pcs,33,15,6.5,0.008,False,0
+BHN-FMF,pcs,44,20,6.2,0.006,False,0
+BHN-KTU,pcs,114,50,24.2,0.006,False,0
+BGS-MWR,tangkai,280,40,2.8,0.005,False,0
+BGS-LLY,tangkai,174,25,2.3,0.005,False,0
+BGS-TLP,tangkai,139,25,0.2,0.005,False,0
+BGS-BBR,tangkai,185,20,0.4,0.005,False,0

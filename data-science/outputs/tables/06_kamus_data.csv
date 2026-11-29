@@ -1,0 +1,80 @@
+dataset,kolom,deskripsi
+Product_Master,product_id,ID produk
+Product_Master,product,Nama produk induk
+Product_Master,variant,Varian/ukuran
+Product_Master,sku,Kode SKU (kunci ke sheet lain)
+Product_Master,group,Kelompok produk
+Product_Master,sales_qty,Total kuantitas terjual selama periode
+Product_Master,track_inventory,Stok dilacak? (boolean setelah cleaning)
+Product_Master,buy_price,Harga beli/modal per unit (Rp)
+Product_Master,subtotal_buy_price,Total nilai beli = qty terjual x harga beli
+Product_Master,sell_price_online,Harga jual online (Rp)
+Product_Master,subtotal_sell_price_online,Total nilai jual kanal online
+Product_Master,sell_price_pos,Harga jual POS (Rp)
+Product_Master,subtotal_sell_price_pos,Total nilai jual kanal POS
+Product_Master,unit,Satuan
+Product_Master,opening_stock,Stok awal periode
+Product_Master,current_stock,Stok akhir periode
+Product_Master,minimum_stock,Batas stok minimum
+Product_Master,product_status,Status produk (Active/Inactive)
+Sales_Transaction,transaction_id,ID transaksi penjualan
+Sales_Transaction,date,Tanggal transaksi
+Sales_Transaction,product,Nama produk
+Sales_Transaction,variant,Varian
+Sales_Transaction,sku,SKU terjual
+Sales_Transaction,group,Kelompok produk
+Sales_Transaction,sales_qty,Jumlah terjual
+Sales_Transaction,track_inventory,Stok dilacak? (boolean)
+Sales_Transaction,buy_price,Harga beli per unit (Rp)
+Sales_Transaction,subtotal_buy_price,Harga beli x qty
+Sales_Transaction,sell_price_online,Harga daftar online
+Sales_Transaction,subtotal_sell_price_online,Harga daftar online x qty
+Sales_Transaction,sell_price_pos,Harga daftar POS
+Sales_Transaction,subtotal_sell_price_pos,Harga daftar POS x qty
+Sales_Transaction,sales_channel,POS atau Online
+Sales_Transaction,unit_price_applied,Harga satuan yang dipakai (Rp)
+Sales_Transaction,discount,Diskon (Rp)
+Sales_Transaction,promotion_flag,Penanda promosi
+Sales_Transaction,transaction_status,Completed / Cancelled / Refunded
+Sales_Transaction,month,Bulan (YYYY-MM) - turunan
+Sales_Transaction,week_start,Awal minggu (Senin) - turunan
+Sales_Transaction,dow,"Hari dalam minggu, 0=Senin - turunan"
+Sales_Transaction,is_weekend,Akhir pekan? - turunan
+Sales_Transaction,net_amount,Nilai bersih = harga x qty - diskon - turunan
+Sales_Transaction,has_discount,Ada diskon? - turunan
+Sales_Transaction,gross_margin_est,Estimasi margin kotor = net - harga beli x qty (bukan HPP resmi) - turunan
+Sales_Transaction,outlier_net_amount,Penanda outlier IQR x3 - turunan
+Inventory_Movement,movement_id,ID pergerakan stok
+Inventory_Movement,date,Tanggal
+Inventory_Movement,sku,SKU
+Inventory_Movement,product,Nama produk
+Inventory_Movement,movement_type,Stock In / Stock Out / Adjustment
+Inventory_Movement,quantity,"Jumlah bertanda (+masuk, -keluar)"
+Inventory_Movement,stock_before,Stok sebelum
+Inventory_Movement,stock_after,Stok sesudah
+Inventory_Movement,unit,Satuan
+Inventory_Movement,source,Pembelian / Penjualan / Pemakaian Produksi / Susut/Rusak / Stok Opname
+Inventory_Movement,notes,Catatan
+Inventory_Movement,reference_id,"Nomor PO, ID transaksi, atau ID penyesuaian"
+Inventory_Movement,month,Bulan - turunan
+Inventory_Movement,week_start,Awal minggu - turunan
+Inventory_Movement,dow,Hari dalam minggu - turunan
+Inventory_Movement,is_weekend,Akhir pekan? - turunan
+Inventory_Movement,abs_qty,Nilai absolut quantity - turunan
+Financial_Transaction,transaction_id,ID transaksi keuangan
+Financial_Transaction,date,Tanggal
+Financial_Transaction,transaction_type,Income / Expense / Initial Capital
+Financial_Transaction,category,Kategori keuangan
+Financial_Transaction,amount,Nominal (Rp)
+Financial_Transaction,description,Keterangan
+Financial_Transaction,payment_method,Metode bayar
+Financial_Transaction,reference_id,Rujukan ke penjualan/PO; TANPA_REFERENSI untuk biaya tetap & modal
+Financial_Transaction,cash_balance,Saldo kas berjalan
+Financial_Transaction,has_reference,Punya rujukan? - turunan
+Financial_Transaction,month,Bulan - turunan
+Financial_Transaction,week_start,Awal minggu - turunan
+Financial_Transaction,dow,Hari dalam minggu - turunan
+Financial_Transaction,is_weekend,Akhir pekan? - turunan
+Financial_Transaction,cash_change,Perubahan kas bertanda - turunan
+Financial_Transaction,is_operational,False hanya untuk modal awal - turunan
+Financial_Transaction,outlier_amount,Penanda outlier IQR x3 - turunan

@@ -1,0 +1,5 @@
+dataset,baris,kolom,nilai_kosong,baris_duplikat,id_duplikat,memori_kb
+Product_Master,61,18,0,0,0,12.5
+Sales_Transaction,1303,19,0,0,0,278.9
+Inventory_Movement,1021,12,0,0,0,189.3
+Financial_Transaction,1997,9,92,0,0,315.5

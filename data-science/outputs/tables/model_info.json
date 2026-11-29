@@ -1,0 +1,20 @@
+{
+  "split": {
+    "train_baris": 560,
+    "test_baris": 192,
+    "minggu_uji": 12,
+    "mulai_uji": "2026-06-01",
+    "minggu_validasi": 8,
+    "positif_train": 46,
+    "positif_uji": 28
+  },
+  "peramalan_terpilih": {
+    "model": "Random Forest",
+    "fitur": "C. Lengkap (+stok & inbound)"
+  },
+  "risiko_terpilih": {
+    "model": "Gradient Boosting",
+    "fitur": "Fitur lengkap",
+    "ambang": 0.28
+  }
+}

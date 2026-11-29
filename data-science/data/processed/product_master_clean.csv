@@ -1,0 +1,62 @@
+product_id,product,variant,sku,group,sales_qty,track_inventory,buy_price,subtotal_buy_price,sell_price_online,subtotal_sell_price_online,sell_price_pos,subtotal_sell_price_pos,unit,opening_stock,current_stock,minimum_stock,product_status
+PRD-001,Buket Artificial,Size XL (35 tangkai),BKT-ART-XL,Buket,24,False,260000,6240000,410000,4920000,395000,4740000,pcs,0,0,0,Active
+PRD-002,Buket Artificial,Size L (25 tangkai),BKT-ART-L,Buket,4,False,190000,760000,310000,310000,295000,885000,pcs,0,0,0,Active
+PRD-003,Buket Artificial,Size M (15 tangkai),BKT-ART-M,Buket,13,False,120000,1560000,205000,1025000,195000,1560000,pcs,0,0,0,Active
+PRD-004,Buket Artificial,Size S (10 tangkai),BKT-ART-S,Buket,43,False,75000,3225000,135000,2835000,125000,2750000,pcs,0,0,0,Active
+PRD-005,Buket Artificial,Size XS (5 tangkai),BKT-ART-XS,Buket,52,False,42000,2184000,80000,1520000,75000,2475000,pcs,0,0,0,Active
+PRD-006,Buket Artificial,Mini Bunga Tangan,BKT-ART-MN,Buket,31,False,25000,775000,50000,800000,45000,675000,pcs,0,0,0,Active
+PRD-007,Buket Mawar,Size XL (35 tangkai),BKT-MWR-XL,Buket,18,False,450000,8100000,715000,5005000,690000,7590000,pcs,0,0,0,Active
+PRD-008,Buket Mawar,Size L (25 tangkai),BKT-MWR-L,Buket,6,False,330000,1980000,540000,1620000,520000,1560000,pcs,0,0,0,Active
+PRD-009,Buket Mawar,Size M (15 tangkai),BKT-MWR-M,Buket,83,False,210000,17430000,355000,13490000,340000,15300000,pcs,0,0,0,Active
+PRD-010,Buket Mawar,Size S (5 tangkai),BKT-MWR-S,Buket,31,False,75000,2325000,135000,1890000,125000,2125000,pcs,0,0,0,Active
+PRD-011,Buket Mawar,Size XS (3 tangkai),BKT-MWR-XS,Buket,46,False,48000,2208000,90000,2340000,85000,1700000,pcs,0,0,0,Active
+PRD-012,Buket Mawar,Premium Red Rose,BKT-MWR-PR,Buket,61,False,600000,36600000,935000,19635000,900000,36000000,pcs,0,0,0,Active
+PRD-013,Buket Fresh Flower,Size L,BKT-FRS-L,Buket,35,False,360000,12600000,585000,11115000,560000,8960000,pcs,0,0,0,Active
+PRD-014,Buket Fresh Flower,Size M,BKT-FRS-M,Buket,8,False,240000,1920000,410000,1230000,390000,1950000,pcs,0,0,0,Active
+PRD-015,Buket Fresh Flower,Size S,BKT-FRS-S,Buket,73,False,150000,10950000,265000,8745000,250000,10000000,pcs,0,0,0,Active
+PRD-016,Buket Fresh Flower,Size XS,BKT-FRS-XS,Buket,42,False,90000,3780000,165000,3135000,155000,3565000,pcs,0,0,0,Active
+PRD-017,Buket Fresh Flower,Custom Fresh,BKT-FRS-CS,Buket,23,False,300000,6900000,500000,5500000,480000,5760000,pcs,0,0,0,Active
+PRD-018,Buket Uang,Isi Rp50.000,BKT-UNG-50,Buket,91,False,51000,4641000,76500,3901500,66500,2660000,pcs,0,0,0,Active
+PRD-019,Buket Uang,Isi Rp100.000,BKT-UNG-100,Buket,52,False,102000,5304000,128000,2944000,118000,3422000,pcs,0,0,0,Active
+PRD-020,Buket Uang,Isi Rp200.000,BKT-UNG-200,Buket,28,False,204000,5712000,230500,2996500,220500,3307500,pcs,0,0,0,Active
+PRD-021,Buket Uang,Isi Rp300.000,BKT-UNG-300,Buket,40,False,306000,12240000,333000,8991000,323000,4199000,pcs,0,0,0,Active
+PRD-022,Buket Uang,Isi Rp500.000,BKT-UNG-500,Buket,35,False,510000,17850000,539000,9702000,529000,8993000,pcs,0,0,0,Active
+PRD-023,Buket Uang,Isi Rp1.000.000+,BKT-UNG-1M,Buket,25,False,1020500,25512500,1052500,13682500,1042500,12510000,pcs,0,0,0,Active
+PRD-024,Buket Wisuda Boneka,Boneka Besar,BKT-WSD-BS,Buket,19,False,180000,3420000,300000,3600000,285000,1995000,pcs,0,0,0,Active
+PRD-025,Buket Wisuda Boneka,Boneka Sedang,BKT-WSD-SD,Buket,29,False,125000,3625000,215000,2580000,205000,3485000,pcs,0,0,0,Active
+PRD-026,Buket Wisuda Boneka,Boneka Kecil,BKT-WSD-KC,Buket,8,False,85000,680000,155000,620000,145000,580000,pcs,0,0,0,Active
+PRD-027,Buket Wisuda Boneka,Boneka + Cokelat,BKT-WSD-CK,Buket,23,False,150000,3450000,260000,2340000,245000,3430000,pcs,0,0,0,Active
+PRD-028,Buket Wisuda Boneka,Wisuda Premium,BKT-WSD-PM,Buket,19,False,260000,4940000,430000,3440000,410000,4510000,pcs,0,0,0,Active
+PRD-029,Buket Snack,Size L,BKT-SNK-L,Buket,10,False,170000,1700000,280000,280000,265000,2385000,pcs,0,0,0,Active
+PRD-030,Buket Snack,Size M,BKT-SNK-M,Buket,8,False,110000,880000,190000,950000,180000,540000,pcs,0,0,0,Active
+PRD-031,Buket Snack,Size S,BKT-SNK-S,Buket,29,False,70000,2030000,128000,896000,120000,2640000,pcs,0,0,0,Active
+PRD-032,Buket Snack,Snack Cokelat,BKT-SNK-CK,Buket,25,False,95000,2375000,165000,1980000,155000,2015000,pcs,0,0,0,Active
+PRD-033,Buket Snack,Snack Ekonomis,BKT-SNK-EK,Buket,11,False,50000,550000,90000,540000,85000,425000,pcs,0,0,0,Active
+PRD-034,Bloombox,Size L,BLM-L,Bloombox,30,False,300000,9000000,490000,4900000,470000,9400000,pcs,0,0,0,Active
+PRD-035,Bloombox,Size M,BLM-M,Bloombox,5,False,200000,1000000,340000,340000,325000,1300000,pcs,0,0,0,Active
+PRD-036,Bloombox,Size S,BLM-S,Bloombox,51,False,120000,6120000,210000,5670000,200000,4800000,pcs,0,0,0,Active
+PRD-037,Bloombox,Mini,BLM-MN,Bloombox,30,False,75000,2250000,135000,1215000,125000,2625000,pcs,0,0,0,Active
+PRD-038,Bunga Satuan,Mawar Merah,BGS-MWR,Bunga Satuan,170,True,5500,935000,13000,884000,12000,1224000,tangkai,240,280,40,Active
+PRD-039,Bunga Satuan,Lily,BGS-LLY,Bunga Satuan,147,True,9000,1323000,19500,1384500,18000,1368000,tangkai,150,174,25,Active
+PRD-040,Bunga Satuan,Tulip,BGS-TLP,Bunga Satuan,40,True,11000,440000,23500,564000,22000,352000,tangkai,120,139,25,Active
+PRD-041,Bunga Satuan,Baby Breath,BGS-BBR,Bunga Satuan,58,True,6500,377000,15000,420000,14000,420000,tangkai,159,185,20,Active
+PRD-042,Jasa Hias Seserahan,Hias Standar,DEK-SRH-STD,Jasa Dekorasi,26,False,67500,1755000,160000,2240000,150000,1800000,paket,0,0,0,Active
+PRD-043,Jasa Hias Seserahan,Hias Premium,DEK-SRH-PRM,Jasa Dekorasi,20,False,124000,2480000,290000,3770000,275000,1925000,paket,0,0,0,Active
+PRD-044,Dekorasi Mobil Pengantin,Paket Sederhana,DEK-MBL-SDH,Jasa Dekorasi,26,False,315000,8190000,720000,11520000,700000,7000000,paket,0,0,0,Active
+PRD-045,Dekorasi Mobil Pengantin,Paket Lengkap,DEK-MBL-LKP,Jasa Dekorasi,5,False,495000,2475000,1140000,4560000,1100000,1100000,paket,0,0,0,Active
+PRD-046,Dekorasi Papan Akrilik,Papan Akrilik Custom,DEK-AKR-CST,Jasa Dekorasi,30,False,202500,6075000,470000,7990000,450000,5850000,paket,0,0,0,Active
+PRD-047,Sewa Standing Flower,Standing Flower Besar,SWA-STF-BS,Sewa,70,False,15000,1050000,105000,4515000,100000,2700000,pcs,0,0,0,Active
+PRD-048,Sewa Standing Flower,Standing Flower Kecil,SWA-STF-KC,Sewa,30,False,10500,315000,75000,825000,70000,1330000,pcs,0,0,0,Active
+PRD-049,Sewa Kotak Seserahan,Kotak Seserahan Hias,SWA-KSR-HS,Sewa,2,False,13000,26000,90000,90000,85000,85000,pcs,0,0,0,Active
+PRD-050,Kertas Kado,Kertas Kado,BHN-KRT,Bahan Pendukung,0,True,1800,0,0,0,0,0,lembar,300,388,150,Active
+PRD-051,Pita Satin,Pita Satin,BHN-PTA,Bahan Pendukung,0,True,800,0,0,0,0,0,meter,120,138,60,Active
+PRD-052,Kertas Cellophane,Kertas Cellophane,BHN-CLP,Bahan Pendukung,0,True,2200,0,0,0,0,0,lembar,150,173,80,Active
+PRD-053,Kawat Bunga,Kawat Bunga,BHN-KWT,Bahan Pendukung,0,True,9500,0,0,0,0,0,ikat,10,9,5,Active
+PRD-054,Kartu Ucapan,Kartu Ucapan,BHN-KTU,Bahan Pendukung,0,True,1500,0,0,0,0,0,pcs,100,114,50,Active
+PRD-055,Isolasi Dobel,Isolasi Dobel,BHN-ISL,Bahan Pendukung,0,True,6500,0,0,0,0,0,pcs,12,11,6,Active
+PRD-056,Lem Tembak Refill,Lem Tembak Refill,BHN-LEM,Bahan Pendukung,0,True,21000,0,0,0,0,0,pak,12,11,6,Active
+PRD-057,Foam Floral,Foam Floral,BHN-FMF,Bahan Pendukung,0,True,8500,0,0,0,0,0,pcs,40,44,20,Active
+PRD-058,Boneka Wisuda,Boneka Wisuda,BHN-BNK,Bahan Pendukung,0,True,32000,0,0,0,0,0,pcs,30,33,15,Active
+PRD-059,Aneka Snack,Aneka Snack,BHN-SNK,Bahan Pendukung,0,True,45000,0,0,0,0,0,pak,20,21,10,Active
+PRD-060,Bunga Artificial Mix,Bunga Artificial Mix,BHN-ART,Bahan Pendukung,0,True,14000,0,0,0,0,0,ikat,10,10,5,Active
+PRD-061,Kotak Hampers,Kotak Hampers,BHN-BOX,Bahan Pendukung,0,True,13500,0,0,0,0,0,box,30,33,15,Active

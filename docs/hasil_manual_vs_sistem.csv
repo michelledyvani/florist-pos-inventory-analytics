@@ -1,0 +1,26 @@
+skenario,ukuran,manual,sistem,selisih,hasil
+Seluruh periode,pemasukan,354942500,354942500,0,SAMA
+Seluruh periode,pengeluaran,308432500,308432500,0,SAMA
+Seluruh periode,laba/rugi,46510000,46510000,0,SAMA
+Seluruh periode,saldo kas s.d. akhir periode,66510000,66510000,0,SAMA
+September 2025,pemasukan,20112000,20112000,0,SAMA
+September 2025,pengeluaran,20332500,20332500,0,SAMA
+September 2025,laba/rugi,-220500,-220500,0,SAMA
+September 2025,saldo kas s.d. akhir periode,19779500,19779500,0,SAMA
+Maret 2026 (puncak),pemasukan,53158000,53158000,0,SAMA
+Maret 2026 (puncak),pengeluaran,46998000,46998000,0,SAMA
+Maret 2026 (puncak),laba/rugi,6160000,6160000,0,SAMA
+Maret 2026 (puncak),saldo kas s.d. akhir periode,50121000,50121000,0,SAMA
+Tiga bulan pertama (Sep-Nov 2025),pemasukan,78378000,78378000,0,SAMA
+Tiga bulan pertama (Sep-Nov 2025),pengeluaran,73365000,73365000,0,SAMA
+Tiga bulan pertama (Sep-Nov 2025),laba/rugi,5013000,5013000,0,SAMA
+Tiga bulan pertama (Sep-Nov 2025),saldo kas s.d. akhir periode,25013000,25013000,0,SAMA
+Satu hari: 2025-12-24,pemasukan,897500,897500,0,SAMA
+Satu hari: 2025-12-24,pengeluaran,0,0,0,SAMA
+Satu hari: 2025-12-24,laba/rugi,897500,897500,0,SAMA
+Satu hari: 2025-12-24,saldo kas s.d. akhir periode,34188000,34188000,0,SAMA
+Semester 2 (Mar-Agu 2026),pemasukan,179121000,179121000,0,SAMA
+Semester 2 (Mar-Agu 2026),pengeluaran,156572000,156572000,0,SAMA
+Semester 2 (Mar-Agu 2026),laba/rugi,22549000,22549000,0,SAMA
+Semester 2 (Mar-Agu 2026),saldo kas s.d. akhir periode,66510000,66510000,0,SAMA
+Stok 16 item terlacak,stok akhir = stok awal + total pergerakan,16,16,0,SAMA

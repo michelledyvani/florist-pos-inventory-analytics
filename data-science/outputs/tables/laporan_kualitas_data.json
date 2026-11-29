@@ -1,0 +1,25 @@
+{
+  "sumber": "Roemah_Craft_Dataset_SIMULASI.xlsx",
+  "aturan_total": 16,
+  "aturan_lulus": 16,
+  "baris": {
+    "Product_Master": 61,
+    "Sales_Transaction": 1303,
+    "Inventory_Movement": 1021,
+    "Financial_Transaction": 1997
+  },
+  "rekonsiliasi": [
+    {
+      "cek": "Saldo kas akhir (laporan) vs hitung ulang",
+      "laporan": 66510000,
+      "hitung": 66510000,
+      "selisih": 0
+    },
+    {
+      "cek": "Stok akhir master vs pergerakan (SKU terlacak)",
+      "laporan": 1763,
+      "hitung": 1763,
+      "selisih": 0
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "total": 25,
+  "lulus": 25,
+  "gagal": 0,
+  "hasil": [
+    {
+      "uji": "Login gagal menampilkan pesan error",
+      "hasil": "LULUS",
+      "detik": 0.71
+    },
+    {
+      "uji": "Login Owner dan dashboard menampilkan saldo kas Rp66,5 jt",
+      "hasil": "LULUS",
+      "detik": 2.04
+    },
+    {
+      "uji": "Kasir: cari produk, tambah ke keranjang, ubah jumlah, bayar, nota muncul",
+      "hasil": "LULUS",
+      "detik": 1.87
+    },
+    {
+      "uji": "Kasir: stok bahan terpotong sesuai resep setelah bayar",
+      "hasil": "LULUS",
+      "detik": 0.0
+    },
+    {
+      "uji": "Kasir: klik Bayar dua kali beruntun hanya membuat satu nota",
+      "hasil": "LULUS",
+      "detik": 0.78
+    },
+    {
+      "uji": "Kasir: stok tidak cukup menampilkan pesan, keranjang tidak hilang",
+      "hasil": "LULUS",
+      "detik": 0.32
+    },
+    {
+      "uji": "Stok: filter Menipis, buka penyesuaian, lakukan opname",
+      "hasil": "LULUS",
+      "detik": 2.12
+    },
+    {
+      "uji": "Pembelian: catat belanja, stok bertambah",
+      "hasil": "LULUS",
+      "detik": 0.99
+    },
+    {
+      "uji": "Buku Kas: catat pengeluaran muncul di daftar",
+      "hasil": "LULUS",
+      "detik": 1.99
+    },
+    {
+      "uji": "Nota: Owner membatalkan nota, status berubah Cancelled",
+      "hasil": "LULUS",
+      "detik": 1.28
+    },
+    {
+      "uji": "Analitik: 16 SKU prediksi dan tabel model tampil",
+      "hasil": "LULUS",
+      "detik": 2.45
+    },
+    {
+      "uji": "Laporan: unduh CSV penjualan",
+      "hasil": "LULUS",
+      "detik": 1.17
+    },
+    {
+      "uji": "Produk: Owner membuka daftar dan form produk baru",
+      "hasil": "LULUS",
+      "detik": 0.6
+    },
+    {
+      "uji": "Admin/kasir: menu keuangan tidak tampil dan /kas dialihkan ke beranda",
+      "hasil": "LULUS",
+      "detik": 2.34
+    },
+    {
+      "uji": "Responsif 360px: halaman beranda tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.43
+    },
+    {
+      "uji": "Responsif 360px: halaman kasir tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.43
+    },
+    {
+      "uji": "Responsif 360px: halaman stok tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.47
+    },
+    {
+      "uji": "Responsif 360px: halaman pembelian tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.39
+    },
+    {
+      "uji": "Responsif 360px: halaman nota tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.4
+    },
+    {
+      "uji": "Responsif 360px: halaman kas tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.39
+    },
+    {
+      "uji": "Responsif 360px: halaman laporan tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.39
+    },
+    {
+      "uji": "Responsif 360px: halaman analitik tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.38
+    },
+    {
+      "uji": "Responsif 360px: halaman produk tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.42
+    },
+    {
+      "uji": "Responsif 360px: halaman pengguna tanpa overflow horizontal halaman",
+      "hasil": "LULUS",
+      "detik": 1.4
+    },
+    {
+      "uji": "Tidak ada galat JavaScript tak terduga di konsol selama uji",
+      "hasil": "LULUS",
+      "detik": 0.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+model,fitur,MAE,RMSE,R2,MAE_relatif,MAE_val
+Naif (= permintaan minggu ini),-,9.068,21.268,0.371,0.609,
+Rata-rata 4 minggu,-,7.077,15.984,0.645,0.475,
+Ridge,A. Lag permintaan saja,7.803,15.87,0.65,0.524,14.488
+Random Forest,A. Lag permintaan saja,7.691,18.388,0.53,0.516,12.508
+Gradient Boosting,A. Lag permintaan saja,8.025,20.546,0.413,0.539,13.811
+Ridge,B. + rolling & penjualan,7.605,16.016,0.643,0.51,14.87
+Random Forest,B. + rolling & penjualan,7.566,17.373,0.58,0.508,13.259
+Gradient Boosting,B. + rolling & penjualan,7.794,18.934,0.501,0.523,18.449
+Ridge,C. Lengkap (+stok & inbound),7.899,15.906,0.648,0.53,14.387
+Random Forest,C. Lengkap (+stok & inbound),7.404,16.153,0.637,0.497,10.959
+Gradient Boosting,C. Lengkap (+stok & inbound),6.542,14.767,0.697,0.439,14.351

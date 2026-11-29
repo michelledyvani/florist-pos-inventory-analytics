@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "minggu_dasar": "2026-08-24",
+    "sumber": "dataset simulasi",
+    "ambang": 0.28,
+    "catatan": "saran_beli = 2x prediksi kebutuhan - stok + minimum (aturan sederhana, bukan optimasi)"
+  },
+  "items": [
+    {
+      "sku": "BHN-CLP",
+      "unit": "lembar",
+      "stok_terakhir": 173,
+      "stok_minimum": 80,
+      "prediksi_kebutuhan": 77.1,
+      "probabilitas_risiko": 0.021,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-KWT",
+      "unit": "ikat",
+      "stok_terakhir": 9,
+      "stok_minimum": 5,
+      "prediksi_kebutuhan": 2.0,
+      "probabilitas_risiko": 0.016,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-KRT",
+      "unit": "lembar",
+      "stok_terakhir": 388,
+      "stok_minimum": 150,
+      "prediksi_kebutuhan": 129.8,
+      "probabilitas_risiko": 0.015,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-ISL",
+      "unit": "pcs",
+      "stok_terakhir": 11,
+      "stok_minimum": 6,
+      "prediksi_kebutuhan": 1.9,
+      "probabilitas_risiko": 0.012,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-SNK",
+      "unit": "pak",
+      "stok_terakhir": 21,
+      "stok_minimum": 10,
+      "prediksi_kebutuhan": 2.6,
+      "probabilitas_risiko": 0.012,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-ART",
+      "unit": "ikat",
+      "stok_terakhir": 10,
+      "stok_minimum": 5,
+      "prediksi_kebutuhan": 2.6,
+      "probabilitas_risiko": 0.012,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-LEM",
+      "unit": "pak",
+      "stok_terakhir": 11,
+      "stok_minimum": 6,
+      "prediksi_kebutuhan": 1.6,
+      "probabilitas_risiko": 0.012,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-BOX",
+      "unit": "box",
+      "stok_terakhir": 33,
+      "stok_minimum": 15,
+      "prediksi_kebutuhan": 3.5,
+      "probabilitas_risiko": 0.009,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-PTA",
+      "unit": "meter",
+      "stok_terakhir": 138,
+      "stok_minimum": 60,
+      "prediksi_kebutuhan": 60.0,
+      "probabilitas_risiko": 0.008,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-BNK",
+      "unit": "pcs",
+      "stok_terakhir": 33,
+      "stok_minimum": 15,
+      "prediksi_kebutuhan": 6.5,
+      "probabilitas_risiko": 0.008,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-FMF",
+      "unit": "pcs",
+      "stok_terakhir": 44,
+      "stok_minimum": 20,
+      "prediksi_kebutuhan": 6.2,
+      "probabilitas_risiko": 0.006,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BHN-KTU",
+      "unit": "pcs",
+      "stok_terakhir": 114,
+      "stok_minimum": 50,
+      "prediksi_kebutuhan": 24.2,
+      "probabilitas_risiko": 0.006,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BGS-MWR",
+      "unit": "tangkai",
+      "stok_terakhir": 280,
+      "stok_minimum": 40,
+      "prediksi_kebutuhan": 2.8,
+      "probabilitas_risiko": 0.005,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BGS-LLY",
+      "unit": "tangkai",
+      "stok_terakhir": 174,
+      "stok_minimum": 25,
+      "prediksi_kebutuhan": 2.3,
+      "probabilitas_risiko": 0.005,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BGS-TLP",
+      "unit": "tangkai",
+      "stok_terakhir": 139,
+      "stok_minimum": 25,
+      "prediksi_kebutuhan": 0.2,
+      "probabilitas_risiko": 0.005,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    },
+    {
+      "sku": "BGS-BBR",
+      "unit": "tangkai",
+      "stok_terakhir": 185,
+      "stok_minimum": 20,
+      "prediksi_kebutuhan": 0.4,
+      "probabilitas_risiko": 0.005,
+      "risiko_menipis": false,
+      "saran_beli": 0
+    }
+  ]
+}

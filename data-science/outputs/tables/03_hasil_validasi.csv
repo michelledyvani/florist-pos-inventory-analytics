@@ -1,0 +1,17 @@
+kode,aturan,dicek,pelanggaran,status
+V01,ID unik di setiap sheet,4382,0,LULUS
+V02,SKU penjualan terdaftar di master produk,1303,0,LULUS
+V03,SKU pergerakan stok terdaftar di master produk,1021,0,LULUS
+V04,stok_sebelum + kuantitas = stok_sesudah,1021,0,LULUS
+V05,stok_sesudah tidak negatif,1021,0,LULUS
+V06,"arah kuantitas sesuai jenis (In > 0, Out < 0)",1021,0,LULUS
+V07,pergerakan 'Penjualan' merujuk transaksi penjualan yang ada,133,0,LULUS
+V08,nominal keuangan > 0,1997,0,LULUS
+V09,pasangan jenis-kategori konsisten (satu kategori satu jenis),20,0,LULUS
+V10,saldo berjalan = akumulasi (modal + pemasukan - pengeluaran),1997,0,LULUS
+V11,pemasukan merujuk transaksi penjualan yang ada,1265,0,LULUS
+V12,pembelian (PO) di keuangan punya stok masuk dengan nomor PO sama,172,0,LULUS
+V13,modal awal tepat satu transaksi dan bukan pemasukan,1,0,LULUS
+V14,kolom wajib tidak kosong (kecuali reference_id biaya tetap),0,0,LULUS
+V15,refund merujuk transaksi berstatus Refunded,24,0,LULUS
+V16,tanggal dalam rentang pengamatan,1997,0,LULUS
