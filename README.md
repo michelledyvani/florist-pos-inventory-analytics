@@ -1,6 +1,6 @@
 # RCMS · Roemah Craft Management System 🌸
 
-Sistem internal pengelolaan persediaan dan pencatatan keuangan sederhana untuk **Roemah Craft** (Bekasi): kasir/POS, stok bahan, pembelian, buku kas, laporan, serta analitik dan prediksi stok. 
+Sistem internal pengelolaan persediaan dan pencatatan keuangan sederhana untuk umkm florist: kasir/POS, stok bahan, pembelian, buku kas, laporan, serta analitik dan prediksi stok. 
 
 > **Penting: data.** Semua angka dan model ini berasal dari **dataset simulasi** (lihat `data-science/data/raw/DATA_SIMULASI_README.md`), bukan transaksi asli UMKM. 
 
