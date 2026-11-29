@@ -1,8 +1,8 @@
 # RCMS · Roemah Craft Management System 🌸
 
-Sistem internal pengelolaan persediaan dan pencatatan keuangan sederhana untuk **Roemah Craft** (Bekasi): kasir/POS, stok bahan, pembelian, buku kas, laporan, serta analitik dan prediksi stok. Capstone Asah 2026 (led by Dicoding, supported by GoTo), tim **A26-CS157**. Pembagian kerja: **Full-Stack** (`backend/`, `frontend/`) dan **Data Science** (`data-science/`).
+Sistem internal pengelolaan persediaan dan pencatatan keuangan sederhana untuk **Roemah Craft** (Bekasi): kasir/POS, stok bahan, pembelian, buku kas, laporan, serta analitik dan prediksi stok. 
 
-> **Penting: data.** Semua angka dan model di repo ini berasal dari **dataset simulasi** (lihat `data-science/data/raw/DATA_SIMULASI_README.md`), bukan transaksi asli UMKM. Untuk data asli, ganti file sumber lalu jalankan ulang pipeline (langkah ada di `data-science/README.md`).
+> **Penting: data.** Semua angka dan model ini berasal dari **dataset simulasi** (lihat `data-science/data/raw/DATA_SIMULASI_README.md`), bukan transaksi asli UMKM. 
 
 | Kasir (POS) | Dashboard Owner | Analitik & Prediksi |
 |---|---|---|
@@ -58,7 +58,7 @@ python e2e/run_e2e.py && python e2e/manual_check.py     # E2E + manual vs sistem
 - **Analitik & Prediksi**: prediksi kebutuhan dan peluang stok menipis minggu depan, perbandingan model, laporan kualitas data.
 - **Keamanan**: password scrypt, JWT HttpOnly 8 jam, RBAC Owner/Admin, validasi zod, perlindungan CSRF, pembatas login.
 
-## Batasan (sesuai use case)
+## Batasan
 Laba/rugi berbasis kas (bukan HPP/akuntansi penuh). Tidak ada DP/piutang, integrasi marketplace/QRIS/bank, jadwal sewa/dekorasi, maupun multi-cabang. Detail: `docs/ARCHITECTURE.md`, `docs/USER_GUIDE.md`.
 
 ## Dokumen
