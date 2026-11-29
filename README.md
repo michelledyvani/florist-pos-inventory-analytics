@@ -1,4 +1,4 @@
-# RCMS · Roemah Craft Management System 🌸
+# RCMS · Roemah Craft Management System 
 
 Sistem internal pengelolaan persediaan dan pencatatan keuangan sederhana untuk umkm florist: kasir/POS, stok bahan, pembelian, buku kas, laporan, serta analitik dan prediksi stok. 
 
