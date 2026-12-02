@@ -62,4 +62,4 @@ python e2e/run_e2e.py && python e2e/manual_check.py     # E2E + manual vs sistem
 Laba/rugi berbasis kas (bukan HPP/akuntansi penuh). Tidak ada DP/piutang, integrasi marketplace/QRIS/bank, jadwal sewa/dekorasi, maupun multi-cabang. Detail: `docs/ARCHITECTURE.md`, `docs/USER_GUIDE.md`.
 
 ## Dokumen
-[Arsitektur & ERD](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Panduan pengguna](docs/USER_GUIDE.md) · [Laporan uji](docs/TEST_REPORT.md) · [Deploy](docs/DEPLOY.md) · [Panduan Git](docs/GIT_GUIDE.md) 
+[Arsitektur & ERD](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Panduan pengguna](docs/USER_GUIDE.md) · [Laporan uji](docs/TEST_REPORT.md) 
